@@ -2,6 +2,8 @@
 
 Public, version-controlled research editions of Nathan Sweet's articles.
 
+**Author:** Nathan Sweet ([ORCID 0009-0005-2364-0312](https://orcid.org/0009-0005-2364-0312)). Cite this archive with [`CITATION.cff`](CITATION.cff).
+
 **Canonical publication:** [SweetRationalism.com](https://sweetrationalism.com/). Files here record exact WordPress article HTML for provenance and historical diffing; cite and link to each article's canonical website URL except when citing a specific historical Git commit. **This repository does not supersede the website** and is not an independently hosted duplicate SEO site.
 
 **Scope:** Only articles individually visible in the site's public articles list. Hidden/unlisted, noindex, draft and restricted posts are never ingested, exposed or reindexed. Existing independent Github+Zenodo deposits of the core RCF/ontology/ethos documents stay authoritative.
