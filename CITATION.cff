@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite each article by its canonical URL on SweetRationalism.com; cite this archive for its version history."
+type: dataset
+title: "Sweet Rationalism Research Archive"
+authors:
+  - family-names: Sweet
+    given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-2364-0312"
+    website: "https://sweetrationalism.com/"
+repository-code: "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research"
+url: "https://sweetrationalism.com/"
+abstract: "Public, version-controlled research editions of Nathan Sweet's articles, with correction histories. The canonical publication is SweetRationalism.com."
