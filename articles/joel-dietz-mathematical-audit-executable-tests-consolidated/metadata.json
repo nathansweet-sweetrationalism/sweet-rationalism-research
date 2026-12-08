@@ -6,10 +6,10 @@
   "wordpress": {
     "post_id": 218726001,
     "status_at_freeze": "publish",
-    "modified_local": "2026-12-08T11:55:41",
+    "modified_local": "2026-12-08T12:03:50",
     "slug": "joel-dietz-mathematical-audit-executable-tests-consolidated",
     "final_permalink": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
-    "raw_body_git_blob_sha": "a6a62c4416075a9f24fa586f038b5bdb1c7e7208",
+    "raw_body_git_blob_sha": "99a0ae93a0a6df24c61333a95707a1d4db87f6b8",
     "raw_body_utf16_units": 66973
   },
   "github": {
@@ -20,7 +20,7 @@
   "related": {
     "companion": "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
     "companion_archive": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15",
-    "software_source": "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/2a2fa6705fd31cc1b730e86bd076bbe2489f87f7/deterministic-claim-audit",
+    "software_source": "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/8ce007e38d7eb82c45d129a01050fa6eaaee983d/deterministic-claim-audit",
     "research_package": "https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip",
     "upstream": "https://github.com/fractastical/morpholib/tree/d699b9617a29e3f0107c2b3f52c1398ccbabbf48"
   },
