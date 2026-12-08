@@ -42,3 +42,7 @@ Archived Zenodo v1.0.0 unchanged. WordPress post 218725999 and GitHub reading ed
   - Before: What good is an acknowledgment to the reader who has never been told it exists?
   - After: (removed)
 - Added an explicit reading-edition notice distinguishing the unchanged DOI archive.
+
+## 2026-12-08 — historical risk mechanism
+
+Added two paragraphs after the documented attribution consequence, citing Greenberg (2009), DOI 10.1136/bmj.b2680 (primary abstract and figure captions checked; full text access failed), and Hsiao & Schneider, DOI 10.1162/qss_a_00155 (methods/results/discussion checked). Distinguishes historical funding/citation propagation from unmeasured Dietz-specific clinical or funding harm, and states observable revision conditions. No mathematical claims or archived DOI editions changed. WordPress exact readback verified; revised Git blob `30a0804640bc3f8eed7f9d1fd2dd7a1c4d66622d`.
