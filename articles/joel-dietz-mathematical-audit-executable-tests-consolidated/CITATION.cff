@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the canonical reading edition or this exact version."
+title: "When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests of His Defense of Michael Levin’s Biological Causal Platonism"
+type: article
+authors:
+  - family-names: Sweet
+    given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-2364-0312"
+url: "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/"
+repository-code: "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/joel-dietz-mathematical-audit-executable-tests-consolidated"
+version: "1.0.0"
+date-released: 2026-12-08

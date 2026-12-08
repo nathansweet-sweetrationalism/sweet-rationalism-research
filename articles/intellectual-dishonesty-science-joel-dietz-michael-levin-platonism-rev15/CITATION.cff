@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the canonical reading edition or this exact version."
+title: "How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism"
+type: article
+authors:
+  - family-names: Sweet
+    given-names: Nathan
+    orcid: "https://orcid.org/0009-0005-2364-0312"
+url: "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/"
+repository-code: "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15"
+version: "1.0.0"
+date-released: 2026-12-08

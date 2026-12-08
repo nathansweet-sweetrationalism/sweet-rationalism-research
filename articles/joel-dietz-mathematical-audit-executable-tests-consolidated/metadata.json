@@ -1,0 +1,31 @@
+{
+  "title": "When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests of His Defense of Michael Levin’s Biological Causal Platonism",
+  "author": "Nathan Sweet",
+  "orcid": "0009-0005-2364-0312",
+  "version": "1.0.0",
+  "wordpress": {
+    "post_id": 218726001,
+    "status_at_freeze": "publish",
+    "modified_local": "2026-12-08T11:49:35",
+    "slug": "joel-dietz-mathematical-audit-executable-tests-consolidated",
+    "final_permalink": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
+    "raw_body_git_blob_sha": "576367436ab3a0bd9aac389802f7512c4ff56500",
+    "raw_body_utf16_units": 65902
+  },
+  "github": {
+    "repository": "nathansweet-sweetrationalism/sweet-rationalism-research",
+    "article_directory": "articles/joel-dietz-mathematical-audit-executable-tests-consolidated"
+  },
+  "related": {
+    "companion": "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
+    "companion_archive": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15",
+    "software_repository": "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits",
+    "upstream": "https://github.com/fractastical/morpholib/tree/d699b9617a29e3f0107c2b3f52c1398ccbabbf48"
+  },
+  "zenodo": {
+    "state": "not_deposited",
+    "concept_doi": null,
+    "version_doi": null
+  },
+  "peer_review": "None; independent research article"
+}

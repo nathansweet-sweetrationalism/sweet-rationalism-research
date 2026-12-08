@@ -1,0 +1,738 @@
+<!-- wp:paragraph -->
+<p><strong>Joel Dietz’s own mathematics contradicts his published audit.</strong> A three-element array disproves his unrestricted claim that every swap removes exactly one inversion; the executable tests expose 23,436 counterexamples in 63,637 exchanges, and his own selection-sort records report decreases of up to 35. His fish data show the opposite of the result he reports: the full model reduces median prediction error by 4.12%, although it misses the registered significance threshold. His claim of 100% replication remains unsubstantiated by the fourteen execution labels, with reported numerical discrepancies reaching 34.11%. Stable sorting does not guarantee unchanged algotype adjacency or a universal 0.50 baseline; his schematic xenobot efficiency curve peaks at the angle supplied to it. The headline averages of 77.6% and 88.1% are correct, but averaging assigned scores cannot establish their causal significance, and a limitation of the auditors cannot establish that the zero dualist score should be higher. Finally, the mathematical comparison shows why even perfect agreement with a model's predictions supplies no additional comparative evidence for Platonic ingress when a rival predicts the same evidence with the same likelihood. Readers can check every computational finding below themselves, without an AI.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is the mathematical companion to <a href="https://sweetrationalism.com/?p=218725999"><em>How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism</em></a>. There I document the wrong citations, the original unconditional verification label, our correspondence, the misattribution of my position and the corrections that have yet to repair dependent claims or reach the original readers. Here I give the reader something different: general proofs, explicit countermodels, independent numerical checks and the means to repeat them. My objections need not stand or fall with anyone's impression of my prose, my use of AI, or the number of words I have written. Three integers have the considerable advantage of being indifferent to all three.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Reproduce the results:</strong> <a href="https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.2.zip">Download the complete executable research package (ZIP)</a>. It includes the interactive HTML article, Linux runner, source evidence, tests and reference JSON. <a href="#run-the-tests-yourself">Execution instructions</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><em>Hero illustration: satire of Dietz’s published audit. The trophies represent Delphi’s reported competition placements; the tests below target the published MorphoLib claims and their documented computational sources.</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I calculated the 77.6% average in my <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">original response to Dietz</a> (<a href="https://doi.org/10.5281/zenodo.24151128">archived edition</a>), and accepted algotype clustering and the value of the biological research in my <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">revised sorting article</a>. The adjacent inverted-swap theorem and Gaussian maximum are elementary; I also withdrew my inadequate stability explanation for unique-key clustering. Reproducing uncontested results does not rebut my argument. The tests below address the claims remaining after Dietz's corrections.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The Linux runner uses exact integer and rational arithmetic, exhaustive enumeration, independent counting algorithms, syntax-tree inspection, statistical recalculation and parameter sensitivity. Each interactive illustration has a static counterpart. In the HTML edition, the three sorting demonstrations autoplay and loop, with pause, restart, step and global pause controls; the numerical explorers are manually controlled.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725981,"sizeSlug":"full","linkDestination":"none","anchor":"plate-1"} -->
+<figure class="wp-block-image size-full" id="plate-1"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-overview.png" alt="Six headline metrics from the reference computational audit." class="wp-image-218725981"/><figcaption class="wp-element-caption"><strong>Figure 1.</strong> Overview of the reference run. The fish improvement is relative to nearest-relative median error; counterexample counts are finite-domain counts.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"anchor":"the-source-record"} -->
+<h2 class="wp-block-heading" id="the-source-record">The source record</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The target is the corrected MorphoLib repository at <a href="https://github.com/fractastical/morpholib/commit/d699b9617a29e3f0107c2b3f52c1398ccbabbf48">commit <code>d699b9617a29e3f0107c2b3f52c1398ccbabbf48</code></a>, inspected December 7, 2026. The two current texts are <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md">the main audit</a> and <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">the seven-claim companion</a>. The audit links to the specific source passages and records tested.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"seven-claims-guide"} -->
+<h2 class="wp-block-heading" id="seven-claims-guide">Where to check Dietz's seven claims</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz assigns the following scores to his seven claims. The six executable audits examine specific mathematical and computational propositions; the accompanying source analyses identify further mechanisms and experiments to investigate. Follow the links to each finding.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Dietz's claim</th><th>Assigned score</th><th>Where to check</th></tr></thead><tbody><tr><td>1. <a href="#claim-1-bubble-insertion-and-selection-sort-defect-handling">Defect handling</a></td><td>66.7%</td><td>Source-code comparison and matched ablation proposal</td></tr><tr><td>2. <a href="#1-a-three-element-counterexample-to-the-universal-inversion-claim">Delayed gratification</a></td><td>13.5%</td><td>Executable inversion audit and earlier barrier experiments</td></tr><tr><td>3. <a href="#4-when-does-stability-predict-a-flat-0-50">Algotype clustering</a></td><td>86.5%</td><td>Executable counterexample and exact chance baselines</td></tr><tr><td>4. <a href="#3-the-nearest-relative-fish-result-goes-the-other-way">Fish morphospace</a></td><td>96.1%</td><td>Recalculated statistics and broader model comparisons</td></tr><tr><td>5. <a href="#claim-5-bioelectric-memory-in-two-headed-planarians">Planarian memory</a></td><td>95%</td><td>Biological source analysis and proposed interventions</td></tr><tr><td>6. <a href="#claim-6-picasso-tadpoles-and-craniofacial-correction">Tadpole remodeling</a></td><td>95%</td><td>Target-parameter analysis and proposed interventions</td></tr><tr><td>7. <a href="#5-an-optimum-a-model-was-given-cannot-independently-discover-itself">Xenobot replication</a></td><td>90.1%</td><td>Executable parameter test and biological context</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading {"anchor":"1-a-three-element-counterexample-to-the-universal-inversion-claim"} -->
+<h2 class="wp-block-heading" id="1-a-three-element-counterexample-to-the-universal-inversion-claim">1. A three-element counterexample to the universal inversion claim</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz’s <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md#L67-L86">verdict on Claim 2</a> says the change in total inversions is <strong>“ΔI = −1 on every single swap”</strong>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Start with the array <span class="math inline">\([3,2,1]\)</span>. An inversion is a pair of values in the wrong ascending order. There are three: <span class="math inline">\((3,2)\)</span>, <span class="math inline">\((3,1)\)</span>, and <span class="math inline">\((2,1)\)</span>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Exchange the first and last elements. The result is <span class="math inline">\([1,2,3]\)</span>. No inversions remain. One exchange has removed three inversions, not one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725983,"sizeSlug":"full","linkDestination":"none","anchor":"plate-2"} -->
+<figure class="wp-block-image size-full" id="plate-2"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-inversion.png" alt="Before [3,2,1], all three inverted pairs are drawn as arcs; after [1,2,3] no inverted pairs remain." class="wp-image-218725983"/><figcaption class="wp-element-caption"><strong>Figure 2.</strong> The arcs identify each inverted pair. The exchange removes all three. The video below replays the exchange.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:video {"id":218725979,"autoplay":true,"loop":true,"muted":true,"playsInline":true,"controls":true} -->
+<figure class="wp-block-video"><video autoplay controls loop muted playsinline src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-nonadjacent-exchange.mp4"></video><figcaption class="wp-element-caption">Animation: one nonadjacent swap removes three inversions.</figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:paragraph -->
+<p>Selection cells can make this admissible nonadjacent exchange: the smaller right-hand value can swap with the larger value at target position zero. Dietz distinguishes these exchanges from neighboring bubble exchanges.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Dietz correctly restricts the theorem to adjacent exchanges in his earlier bubble-sort discussion. His <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/audit_platonic_space_claims.py#L194-L235">ablation program</a> uses the weaker downhill condition for selection swaps, and the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/figures/platonic_claims_ablation_metrics.json#L11-L25">saved metrics</a> report an inversion-change range of <strong><span class="math inline">\([-35,-1]\)</span></strong>. Yet his <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#L125">main audit repeats the exact assertion</a> when discussing the sufficiency of the dynamics. Restrict the verdict to adjacent inverted swaps.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The general theorem</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Let <span class="math inline">\(a\)</span> be a finite list of totally ordered keys. Define the strict inversion count</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center"><span class="math display">\[I(a)=\sum_{p&lt;q}\mathbf{1}[a_p&gt;a_q]\]</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Choose indices <span class="math inline">\(i&lt;j\)</span> with <span class="math inline">\(x=a_i&gt;y=a_j\)</span>. Exchange the endpoints. Let <span class="math inline">\(k\)</span> count the intervening values strictly between <span class="math inline">\(y\)</span> and <span class="math inline">\(x\)</span>, and let <span class="math inline">\(e\)</span> count intervening values equal to either endpoint. Then</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center"><span class="math display">\[\Delta I=-1-2k-e\]</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Proof.</strong> The inversion between the exchanged endpoints disappears, contributing minus one. Pairs containing neither endpoint do not change. For an element outside the interval from <span class="math inline">\(i\)</span> to <span class="math inline">\(j\)</span>, its two comparisons with the exchanged values retain the same combined inversion count. An intervening value strictly between <span class="math inline">\(y\)</span> and <span class="math inline">\(x\)</span> removes two inversions. An intervening value equal to either endpoint removes one. Every other intervening value contributes zero. Summing these changes gives the formula. This covers all pair types, so the result holds for any finite list satisfying the assumptions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>For distinct keys, <span class="math inline">\(e=0\)</span>. For adjacent inverted exchanges, <span class="math inline">\(k\)</span> and <span class="math inline">\(e\)</span> both vanish, giving exactly minus one. Every strictly inverted exchange decreases total inversions under the common ascending-order objective. This elementary theorem supplies no new causal mechanism.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The program enumerates every permutation of two through seven distinct keys and every inverted exchange, and also tests lists of lengths two through six over the alphabet <span class="math inline">\(\{0,1,2\}\)</span> containing at least one repeated key. It uses direct pair counting and an independent merge-count implementation to check the formula. The C implementation independently generates the same finite input spaces, counts actual exchanges and compares every individual array, pair of indices and inversion change with the Python records.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>Domain</th>
+<th class="has-text-align-right" data-align="right">Exchanges checked</th>
+<th class="has-text-align-right" data-align="right">Violations of <span class="math inline">\(\Delta I=-1\)</span></th>
+<th class="has-text-align-right" data-align="right">Non-decreasing inversion count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adjacent, distinct keys</td>
+<td class="has-text-align-right" data-align="right">17,203</td>
+<td class="has-text-align-right" data-align="right">0</td>
+<td class="has-text-align-right" data-align="right">0</td>
+</tr>
+<tr>
+<td>Nonadjacent, distinct keys</td>
+<td class="has-text-align-right" data-align="right">41,799</td>
+<td class="has-text-align-right" data-align="right">20,799</td>
+<td class="has-text-align-right" data-align="right">0</td>
+</tr>
+<tr>
+<td>Lists containing repeated keys</td>
+<td class="has-text-align-right" data-align="right">4,635</td>
+<td class="has-text-align-right" data-align="right">2,637</td>
+<td class="has-text-align-right" data-align="right">0</td>
+</tr>
+<tr>
+<td>Total</td>
+<td class="has-text-align-right" data-align="right">63,637</td>
+<td class="has-text-align-right" data-align="right">23,436</td>
+<td class="has-text-align-right" data-align="right">0</td>
+</tr>
+</tbody>
+</table></figure>
+<!-- /wp:table -->
+
+<!-- wp:image {"id":218725978,"sizeSlug":"full","linkDestination":"none","anchor":"plate-3"} -->
+<figure class="wp-block-image size-full" id="plate-3"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-counts.png" alt="23,436 of 63,637 inverted exchanges violate the exact claim. No exchange increased total inversions. Percentages are within each enumeration domain." class="wp-image-218725978"/><figcaption class="wp-element-caption"><strong>Figure 3.</strong> Each bar is normalized within its enumeration domain. Teal means exactly −1; red means a different negative change. All 63,637 individual records agree between Python and C.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>The violations constitute 36.83% of the finite enumeration. The proof establishes the general result; the three-element counterexample alone refutes the unrestricted assertion, even if the other 63,636 tests were never run.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Two rulers, two questions</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz’s example <span class="math inline">\([2,4,1,3]\to[2,1,4,3]\)</span> is correct. Total inversions decrease from three to two, while adjacent descending pairs increase from one to two. The test suite confirms his example for an unconstrained array.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725982,"sizeSlug":"full","linkDestination":"none","anchor":"plate-4"} -->
+<figure class="wp-block-image size-full" id="plate-4"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-rulers.png" alt="Dietz’s example is correct: the total number of inversions falls from 3 to 2 while adjacent descending pairs rise from 1 to 2." class="wp-image-218725982"/><figcaption class="wp-element-caption"><strong>Figure 4.</strong> Dietz’s correct four-element example. Pairwise disorder decreases while adjacent drops increase.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:video {"id":218725985,"autoplay":true,"loop":true,"muted":true,"playsInline":true,"controls":true} -->
+<figure class="wp-block-video"><video autoplay controls loop muted playsinline src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-two-rulers.mp4"></video><figcaption class="wp-element-caption">Animation: the same swap decreases total inversions while increasing adjacent drops.</figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:paragraph -->
+<p>Zhang, Goldstein and Levin define their Monotonicity Error using neighboring drops in <a href="https://doi.org/10.1177/10597123241269740">Equation 3 of the original paper</a>. Therefore the observed rise in their metric is genuine under their operational definition. A different potential function exposes why that rise need not indicate a global increase in pairwise disorder or an ability to plan ahead. Calling one the uniquely <em>true</em> energy requires an independent justification of which quantity is the intended objective. A Lyapunov function is not, just by being monotone, a physical energy in joules or a demonstration of psychological gratification.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-2-delayed-gratification-in-sorting-algorithms"} -->
+<h3 class="wp-block-heading" id="claim-2-delayed-gratification-in-sorting-algorithms">Frozen barriers and the two measures of progress</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Two rulers can disagree without either being haunted. Different potential functions explain apparent detours without a new source of causation. Frozen cells restrict legal transitions, so local minima depend on the allowed moves as well as the potential function; a descent theorem does not establish what every implementation can do.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In the earlier <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">November technical response</a>, I enumerated 59,002 inverted exchanges on distinct-key permutations through seven elements, now included in the larger 63,637-exchange audit above. I also reported twenty targeted runs with a fixed middle barrier in <span class="math inline">\([3,2,1]\)</span>: Bubble and Insertion cells remained unable to cross it while Selection crossed it in all twenty runs, removing three inversions. A nonadjacent exchange across a barrier is distinct from a cell walking around it; the result demonstrates the former. For a behavioral account of delayed gratification, specify the allowed transitions, perturbation, response metric and comparator.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"2-fourteen-executions-do-not-establish-fourteen-perfect-replications"} -->
+<h2 class="wp-block-heading" id="2-fourteen-executions-do-not-establish-fourteen-perfect-replications">2. Fourteen executions do not establish fourteen perfect replications</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz’s corrected <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md#L14-L31">Claim 1</a> retains “replicate 100%”, although his <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#L150-L158">clarifications</a> accurately redefine <code>EXECUTED</code> as recording a completed comparison.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The new audit parses the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/validate_kymograph_and_paper.py#L264-L406">validator’s benchmark definitions</a> and independently reads its <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv">saved CSV</a>. All fourteen definitions contain a literal <code>EXECUTED</code> status. None of the fourteen displayed reproduced values equals its displayed published value exactly. The largest reported relative discrepancy is 34.11%; another is 11.71%.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The number of acceptable results depends on the tolerance:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>Illustrative tolerance</th>
+<th class="has-text-align-right" data-align="right">Comparisons within tolerance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact equality of displayed values</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(0/14\)</span></td>
+</tr>
+<tr>
+<td>1%</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(7/14\)</span></td>
+</tr>
+<tr>
+<td>5%</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(12/14\)</span></td>
+</tr>
+<tr>
+<td>10%</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(12/14\)</span></td>
+</tr>
+<tr>
+<td>15%</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(13/14\)</span></td>
+</tr>
+<tr>
+<td>35%</td>
+<td class="has-text-align-right" data-align="right"><span class="math inline">\(14/14\)</span></td>
+</tr>
+</tbody>
+</table></figure>
+<!-- /wp:table -->
+
+<!-- wp:image {"id":218725975,"sizeSlug":"full","linkDestination":"none","anchor":"plate-5"} -->
+<figure class="wp-block-image size-full" id="plate-5"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-benchmarks.png" alt="Reported relative errors range from 0.26% to 34.11%; twelve fall within the illustrative five percent threshold. No scientific threshold is assigned by this chart." class="wp-image-218725975"/><figcaption class="wp-element-caption"><strong>Figure 5.</strong> All fourteen reported errors are taken from Dietz’s saved CSV. Use the tolerance slider in the downloaded interactive edition to explore acceptance thresholds.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>The program reports discrepancies calculated from displayed rounded values and relative errors stored by Dietz. Scientific acceptance requires justified criteria for each quantity, including precision and sampling uncertainty. Bit-identical language ports sharing inputs, completed comparisons and agreement with empirical benchmarks are distinct achievements.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://doi.org/10.17226/25303">National Academies’ 2019 report</a> distinguishes computational reproducibility from replication with independently obtained data. Terminology varies in computer science, where reproducing a simulation is sometimes called replication, but neither vocabulary turns execution into successful numerical validation. Barr and colleagues’ <a href="https://doi.org/10.1109/TSE.2014.2372785">survey of the test oracle problem</a> explains the separate need for a means of distinguishing acceptable outputs from unacceptable ones.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The test suite includes a positive control of zero error, a boundary case at the stipulated tolerance, and a deliberately fabricated 900% discrepancy. It also mutates the source status assignment into a conditional expression to verify that our syntax-tree detector stops reporting it as an unconditional literal.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"3-the-nearest-relative-fish-result-goes-the-other-way"} -->
+<h2 class="wp-block-heading" id="3-the-nearest-relative-fish-result-goes-the-other-way">3. The nearest-relative fish result goes the other way</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>In the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md#L153-L165">corrected companion’s fish section</a>, Dietz reports that copying the nearest relative won by four percent, accompanied by a p-value of approximately 0.061. That p-value makes the target identifiable: it is the calibrated body-depth comparison H2, rather than one of the individual phylogenetic-distance bins, some of which do favor the nearest-relative model.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>His <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig">outcome record</a>, <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson_blind_test_results.json">per-species data</a> and <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson/score_blind_predictions.py#L205-L216">scoring program</a> permit an independent check.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I recalculated the medians using all 1,122 qualifying species with a training relative less than 50 million years away. The error is the absolute difference between predicted and observed maximum body depth divided by standard length, after the study’s calibration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>Predictor</th>
+<th class="has-text-align-right" data-align="right">Median absolute error (lower is better)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full 30-dimensional model</td>
+<td class="has-text-align-right" data-align="right">0.038344403085</td>
+</tr>
+<tr>
+<td>Nearest training relative</td>
+<td class="has-text-align-right" data-align="right">0.039993472299</td>
+</tr>
+<tr>
+<td>Clade consensus</td>
+<td class="has-text-align-right" data-align="right">0.092706055173</td>
+</tr>
+</tbody>
+</table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The full model reduced median error relative to the nearest-relative predictor by 4.123345934%. The independently calculated paired Wilcoxon positive-rank sum is 298,184.5; using the same one-sided, tie-adjusted normal approximation gives <span class="math inline">\(p=0.060681987015\)</span>. The registered threshold is <span class="math inline">\(\alpha=0.01\)</span>. <span class="math inline">\(H_2\)</span> does not meet the registered criterion. A local independent SciPy calculation also returned 298,184.5 and <span class="math inline">\(p=0.0606819870148897\)</span>; SciPy is not needed by the public runner.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725976,"sizeSlug":"full","linkDestination":"none","anchor":"plate-6"} -->
+<figure class="wp-block-image size-full" id="plate-6"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-fish.png" alt="Median absolute error: full model 0.038344, nearest relative 0.039993, clade consensus 0.092706. One-sided p = 0.060682, above alpha 0.01." class="wp-image-218725976"/><figcaption class="wp-element-caption"><strong>Figure 6.</strong> Reanalysis of 1,122 saved qualifying records. The chart preserves the full model’s numerical advantage and the unsuccessful registered superiority test.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><strong>The registered test establishes neither superiority nor equivalence.</strong> Dietz’s scoring program and outcome record correctly describe the positive improvement; his companion reverses it. A p-value cannot reverse the sign of an observed effect. See Wasserstein and Lazar’s <a href="https://doi.org/10.1080/00031305.2016.1154108">American Statistical Association statement on p-values</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The larger improvement over consensus also belongs to the full 30-dimensional predictor, distinct from the seven-mode Thompson submodel tested elsewhere. Report <span class="math inline">\(H_2\)</span> with its observed direction and registered outcome.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-4-d-arcy-thompson-s-fish-morphospace"} -->
+<h3 class="wp-block-heading" id="claim-4-d-arcy-thompson-s-fish-morphospace">From fish geometry to a vertebrate law</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The wider morphospace claim also needs attention. Thompson's transformations offer explanatory compression, but Dietz's reported 93.5–98.9% alignment and the 57.9% of between-species variance explained by seven modes measure different things. Trained PCA explains 86.2% on the reported comparison. The hornet-wing transfer failed. The fish sample and <a href="https://doi.org/10.1371/journal.pone.0112732">Claverie and Wainwright</a>'s dominant elongation axis provide a starting point for a broader test, which should compare matched model complexity, independent clades, homologous landmarks, alternative smooth transformations and developmental interventions. Calling the result a quantitative law of vertebrate evolution runs ahead of that test. Claims about decades of evolutionary biology and uniquely required curves need their own historical and comparative evidence.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"4-when-does-stability-predict-a-flat-0-50"} -->
+<h2 class="wp-block-heading" id="4-when-does-stability-predict-a-flat-0-50">4. When does stability predict a flat 0.50?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz’s <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md#L90-L113">Claim 3</a> correctly observes that duplicate-key stability cannot explain transient clustering with unique keys.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The more general assertion that a stability account necessarily yields a flat 0.50 requires additional assumptions. A stable sort preserves the relative order of records sharing a key. It can change which labels are adjacent across different keys. Consider the records <span class="math inline">\([(2,B),(1,B),(2,S),(1,S)]\)</span>. Stable sorting by key yields <span class="math inline">\([(1,B),(1,S),(2,B),(2,S)]\)</span>. The order of equal-key records survives, while the proportion of neighboring labels that match falls from two-thirds to zero. No label-aware sorting rule is needed.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725977,"sizeSlug":"full","linkDestination":"none","anchor":"plate-7"} -->
+<figure class="wp-block-image size-full" id="plate-7"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-clustering.png" alt="Stable sort preserves B before S for each key while global matching adjacency drops from two-thirds to zero." class="wp-image-218725977"/><figcaption class="wp-element-caption"><strong>Figure 7.</strong> A four-record counterexample to invariance of adjacency under stable sorting.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:video {"id":218725987,"autoplay":true,"loop":true,"muted":true,"playsInline":true,"controls":true} -->
+<figure class="wp-block-video"><video autoplay controls loop muted playsinline src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-stable-sort.mp4"></video><figcaption class="wp-element-caption">Animation: stable sorting changes matching adjacency from <span class="math inline">\(\frac23\)</span> to <span class="math inline">\(0\)</span>.</figcaption></figure>
+<!-- /wp:video -->
+
+<!-- wp:paragraph -->
+<p>There is also a small but exact baseline distinction. For eighty cells with forty B and forty S labels assigned uniformly without replacement, the chance that any specified neighboring pair has matching labels is</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center"><span class="math display">\[\frac{40\cdot39+40\cdot39}{80\cdot79}=\frac{39}{79}\approx0.493671\]</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If the number of matching adjacent pairs is divided by eighty, as in <a href="https://doi.org/10.1177/10597123241269740">Zhang et al.’s Equation 6</a>, the expected value is <span class="math inline">\(\frac{39}{80}=0.4875\)</span>. Independent fair label assignment instead produces an expected neighboring-pair fraction of exactly one-half, or <span class="math inline">\(\frac{79}{160}=0.49375\)</span> when dividing by eighty. These are distinct nulls. Under independently assigned labels and a deterministic label-blind stable sort, the sorted label sequence has the same distribution as before conditional on the keys; chance-level expected aggregation can indeed follow. It does not follow from stability alone, nor does expected chance imply every realized array is at chance.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725980,"sizeSlug":"full","linkDestination":"none","anchor":"plate-8"} -->
+<figure class="wp-block-image size-full" id="plate-8"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-nulls.png" alt="Balanced fixed labels yield 49.3671% per pair and 48.75% per cell; independent fair labels yield 50% per pair and 49.375% per cell." class="wp-image-218725980"/><figcaption class="wp-element-caption"><strong>Figure 8.</strong> The bars begin at zero. The close values are distinguished by their exact fractions in the text.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>The original paper's equal-algotype control and Dietz’s ablations are relevant to estimating these baselines.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-3-algotype-clustering-and-a-withdrawn-explanation"} -->
+<h3 class="wp-block-heading" id="claim-3-algotype-clustering-and-a-withdrawn-explanation">The withdrawn explanation and the comparison Dietz still owes</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz's revised companion acknowledges my withdrawal of the earlier stability explanation:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Nathan Sweet had offered a version of that account and has since withdrawn it, so the 0.50 below is the implication of the account, not a forecast placed next to his name.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I withdrew that explanation before the November exchange. Dietz's reported transient clustering on unique keys, type-dependent movement, selection pointers and tie treatment motivate a mechanistic comparison of cluster formation and persistence. Reproduce and vary the scheduler, tie policy, label assignment, aggregation denominator and matched movement opportunities, including restoration after perturbation. His claim that the critics made a “bigger mistake” than the dualists requires a common measure of error. He supplies none.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"5-an-optimum-a-model-was-given-cannot-independently-discover-itself"} -->
+<h2 class="wp-block-heading" id="5-an-optimum-a-model-was-given-cannot-independently-discover-itself">5. An optimum a model was given cannot independently discover itself</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/models/2020-kriegman-xenobot-evolutionary-biobots.py#L452-L460">model source</a> contains this schematic efficiency term, with <span class="math inline">\(\theta\)</span> the numerical angle in degrees:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center"><span class="math display">\[\eta(\theta)=6+12.5\exp\!\left[-\left(\frac{\theta-65}{26}\right)^2\right]\]</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The square is nonnegative, so the exponential is at most one, with equality only at 65 degrees. The unique maximum is 18.5. The additional spill factor is at most one and equals one there, so the positive compacted-cell curve also attains its maximum at that angle.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The test varies the center over 35, 65 and 80 degrees, verifying the corresponding maxima on the five-degree grid using exact rational exponents. At the original center, the model returns efficiency 18.5, a compacted-cell estimate of 222 and a floor estimate of four daughter generations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725986,"sizeSlug":"full","linkDestination":"none","anchor":"plate-9"} -->
+<figure class="wp-block-image size-full" id="plate-9"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-xenobot.png" alt="Gaussian efficiency function is maximized at its specified center of 65 degrees. The optional control changes only the center, not biological data." class="wp-image-218725986"/><figcaption class="wp-element-caption"><strong>Figure 9.</strong> Schematic Gaussian efficiency term with its center set to 65 degrees.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>A Gaussian peaking at its supplied center is elementary mathematics. If that center came from empirical observations, use them for calibration and validate the model on independent data, accounting for any dependence between the two.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-7-xenobots-and-kinematic-self-replication"} -->
+<h3 class="wp-block-heading" id="claim-7-xenobots-and-kinematic-self-replication">The angle correction and the biological evidence</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The earlier main text used 105 degrees; both revised texts use 65. The earlier companion attributed the 105-degree optimum to two fluid simulations; the revision describes the centered model and Stokes runs using the same angle. The latter are a distinct mechanistic implementation requiring their own sensitivity and validation audit. Derive capture efficiency from specified geometry and fluid dynamics, freeze parameters, then predict withheld angles. The <a href="https://doi.org/10.1073/pnas.1910837117">2020 design paper</a> and <a href="https://doi.org/10.1073/pnas.2112672118">2021 kinematic-replication paper</a> describe the experimental platforms and limited replication under supplied-cell conditions; my <a href="https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/">xenobot evidence audit</a> examines those results.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In his individually attributed <a href="https://doi.org/10.1089/soro.2022.0142">commentary on biological robots</a>, xenobot coauthor Douglas Blackiston reports removing his name from misleading press accounts after unsuccessful efforts to correct them. The same risk arises when a stipulated engineering optimum is publicized as a discovered biological law. Identify the design inputs, fitted quantities and withheld predictions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"6-the-arithmetic-is-correct-what-does-it-measure"} -->
+<h2 class="wp-block-heading" id="6-the-arithmetic-is-correct-what-does-it-measure">6. The arithmetic is correct. What does it measure?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz’s <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#L49-L63">main scoreboard</a> contains two seven-term means. I reproduced both using exact rational arithmetic:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Overall assigned-score mean: <span class="math inline">\(\frac{5429}{70}\%=77.557142857\ldots\%\approx77.6\%\)</span>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Structural-score mean: <span class="math inline">\(\frac{881}{10}\%=88.1\%\)</span> for the displayed inputs.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>A mean of seven assigned scores describes those scores, rather than a probability of nonphysical causation or a fraction of the hypothesis established. A common numerical range does not establish a common measured construct. How were scores calibrated, how would rivals score, and which observations changed when the extra mechanism was included?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Here is a precise conditional result. Let <span class="math inline">\(D\)</span> and <span class="math inline">\(D+P\)</span> denote competing whole models, where <span class="math inline">\(P\)</span> is the additional proposed Platonic causal contribution. For observed evidence <span class="math inline">\(E\)</span> with positive probability under both models, the Bayes factor comparing them is</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center"><span class="math display">\[\mathrm{BF}_{D+P,D}(E)=\frac{\Pr(E\mid D+P)}{\Pr(E\mid D)}\]</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Equal likelihoods leave prior odds unchanged: the Bayes factor is one. For a sequence of observations, equality must hold for the joint likelihood, not merely each marginal. Counting successful predictions cannot change that result. The software checks this example in exact rational arithmetic: B adds a hypothetical commitment to A while C makes different predictions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th class="has-text-align-right" data-align="right">A</th>
+<th class="has-text-align-right" data-align="right">B</th>
+<th class="has-text-align-right" data-align="right">C</th>
+<th class="has-text-align-right" data-align="right">Bayes factor B/A</th>
+<th class="has-text-align-right" data-align="right">Bayes factor C/A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Success</td>
+<td class="has-text-align-right" data-align="right">75%</td>
+<td class="has-text-align-right" data-align="right">75%</td>
+<td class="has-text-align-right" data-align="right">90%</td>
+<td class="has-text-align-right" data-align="right">1</td>
+<td class="has-text-align-right" data-align="right">1.2</td>
+</tr>
+<tr>
+<td>Failure</td>
+<td class="has-text-align-right" data-align="right">25%</td>
+<td class="has-text-align-right" data-align="right">25%</td>
+<td class="has-text-align-right" data-align="right">10%</td>
+<td class="has-text-align-right" data-align="right">1</td>
+<td class="has-text-align-right" data-align="right">0.4</td>
+</tr>
+</tbody>
+</table></figure>
+<!-- /wp:table -->
+
+<!-- wp:image {"id":218725974,"sizeSlug":"full","linkDestination":"none","anchor":"plate-10"} -->
+<figure class="wp-block-image size-full" id="plate-10"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-bayes.png" alt="Illustrative likelihoods, not empirical estimates: A and B assign 75% success; C assigns 90%. Bayes factors B/A are 1 for both outcomes." class="wp-image-218725974"/><figcaption class="wp-element-caption"><strong>Figure 10.</strong> Hypothetical likelihoods used in the deterministic countermodel.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Neither outcome changes the relative odds of A and B; either changes the odds of A and C. This countermodel defeats the inference from shared predictive success alone to comparative advantage.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is a problem of comparative evidential underdetermination and, where causal effects are the target, identification. The <a href="https://plato.stanford.edu/entries/scientific-underdetermination/">Stanford Encyclopedia of Philosophy discussion of underdetermination</a> explains the general issue; <a href="https://doi.org/10.2202/1557-4679.1203">Pearl’s causal-inference introduction</a> explains why causal claims depend on identifying assumptions and appropriate observational or interventional evidence. A meaningful score could be developed by specifying what is measured, an independently justified rubric, serious alternative models, and the observations that would make each model lose.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Dietz also argues in his <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#L125">main article</a> that the AI auditor’s inability to access a proposed nonphysical domain makes its zero score a lower bound. Zero is indeed a trivial lower bound on a nonnegative scale. The additional implication that a better measurement would earn positive points needs evidence. The software checks illustrative countermodels: a score of zero may remain zero or rise to ten; an interior score of fifty can be revised to forty, fifty or sixty. The examples demonstrate why the direction of a measurement bias requires independent calibration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725984,"sizeSlug":"full","linkDestination":"none","anchor":"plate-11"} -->
+<figure class="wp-block-image size-full" id="plate-11"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/dietz-audit-scores.png" alt="Both means are correctly rounded; their calibration and causal interpretation remain separate questions." class="wp-image-218725984"/><figcaption class="wp-element-caption"><strong>Figure 11.</strong> Arithmetic verified; the evidential interpretation remains conditional on the measurement and comparison model.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Dietz reports zero earned dualist points. The additional cause still requires a demonstrated comparative advantage.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"additional-source-and-model-audits"} -->
+<h2 class="wp-block-heading" id="additional-source-and-model-audits">Three further claims: source and model analysis</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-1-bubble-insertion-and-selection-sort-defect-handling"} -->
+<h3 class="wp-block-heading" id="claim-1-bubble-insertion-and-selection-sort-defect-handling">Claim 1: defect handling</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz acknowledges Bubble sort’s FREEZE check and Selection sort’s explicit advance of a pointer past a frozen target. He identifies an additional Insertion sort prefix reset (<code>prev = -1</code>). Inspect the <a href="https://github.com/Zhangtaining/cell_research/blob/1fd2bd5921c1f6b423a71f691d5189106a8a1020/modules/multithread/InsertionSortCell.py#L74">original Insertion-sort code at the pinned commit</a> and the <a href="https://github.com/Zhangtaining/cell_research/blob/1fd2bd5921c1f6b423a71f691d5189106a8a1020/modules/multithread/SelectionSortCell.py">Selection-sort implementation</a>. Why does a defect-specific pointer skip receive different treatment from a defect-specific prefix reset when the question concerns operations added to deal with defects? Distinguish a swap precondition from a check after failure, fix Levin’s exact claim, and define the scoring rule before grading. Ablate the branches under matched schedules and frozen-cell locations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If detecting a frozen target and advancing a pointer counts as defect handling “for free,” my exception handlers have apparently been practicing metaphysics for thirty years.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-5-bioelectric-memory-in-two-headed-planarians"} -->
+<h3 class="wp-block-heading" id="claim-5-bioelectric-memory-in-two-headed-planarians">Claim 5: bioelectric memory in planarians</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Bioelectric manipulation alters regeneration. Read the companion’s claim about every treated worm growing two heads against the actual distributions, including cryptic states and stochastic responses in <a href="https://doi.org/10.1016/j.ydbio.2009.12.012">Oviedo et al. (2010)</a>, <a href="https://doi.org/10.1016/j.chembiol.2010.11.012">Beane et al. (2011)</a>, and <a href="https://doi.org/10.1016/j.biosystems.2021.104511">Cervera, Levin &amp; Mafé (2021)</a>. Absence of deliberate genome editing establishes no comprehensive genetic invariance.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A voltage-bistability model shows how a proposed mechanism could preserve a regenerative state. Publish outcome distributions and test physiological, chemical and developmental rivals by intervention. Identify the additional prediction that requires <span class="math inline">\(P\)</span>. My <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/">analysis of Douglas Brash’s Chladni plate challenge</a> develops such comparisons for regenerative memory.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A clinician needs to know which intervention changes a phenotype, in which organisms, at what dose and with what adverse effects. Bistability in a reduced model is insufficient for those decisions. Levin’s <a href="https://doi.org/10.3390/philosophies11050161"><em>Ingressing Minds</em></a> envisages medical and engineering applications. A team that mistakes evidence for a biological dependency for evidence of an external cause could misdirect its next experiment or exaggerate its clinical prospects. Measure the causal dependencies and safety in the actual preparation. The dated correspondence and proposed tests in my <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/">audit of Levin and Resnik’s Mind Everywhere paper</a> make that problem concrete.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"claim-6-picasso-tadpoles-and-craniofacial-correction"} -->
+<h3 class="wp-block-heading" id="claim-6-picasso-tadpoles-and-craniofacial-correction">Claim 6: craniofacial correction</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://doi.org/10.1002/dvdy.23770">Vandenberg, Adams &amp; Levin</a> and <a href="https://doi.org/10.1242/dev.175893">Pinet et al.</a> document craniofacial correction and remodeling. The model supplies a desired target <span class="math inline">\(X^*\)</span> and moves landmarks toward it. Change <span class="math inline">\(X^*\)</span> and compare the resulting predictions with biological data. If the model follows whichever target it is given, it has yet to explain how the organism establishes that target.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If I enter my address into a satellite navigation system and it takes me home, I have hardly discovered the origin of my address in a higher plane. The medical question is how tissue chooses, encodes or revises its target. An experiment directed at an external supplier on the strength of this model risks overlooking the developmental control process.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"run-the-tests-yourself"} -->
+<h2 class="wp-block-heading" id="run-the-tests-yourself">Run the tests yourself</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The downloadable research supplement contains <code>run-linux.sh</code>, <code>audit.py</code>, <code>oracle.c</code>, the regression tests, the pinned source manifest, the saved benchmark data, the extracted fish records, and a machine-readable results file. After extracting the ZIP, enter the <code>deterministic-claim-audit</code> directory and run:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>sh run-linux.sh</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>This runs sixteen regression tests and six substantive audits offline, emitting JSON to standard output. Only Python 3.9 or newer and its standard library are required: no extra packages, accounts, API keys, GPUs or LLMs. To install missing prerequisites, compile the independent C oracle and retrieve pinned upstream records over HTTPS:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>sh run-linux.sh --install --cross-check --verify-upstream --summary &gt; my-results.json</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>Installation is opt-in and uses the distribution’s package manager. Online verification checks source identities against bundled files and the full fish record against its supplied projection, without executing Dietz’s programs. To run the cross-language check offline without installing software:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>sh run-linux.sh --cross-check --summary &gt; my-results.json
+cmp results.json my-results.json</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p>Compare bytes in the same cross-check mode and environment; inspect differences across environments. Integer and rational outputs are exact; the Wilcoxon approximation uses platform floating-point math, reported to twelve decimal places. The <code>--summary</code> flag and runtime logs use standard error, preserving valid JSON on standard output. Exit zero means the requested checks completed, including detected counterexamples; nonzero means execution or verification failed.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The reference run used Debian 13, Python 3.13.5 and a local C compiler. The updated regression suite passed all sixteen tests. Two executions with the C check enabled produced byte-identical results. The other distribution installation branches are documented but have not yet been exercised on real installations; network retrieval is a separate verification mode. The full 7 MB fish JSON was inspected through a GitHub connector and projected into the bundled 1,122-row fixture; the full file’s Git blob identity can be independently rechecked by the online mode. The archived benchmark data and other bundled source files passed local Git blob and SHA-256 checks.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Reading the output</h3>
+<!-- /wp:heading -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>DETERMINISTIC CLAIM AUDIT 0.3.0 | d699b9617a29
+1 INVERSION: 23,436/63,637 tested inverted exchanges violate delta=-1; minimal delta=-3; C matched 63,637 individual records.
+2 BENCHMARKS: 14 literal EXECUTED statuses; 0 exact displayed matches; 12/14 within illustrative 5%.
+3 FISH: n=1122; full=0.038344403085; nearest=0.039993472299; reduction=4.123345934%; p=0.060681987015; alpha=0.01; H2 pass=False.
+4 CLUSTERING: stable adjacency 2/3 -&gt; 0; balanced null=39/79 per pair, 39/80 per cell.
+5 XENOBOT: stipulated centers and maxima {&#x27;35&#x27;: [35], &#x27;65&#x27;: [65], &#x27;80&#x27;: [80]}; eta(65)=18.5; schematic only.
+6 SCORES: means 77.6%, 88.1%; equal-likelihood Bayes factors {&#x27;failure&#x27;: &#x27;1&#x27;, &#x27;success&#x27;: &#x27;1&#x27;}; lower-bound examples are illustrative.
+Execution success is not scientific acceptance. JSON on stdout; this summary on stderr.</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:paragraph -->
+<p><strong>Reference output.</strong> Terminal summary from the verified cross-check run.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>JSON section</th>
+<th>Expected result</th>
+<th>What follows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>inversion</code></td>
+<td><span class="math inline">\(\Delta I=-3\)</span>; 23,436 violations in 63,637 exchanges; zero non-decreasing inverted exchanges</td>
+<td>Unrestricted −1 claim is false; the adjacent theorem and the weaker downhill result survive.</td>
+</tr>
+<tr>
+<td><code>two_rulers</code></td>
+<td>Inversions <span class="math inline">\(3\to2\)</span>; adjacent drops <span class="math inline">\(1\to2\)</span></td>
+<td>The measures can disagree on the same actual swap.</td>
+</tr>
+<tr>
+<td><code>benchmarks</code></td>
+<td>14 literal EXECUTED statuses; 0 exact displayed matches; <span class="math inline">\(12/14\)</span> within illustrative 5%</td>
+<td>Execution does not establish scientific acceptance.</td>
+</tr>
+<tr>
+<td><code>fish</code></td>
+<td>Full model error 0.038344; nearest 0.039993; <span class="math inline">\(p=0.060682\)</span>; <span class="math inline">\(H_2\)</span> criterion not met</td>
+<td>Numerical direction reversed in prose; registered superiority not established.</td>
+</tr>
+<tr>
+<td><code>clustering</code></td>
+<td><span class="math inline">\(\frac23\to0\)</span>; balanced null <span class="math inline">\(\frac{39}{79}\)</span> per pair or <span class="math inline">\(\frac{39}{80}\)</span> per cell</td>
+<td>Stability alone does not determine aggregation.</td>
+</tr>
+<tr>
+<td><code>xenobot</code></td>
+<td>Maxima at stipulated <span class="math inline">\(35^\circ,\ 65^\circ,\ 80^\circ\)</span></td>
+<td>This efficiency equation recovers its own center.</td>
+</tr>
+<tr>
+<td><code>scores</code></td>
+<td>77.6%, 88.1%; equal-likelihood Bayes factor 1</td>
+<td>Averages correct; no comparative likelihood advantage under the stated condition.</td>
+</tr>
+<tr>
+<td><code>source_integrity</code></td>
+<td>Ten bundled blobs checked; projection checksum checked</td>
+<td>The offline fixture is not the entire upstream fish record.</td>
+</tr>
+</tbody>
+</table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The regression suite checks the auditors themselves: it rejects an invented 900% discrepancy, checks the tolerance boundary and mutated status expression, cross-checks the inversion formula and reverses the fish contrast to verify direction. The package contains the full regression list and reference output.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-would-change-my-conclusion"} -->
+<h2 class="wp-block-heading" id="what-would-change-my-conclusion">What would change my conclusion?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A correction restricting the inversion statement to adjacent inverted exchanges would resolve the exact mathematical contradiction. A scope-matched replication criterion supported by the original benchmark uncertainties, and a rerun satisfying it, would address the stronger benchmark claim. The fish comparison could be repaired by reporting its correct numerical direction and registered outcome. Independently justified clustering nulls and causal interventions could establish the proposed transport mechanism more precisely. A xenobot model predicting new observations outside the data used to set its center could earn independent validation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Most importantly, I would change my assessment of causal Platonism if a specified additional causal mechanism consistently improved held-out prediction or intervention over serious naturalistic rivals under an agreed test, with a corresponding possibility of losing. That is the same standard I apply to my own <a href="https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/">Recursive Corrigibility Framework</a> and <a href="https://sweetrationalism.com/frameworks/interoperability-framework-bridge/">Framework Bridge</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Taken together with the <a href="https://sweetrationalism.com/?p=218725999">documentary audit</a>, the calculations make a stronger case than either article could make alone. The mathematical record establishes which assertions fail, which results survive, and where the proposed interpretation exceeds the test. The correspondence shows how objections to that interpretation were handled. A corrected execution label cannot repair a replication claim left standing, and the failure of a statistical threshold cannot turn a lower observed error into a higher one. The elementary arithmetic and the legitimate biology remain available to everyone, including people who have no use for causal Platonism.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The trouble begins when success for a shared mathematical or biological mechanism is booked as success for an extra cause, while failure to establish that cause is blamed on the auditor. Generalize that accounting rule and the doctrine can collect the winnings without ever paying for a loss. It is an apologetic procedure, whatever the prestige of the apparatus used to perform it. To make it scientific, tell us which distinctive prediction or intervention could fail and what would then be withdrawn.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A universal mathematical statement fails when an admissible counterexample exists. A positive scientific result survives when the evidence survives. I have made the tests executable so the same rules can be applied to my article as to Joel's. If my calculation is wrong, change the test, show the error, and I will correct the record. No one needs a philosopher's permission to count to three.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">References and research record</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Dietz, J. (2026). <a href="https://github.com/fractastical/morpholib/tree/d699b9617a29e3f0107c2b3f52c1398ccbabbf48">MorphoLib, fixed revision</a>. Main text, companion, validator, metrics, models and data are linked above. Repository <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/LICENSE">license</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://doi.org/10.5281/zenodo.24151128">Responding to Joel Dietz’s 77.6% defense</a>. Preprint, Zenodo.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Zhang, T., Goldstein, A., &amp; Levin, M. (2025). Classical sorting algorithms as a model of morphogenesis: Self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence. <em>Adaptive Behavior</em>, 33(1). <a href="https://doi.org/10.1177/10597123241269740">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Levin, M. (2026). <em>Ingressing Minds</em>. <a href="https://doi.org/10.3390/philosophies11050161">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). The oracle problem in software testing: A survey. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525. <a href="https://doi.org/10.1109/TSE.2014.2372785">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>National Academies of Sciences, Engineering, and Medicine. (2019). <em>Reproducibility and Replicability in Science</em>. <a href="https://doi.org/10.17226/25303">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Wasserstein, R. L., &amp; Lazar, N. A. (2016). The ASA's statement on p-values: Context, process, and purpose. <em>The American Statistician</em>, 70(2), 129–133. <a href="https://doi.org/10.1080/00031305.2016.1154108">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Pearl, J. (2010). An introduction to causal inference. <em>International Journal of Biostatistics</em>, 6(2), article 7. <a href="https://doi.org/10.2202/1557-4679.1203">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Kriegman, S., Blackiston, D., Levin, M., &amp; Bongard, J. (2021). Kinematic self-replication in reconfigurable organisms. <em>PNAS</em>, 118(49). <a href="https://doi.org/10.1073/pnas.2112672118">DOI</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Internet Encyclopedia of Philosophy. <a href="https://iep.utm.edu/val-snd/">Validity and Soundness</a>.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Stanford Encyclopedia of Philosophy. <a href="https://plato.stanford.edu/entries/popper/">Karl Popper</a>; <a href="https://plato.stanford.edu/entries/scientific-underdetermination/">Underdetermination of Scientific Theory</a>. Deductive refutation of a mathematical proposition should be distinguished from empirical theory testing, where measurement and auxiliary assumptions can be at issue.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Figure provenance: all scientific diagrams are generated from the pinned audit results or stated mathematical examples. The downloadable stand-alone interactive edition requires no external scripts, fonts or services. Source scripts and data are preserved in the research package.</p>
+<!-- /wp:paragraph -->

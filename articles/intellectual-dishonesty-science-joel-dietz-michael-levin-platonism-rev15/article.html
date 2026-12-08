@@ -1,0 +1,1373 @@
+<!-- wp:paragraph -->
+<p><em>A scientific audit whose verdict survived a deliberately injected 900 percent error, a critic misrepresented, and admitted errors whose corrections have yet to reach the original readership.</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Nathan Sweet | Sweet Rationalism | December 7, 2026 | Revision 15</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"joel-dietz-s-audit-what-the-corrections-reveal"} -->
+<h2 class="wp-block-heading" id="joel-dietz-s-audit-what-the-corrections-reveal">The verification system that verified everything</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>What would a scientific verification system tell you if its result were wrong by 900 percent? Joel Dietz's benchmark code gave me the same answer it gave when the result was exactly right: VERIFIED. A rubber stamp with a Python interpreter is still a rubber stamp. After I pointed this out, Joel acknowledged that the label meant only that a comparison had run. He renamed it EXECUTED. His <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">companion article, <em>The Seven Claims, Walked Through</em></a>, still says all fourteen empirical curves replicate 100 percent. Two of the reported discrepancies are 34.11 and 11.71 percent.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>The case against Joel's audit is now both documentary and mathematical.</strong> This article follows the citations, our correspondence, the acknowledged errors and their consequences for the published argument. If you would rather get straight to the mathematical refutations of Joel’s claims and the deterministic computational tests you can run yourself, skipping the philosophical discussion and the history of our exchanges, go directly to the companion article, <a href="https://sweetrationalism.com/?p=218726001"><em>When Joel Dietz’s Mathematics Contradicts the Audit</em></a>. There, three numbers refute his unrestricted inversion theorem, 23,436 of 63,637 enumerated exchanges contradict it, and two independently implemented counting routes plus a C oracle check the results. I reconstruct the general theorem including repeated keys, demonstrate the disagreement between two measures of sorting progress, independently recalculate the fish comparison, examine the replication verdicts, derive the appropriate clustering nulls, move the stipulated xenobot optimum, and test the evidential interpretation of the scores with exact arithmetic. Readers can <a href="https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.2.zip">download the source, data and Linux runner</a> and execute all six audits and sixteen regression tests themselves, without a language model, GPU or paid service. The optional C check compares every enumerated exchange; optional online verification checks the pinned sources. One need not take my word for the mathematics, or Joel's word for his auditors.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Read together, the two articles establish something more serious than a collection of mistakes. They show how correct but elementary mathematics, findings I had never disputed, unsupported replication claims and a misrepresented critic can be assembled into an apparent vindication of a causal hypothesis that the audit itself credits with no distinctive evidence. They also document what happened when I tried to correct that record. This is the same kind of epistemic insulation I have encountered in other disputes: the demands placed on a rival explanation are not applied to the metaphysical addition enjoying the benefit of the research. The question is what the addition earns when the standard is applied both ways.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>His <a href="https://github.com/fractastical/morpholib">MorphoEval project</a> advertises a twelve-step closed loop, mathematical proofs, independent AI assessors and remediation. His <a href="https://github.com/fractastical/delphi">Delphi project</a> distinguishes model proofs from evidence about organisms, promises to preserve disagreements and signed, source-cited claims, and says that “pass and fail criteria are committed before any data is downloaded.” In his <a href="https://metameditations.substack.com/p/auditing-michael-levins-platonism">article auditing Michael Levin</a>, Joel reports that Delphi won awards at Science Claw Hack at MIT. How did this machinery fare when somebody checked the evidence?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Between November 12 and 16, 2026, Joel and I discussed my <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">technical audit of his 77.6 percent defense of biological causal Platonism</a> on Alexander Bard's Intellectual Deep Web (IDW) mailing list. Joel ultimately listed seven items as “Clarifications.” Counting the five distinct wrong DOI identities I named separately gives eleven problems; the reversed fish comparison makes twelve. My earlier source audit documents a sixth DOI mismatch, bringing the inventory to thirteen across eight categories. Joel’s own published corrections now substantiate several of my objections. Others remain unanswered, and the correction of one misrepresentation introduces another.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>For example, Joel's own signed fish outcome says his full model had 4.12 percent lower median error than copying the nearest relative. Both of his articles tell readers the nearest relative won. His original sources sent readers looking for fish to research on fungi and copepods, and readers looking for regenerative biology to unrelated studies. When I told him that even 99.99 percent agreement would not excuse a single error, he subsequently told the mailing list I had pointed out that we might agree 99.999 percent. This is an impressive rate of convergence for a conversation in which the actual questions remained unanswered.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>On December 7, three weeks after Joel announced his corrections, I checked <a href="https://metameditations.substack.com/">MetaMeditations</a>. His profile displayed 489 subscribers, a new article on intuition and imagination, and the November 10 audit with its original preview still referring to “reductionist blog critics.” I subscribe to his publication and have received no correction email. Substack does not resend an edited article to the people who received the original. What good is an acknowledgment to the reader who has never been told it exists?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel awards 88.1 percent to structural mathematics and zero earned credit to nonphysical ingress, retains 77.6 percent under the banner of Platonism, and discounts the zero by invoking an untested limitation of AI. Success for the mathematics goes into the account of Platonism; failure to find evidence for the extra cause is charged to the auditor. What experiment, under these terms, could ever make the metaphysical hypothesis lose?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The cost of this reasoning will be borne by the people who rely on it. A researcher may be directed away from a tractable developmental mechanism, a funder may mistake a mathematical result for evidence of an additional cause, and a clinician or engineer may be given an exaggerated impression of what regenerative biology has established. A reader of the mailing list may also come away believing that I endorsed the work I was asking Joel to correct. The correspondence below documents that distortion of my position. The other risks warrant investigation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"intellectual-dishonesty-and-scientific-integrity-what-does-a-correction-require"} -->
+<h2 class="wp-block-heading" id="intellectual-dishonesty-and-scientific-integrity-what-does-a-correction-require">What intellectual dishonesty consists in</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>David Carl Wilson’s <a href="https://open.lib.umn.edu/goodreasoning/chapter/chapter-1-good-reasoning/"><em>A Guide to Good Reasoning: Cultivating Intellectual Virtues</em></a>, chapter 1, section 1.4, identifies the relevant vice:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The corresponding vice, intellectual dishonesty, entails a disregard for knowing the truth.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Wilson includes dogmatism and closed-mindedness among failures of intellectual virtue. Quassim Cassam’s 2018 paper <a href="https://doi.org/10.5840/jpr2018828131"><em>Epistemic Insouciance</em></a> supplies a complementary description:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Epistemic insouciance consists in a casual lack of concern about whether one’s beliefs have any basis in reality</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Cassam’s <a href="https://wrap.warwick.ac.uk/id/eprint/97658/">full paper</a> goes on to address support from the best available evidence. The <a href="https://plato.stanford.edu/entries/epistemology-virtue/">Stanford Encyclopedia of Philosophy entry on virtue epistemology</a> discusses intellectual virtues and vices in individuals and communities.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>James Edwin Mahon, in the SEP’s <a href="https://plato.stanford.edu/entries/lying-definition/"><em>The Definition of Lying and Deception</em>, §3</a>, discusses Thomas L. Carson’s distinction between misleading and intentional deception. Misleading readers and deliberately deceiving them are distinct acts.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Richard Feynman put the positive scientific obligation rather well in his 1974 Caltech commencement address, <a href="https://calteches.library.caltech.edu/51/2/CargoCult.htm"><em>Cargo Cult Science</em></a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>a specific, extra type of integrity that is not lying, but bending over backwards to show how you’re maybe wrong</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Joel himself invokes the cargo cult in his discussion of AI.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>W. K. Clifford’s 1877 essay <a href="https://plato.stanford.edu/entries/ethics-belief/"><em>The Ethics of Belief</em></a> holds us responsible for the manner in which we acquire even our sincerely held beliefs. Peter van Inwagen states the corresponding obligation after evidence arrives, as quoted in section 1.1 of the <a href="https://plato.stanford.edu/entries/ethics-belief/">Stanford Encyclopedia’s discussion of the ethics of belief</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>It is wrong always, everywhere, and for anyone to ignore evidence that is relevant to his beliefs, or to dismiss relevant evidence in a facile way.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Bradley Dowden defines equivocation in his <a href="https://iep.utm.edu/fallacy/"><em>Fallacies</em> entry for the Internet Encyclopedia of Philosophy</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Equivocation is the illegitimate switching of the meaning of a term that occurs twice during the reasoning</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>A falsehood does the reader no less disservice if its author believes it. Passing off claims as having evidential warrant they have yet to earn misleads the people invited to rely on them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"intellectual-responsibility-after-notice-of-an-error"} -->
+<h3 class="wp-block-heading" id="intellectual-responsibility-after-notice-of-an-error">Intellectual responsibility after notice of an error</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://www.nationalacademies.org/read/21896/chapter/8">National Academies, <em>Fostering Integrity in Research</em> (2017), chapter 7</a>, identifies detrimental research practices, including misleading statistical analysis below the threshold of falsification. Its <a href="https://www.nationalacademies.org/projects/PGA-POLICY-24-13/publication/29340">Maintaining the Reliability of the Scientific Record</a> (2026) emphasizes timely, transparent and effective correction. Joel advertises precisely this sort of scientific reliability.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A dated objection documents notice; acknowledgment establishes awareness of the specified defect. The test begins there: check the source, withdraw the false claim, trace the affected conclusions, supply new warrant or recompute, and notify the original recipients. Several defects in one pipeline may share a cause. Or does the author find a less inconvenient subject of conversation?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://www.spj.org/spj-code-of-ethics/">Society of Professional Journalists’ Code of Ethics</a> puts the public obligation succinctly: “Acknowledge mistakes and correct them promptly and prominently.” A reader who received the error is owed the correction.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"four-questions-for-joel-dietz-on-the-intellectual-deep-web"} -->
+<h2 class="wp-block-heading" id="four-questions-for-joel-dietz-on-the-intellectual-deep-web">Four questions for Joel Dietz on the Intellectual Deep Web</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>On Alexander Bard’s Intellectual Deep Web mailing list (Google Groups), Bard circulated <a href="https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/">my article on Michael Levin’s xenobots and physicalism</a> on November 4 and criticized Levin’s metaphysics. On November 12 I thanked him, invited criticism as readily as praise, and questioned his opposition between living phenomenology and supposedly dead ontology. All correspondence times are Eastern.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I withdrew my overextended stability explanation on October 13, 2026. On October 25 Joel invited me to comment on his draft; I sent corrections that day. He later apologized for missing my email. The dates are documented in my <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">November 12 audit</a> and <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">analysis of Michael Levin’s bubble sort and algotype clustering claims</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>On November 12 at 6:57 p.m., after Joel’s first replies, I asked for the DOI and fish errors to be corrected, the reductionist label clarified, the omitted portion of my quotation restored, the 0.50 claim sourced or withdrawn, and the AI/word-count characterization substantiated. I asked three questions, later adding a fourth at 8:38 p.m. The four are preserved verbatim in <a href="https://groups.google.com/d/msgid/intellectual-deep-web/c3830956-8844-4700-a2c8-493f45dc51f0n%40googlegroups.com">my 10:31 p.m. reply</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Which sentence in your article says I’m not among the “reductionist blog critics”?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>What would a failing result look like for the VERIFIED label, and why does injecting a 900% error still return VERIFIED from your code?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>By the D versus D+P test, what number would you give P itself, and is the 77.6 a statement about P or about D?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Which of your results bears on the test’s second half, where my confidence should move toward P?</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The first question concerns attribution, the second an executable test, the third the referent of an index, and the fourth comparative evidence. Four short answers would have done.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"how-joel-dietz-turned-a-hypothetical-concession-into-99-999-percent-agreement"} -->
+<h2 class="wp-block-heading" id="how-joel-dietz-turned-a-hypothetical-concession-into-99-999-percent-agreement">How Joel Dietz turned a hypothetical concession into 99.999 percent agreement</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3DZqkV-o_jmooKoMwVKd5mCfncw7-DNaOCKbU--J1ct-wQ%40mail.gmail.com">On November 13 at 12:59 p.m., Joel wrote</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The funniest thing is that this is much adieu bout nothing since Nathan agrees with me on most things. In fact if you were to aggregate it it's probably 90%+ agreement.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/39b954af-ea2f-4665-a326-279527968926n%40googlegroups.com">My response at 3:46 p.m.</a> said:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I don't care if I agreed with 99.99% of everything in the damn universe; errors in your article and your code are still errors, and your demonstrated misrepresentations of my arguments and workflow are still misrepresentations. These still require justification or correction on your part.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAPgYmjUQ-X2DiV8645SKn21MauXV%3Da7YYbgGXfGeoWpKfEZj1w%40mail.gmail.com">On November 15 at 7:11 a.m.</a>, Bard expressed his own assessment:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>And there never was any debate between Sweet and Dietz. Dietz just said he found Sweet's postings too long and never engaged with Sweet.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3DZRoQ9tAKtRCs_awbE1TpGbp0SfDkBkJXJLyNMiZh38bA%40mail.gmail.com">Joel replied the next day, November 16, at 12:24 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Nathan and I mostly agree as he pointed out it might even be 99.999% agreement but that last 0.001 is being hashed out long-form.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/topic/intellectual-deep-web/RfX6Ie5DnCs">Bard responded at 1:23 p.m. that afternoon</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Really well done! Glad to see Nathan and Joelm here on the same page.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I said “if.” Joel supplied an estimate, added a decimal place and attributed it to me, without specifying any set of propositions on which agreement could be calculated. Bard's congratulation supplies the immediate consequence: the audience was given a picture of consensus while the corrections remained outstanding.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This is a straw man produced by changing the logical force of a statement: a hypothetical concession becomes an assertion, and an objection to the relevance of a number becomes an endorsement of it. Matthew David Segall acknowledged a strikingly similar substitution when he admitted collapsing the two-way conditional and explicit agnosticism of my argument. I documented his acknowledgment in <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/">my response to his admitted misattribution</a> and examined the implications in <a href="https://sweetrationalism.com/articles/epistemology/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/">my essay on truth and the representation of an argument</a>. In both exchanges, removing the conditional produces a position easier to dismiss or absorb into an alleged consensus.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Even if we did agree on 99.999% of some well-defined set, the remaining issue could invalidate the advertised conclusion. A bridge engineer and I can agree on millions of facts; if we disagree about whether the bridge can support its load, the arithmetic of our agreement will not keep the bridge up.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The mailing list is owed a correction where the attribution appeared. His arithmetic has discovered a way of making a disagreement disappear without answering it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-idw-correspondence-what-happened-when-i-asked-for-corrections"} -->
+<h2 class="wp-block-heading" id="the-idw-correspondence-what-happened-when-i-asked-for-corrections">The IDW correspondence: what happened when I asked for corrections</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3,"anchor":"some-mislinked-dois-the-response-to-citation-errors"} -->
+<h3 class="wp-block-heading" id="some-mislinked-dois-the-response-to-citation-errors">“Some mislinked DOIs”: the response to citation errors</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/topic/intellectual-deep-web/RfX6Ie5DnCs">Joel’s November 12, 5:10 p.m. reply</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I guess you interpret "reductionist blog critics" as specifically referring to you but I think I clarify that later on in the article that I agree with your basic rubric.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>After a quick glance the only thing I see problematic in my article is some mislinked DOIs which I will correct. Thx.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Four minutes later he apologized for missing my email and offered to present a particular model or slide at his talk.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/topic/intellectual-deep-web/RfX6Ie5DnCs">I replied at 6:57 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The five wrong DOIs, not only some. They don’t just fail to link; they resolve to unrelated papers (Friedman et al.’s fish paper to a fungal phylogenomics paper, Claverie and Wainwright’s to a copepod paper).</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I also asked Joel to reconcile the fish prose with his signed record and identify a sentence excluding me from the reductionist category. Agreement with my rubric establishes no such exclusion. “Mislinked” is a rather modest description of a citation to a different paper. A quick glance was insufficient to resolve the other objections; he could have suspended the disputed claims while checking them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"you-don-t-need-my-charity-accuracy-and-the-principle-of-charity"} -->
+<h3 class="wp-block-heading" id="you-don-t-need-my-charity-accuracy-and-the-principle-of-charity">“You don’t need my charity”: accuracy and the principle of charity</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/topic/intellectual-deep-web/RfX6Ie5DnCs">Joel, November 12, 7:38 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>1,2. Fine. Your 3 includes a subrequest and repetition in your bullet points. Send over the 36,000 word slug and let's analyze. You don't need my charity.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I had sent the message before finishing my edits, so I separated the requests and <a href="https://groups.google.com/d/msgid/intellectual-deep-web/99d45fae-56c2-4056-9d7e-6d317ecaefcdn%40googlegroups.com">wrote at 8:38 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I’m not asking for charity in the way you’re suggesting, only for text that matches its sources, and for you to employ the principle of charity by either justifying or retracting your description of my comments as AI-generated prose I originally sent Levin.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/">The principle of charity</a> requires an accurate reconstruction of an opponent’s argument, preferably its strongest defensible form. The burden of substantiating Joel's characterization belongs to the man who published it. Cite the passage or withdraw the attribution; why should I have to supply an entire corpus to establish the provenance of his sentence?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"i-don-t-care-to-read-the-unanswered-objections"} -->
+<h3 class="wp-block-heading" id="i-don-t-care-to-read-the-unanswered-objections">“I don’t care to read”: the unanswered objections</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3Da18UjMZPYNF3nH0%2BdQ8mkPhGarWw14L3Y9g_oHGjM_zQ%40mail.gmail.com">Joel, November 12, 8:55 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Somewhere between 17 and 36 thousand words is a few that I don't care to read esp. if they involved arguments like "your points on platonic space are invalid because you your ancestors feel disrespected" or "the indigenous people whose land you are standing on is not appropriately honored while you write these words" but either way it's clear I can't keep up with an AI typewriter and I will make the changes I said and no more (and please think of your own elders too).</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/c3830956-8844-4700-a2c8-493f45dc51f0n%40googlegroups.com">I replied at 10:31 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Even more unfortunately, your paraphrases aren’t my arguments. They are yours. A year ago on Levin’s site I made two side points because I thought he might care about them, both worded more loosely than they should have been and making arguments I wouldn't make today. One compared Aboriginal cultural burning, which steers landscapes by changing conditions rather than specifying outcomes, with Levin’s bioelectric steering of tissues. That is an analogy in control strategy, not the “isomorphism” I called it. The other argued from a tradition I took his bio to suggest he values; I’ve dropped it, since a tradition’s preferences are no evidence about biology and I shouldn’t have inferred his commitments from a bio. None of these claims were made to refute Platonism in general.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>And:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Neither point says Mike's points on Platonic Space are invalid because anyone feels disrespected, and neither mentions land or elders.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Joel offered unsourced caricatures of arguments I had already explained to him as reasons for declining to read my work. This is poisoning the well. Even the worst argument I have ever made would leave him with the same DOIs, unconditional verdict and fish medians. Quote the allegedly defective inference, demonstrate its error and explain its bearing on the specific objection. The copepods, meanwhile, remained copepods.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"when-ai-assisted-writing-becomes-the-subject-instead-of-the-evidence"} -->
+<h3 class="wp-block-heading" id="when-ai-assisted-writing-becomes-the-subject-instead-of-the-evidence">When AI-assisted writing becomes the subject instead of the evidence</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3Db6bz3dxkZhDd1DAKica0ErxOf9AofRBOYoRGv3bdOS5A%40mail.gmail.com">Joel, November 13, 2:49 a.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Thanks Nathan would love to see your dictation as well if you wish to provide it and then see how much "AI dressing up" you are doing.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/aa0485fc-22fe-4dc4-9920-5514f0e3b702n%40googlegroups.com">I replied at 5:07 a.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Let's suppose I granted that every word was AI-generated with no human involved, no documented decades of research of my own, no extensive published frameworks, and no capacity to think critically for myself: which specific question about your sources, attributions, or validator would that answer, and how?</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I explained that dictation and AI-assisted editing are accessibility tools I use. Comparing private dictation with finished prose cannot measure the author's intellectual contribution, and I was unwilling to invent an authorship percentage. The evidence for Joel's published characterization was his to supply.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>His own article estimates that its technical walkthrough is roughly 90% AI-assisted and discloses substantial AI-assisted synthesis elsewhere. The same standard would disqualify his audit. Michael Levin’s <a href="https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/">dismissal of AI-assisted critics without identifying their alleged logical errors</a> illustrates the same maneuver. Matthew Segall likewise turned to my workflow before publishing twelve GPT-generated audit claims, which I <a href="https://sweetrationalism.com/articles/epistemology/responding-to-mathew-segalls-audit/">checked against the passages they purported to assess</a>. Assess the inference and substantiate the separate provenance claim; dismissing the former by invoking the latter is the genetic fallacy. Joel can demonstrate an error in my argument without ever hearing my voice.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"the-possible-toaster-and-the-dismissal-of-criticism"} -->
+<h3 class="wp-block-heading" id="the-possible-toaster-and-the-dismissal-of-criticism">The “possible toaster” and the dismissal of criticism</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3DZqkV-o_jmooKoMwVKd5mCfncw7-DNaOCKbU--J1ct-wQ%40mail.gmail.com">Joel, November 13, 12:59 p.m.</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I'm not sure if Nathan reads what his agents create but although I'm not in principle opposed to debating someone's agents they tend to repeat themselves a lot sometimes even in the same message. It also beats what I can thumb type on my phone while in between various meetings eps. with time cascades like "meanwhile, you still haven’t..."  while I'm doing other things in life which should probably include things like eating, sleeping, and fucking atlhough more recently it has been educating nerds on biology and formal methods.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/39b954af-ea2f-4665-a326-279527968926n%40googlegroups.com">My 3:46 p.m. reply</a> addressed the concrete concern:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I've been repeating the same questions because you haven't answered them, and instead keep making the same weak excuses and substituting good-faith engagement and reasoning with insults, deflections, and excuses while evading my actual arguments.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>And:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>If any of my supposed repetitions introduced an invalid inference, feel free to demonstrate how, and I will be happy to revise them</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>I also stated that I had not asked Joel to respond before he had time. <a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3DZbpB_%2B-8%2BHTWy7CyZb5Xx_Ke8_Q79Sts08GouHQ3y--A%40mail.gmail.com">At 3:51 p.m. Joel replied</a>:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>This could be interesting if you kept your word count close to my word count but until then the possible toaster repeating itself ad infinitum is tedious.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/ab682a7f-9b3f-4e88-b70a-5876a6c8367bn%40googlegroups.com">My 4:18 p.m. reply</a> said:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>What I care about is identifying which inferences I've made that have failed, so I can revise them and improve my methodology based on those failures.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Four questions awaited answers, and Joel could have supplied them when he had time. Calling the critic a possible toaster leaves them intact.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"november-16-corrections-described-as-clarifications"} -->
+<h3 class="wp-block-heading" id="november-16-corrections-described-as-clarifications">November 16: corrections described as “clarifications”</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="https://groups.google.com/d/msgid/intellectual-deep-web/CAHWbU%3DZRoQ9tAKtRCs_awbE1TpGbp0SfDkBkJXJLyNMiZh38bA%40mail.gmail.com">Joel’s November 16 reply</a> continued:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>In any case I have updated my article with his requested clarifications (and his point about using "verified" to mean "executed" is well taken even though the results are still fairly clear and well documented in the article itself)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The only thing I can't verify is whether he sent Mike Levin 17,000 or 36,000 lines but it doesn't make a material difference to my point.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Joel's November 16 announcement documents notice and acknowledgment. A wrong DOI or a constant validation verdict is an error, not an ambiguity of expression. Here he also converts words into lines.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"joel-dietz-s-revised-audit-did-the-corrections-reach-the-conclusions"} -->
+<h2 class="wp-block-heading" id="joel-dietz-s-revised-audit-did-the-corrections-reach-the-conclusions">Joel Dietz’s revised audit: did the corrections reach the conclusions?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Joel's <a href="https://metameditations.substack.com/p/auditing-michael-levins-platonism">revised Substack article</a> groups his acknowledgments under seven “Clarifications.” The inventory counts five DOI errors raised in the correspondence, a sixth documented in my earlier audit, and the uncorrected fish comparison. Follow each entry to the evidence and the claims still requiring repair.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong><a href="#reductionist-framing-after-the-correction">Reductionist critics</a></strong> Explicit exclusion; misleading framing and preview persist.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="#six-wrong-doi-identities-and-the-failure-of-source-verification">DOIs</a></strong> Acknowledged and corrected destinations; verify the dependent claims against the actual studies.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="#the-900-percent-error-that-still-said-verified-execution-versus-replication">VERIFIED</a></strong> Renamed EXECUTED; perfect replication still asserted.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="#a-restored-quotation-but-where-is-the-test-of-platonic-ingress">My second prong</a></strong> Restored condition under which I would favor Platonic causation; demonstration of a genuinely two-sided test still missing.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://sweetrationalism.com/?p=218726001#claim-3-algotype-clustering-and-a-withdrawn-explanation">0.50</a></strong> Withdrawal acknowledged and figure removed from beside my name; the baseline needs specified assumptions. Defeating an abandoned explanation cannot defeat my current position.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="#the-36-000-word-claim-about-my-criticism-of-michael-levin">Word count and AI</a></strong> Original attribution revised; a new misrepresentation of my estimate introduced.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://sweetrationalism.com/?p=218726001#claim-7-xenobots-and-kinematic-self-replication">Xenobot angle</a></strong> Acknowledged 40° error (105° versus the formula's 65° center); reconcile the earlier simulation account with the stipulated optimum.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"reductionist-framing-after-the-correction"} -->
+<h3 class="wp-block-heading" id="reductionist-framing-after-the-correction">Does the revised article still invite readers to mistake me for a reductionist?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The revised subtitle describes a dispute between “Platonic Ingression” and “reductionist critics*.” The introductory narrative names me as the critic whose intervention brought Joel into the dispute. He then presents my proposed test in “Rationalism: Short and Sweet,” invokes my supposedly enormous comment in his discussion of AI being trapped in old categories, and concludes by attacking reductionist critics. Only at the end of that conclusion does he add:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Nathan Sweet was not the person that phrase was aimed at.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>His subsequent clarification says:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Nathan Sweet was not specifically intended by “reductionist blog critics,” and I have changed the wording to “reductionist critics.”</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The disclaimer comes after the narrative has already associated my work with the very critics Joel attacks. Even the feed preview I saw on December 7 still carried “reductionist blog critics.”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>His <a href="#a-restored-quotation-but-where-is-the-test-of-platonic-ingress">restored quotation</a> explicitly states what would raise my confidence in Platonic causation. My <a href="https://sweetrationalism.com/worldview/">published worldview</a> leaves exhaustive physicalism open to revision, and I have subjected <a href="https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/">Erik Svensson’s argument for physicalism</a> to the same evidential test. If Joel believes AI has trapped me in obsolete categories, he can identify the defective inference.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I had already encountered this misuse of “reductionist” in my <a href="https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/">exchange with Michael Levin over causal emergence</a>. I explicitly argued that macro-level patterns can possess greater causal efficacy than their micro-level description, citing Hoel and colleagues. Levin classified my argument as reductionist. The actual disagreement concerned whether higher-level causal organization required a further nonphysical cause. Joel could have read that argument and its sources before placing me in a dispute framed around reductionist critics.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Distinguish the critics actually being described when introducing my work; repair the subtitle and preview and substantiate the characterization of my reasoning.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-36-000-word-claim-about-my-criticism-of-michael-levin"} -->
+<h2 class="wp-block-heading" id="the-36-000-word-claim-about-my-criticism-of-michael-levin">The 36,000-word claim about my criticism of Michael Levin</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The earlier main text says:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>One of the points Levin makes as he responds to AI-generated prose—including the <a href="https://thoughtforms.life/qa-from-the-internet-and-recent-presentations-4/">36,000 words Nathan Sweet originally sent him</a>, containing every possible argument one could make against his positions—is that AI tends to be locked to old categories and, by consequence, traps you inside of them.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The source is <a href="https://thoughtforms.life/qa-from-the-internet-and-recent-presentations-4/">Levin’s Q&amp;A page, December 28, 2025</a>. Levin reports receiving over 36,000 words and explains his moderation decision. Joel adds the claims about AI authorship and “every possible argument.” The count accumulated over weeks of discussions with Levin and numerous scholars, including point-by-point replies to Levin’s responses running into thousands of words. Much of my writing consisted of peer-reviewed citations, direct quotations and identification of specific fallacies. The reader of Joel’s article is invited to picture an indiscriminate 36,000-word submission rather than a dialogue.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The moderation decision establishes how much Levin wished to publish. Joel turns the number into a reason to discount the critic before assessing the criticism. The law of noncontradiction has no word-count requirement.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>My November 12, 8:38 p.m. reply was unambiguous:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>There is no single 36,000-word file; the 36,000-word figure is Levin’s claim, not mine, which you've now made your claim. What is publicly checkable is 18 comments, about 17,000 words, on Levin’s symposium page</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>And later in the same paragraph:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>I have no idea if the total count is 36,000, less, or more. That's why I would appreciate it if you could substantiate your claim, which I assume you adopted from Mike, or remove it from your article.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Compare the revised article, under “Clarifications”:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The 36,000-word figure comes from Levin’s page. Sweet disputes it and says he sent closer to 17,000 words. He also states that a disability requires him to use an AI transcriber. I have no way to verify either point.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The revision withdraws the “every possible argument” and express AI-authorship claims but retains the disputed length in the discussion of AI and inherited categories. It turns the publicly checkable subset of roughly 17,000 words into an estimate of the total I expressly said was unknown.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Attribute 36,000 to Levin, approximately 17,000 publicly visible words to me, and leave the total unresolved. Withdraw the unsupported workflow attribution. The correction has produced a second misrepresentation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"a-restored-quotation-but-where-is-the-test-of-platonic-ingress"} -->
+<h2 class="wp-block-heading" id="a-restored-quotation-but-where-is-the-test-of-platonic-ingress">A restored quotation, but where is the test of Platonic ingress?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>My proposed test distinguishes D (ordinary dynamics, inherited capacities, mathematical constraints, higher-level organization, and boundary conditions that rivals share) from P (the further causal Platonic contribution claimed by Levin). The older main version quoted the first two paragraphs and then asserted that it ran the test. It also changed the opening subject. In my <a href="https://sweetrationalism.com/articles/metaphysics/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/">October article, <em>Religion With A Pipette</em></a>, I referred to “Joel Dietz’s 2025 Radical Platonism and Radical Empiricism” as pointing in the right direction. Joel’s earlier and revised quotations begin “Joel Dietz points in the right direction”. The revision still does not restore that subject. A favorable assessment of a particular proposal is narrower than a favorable assessment of a person; quotations should not silently change it. The omitted third paragraph was essential to its symmetry. I asked for it in the November 12, 8:38 p.m. email:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Symmetry cuts both ways. If D-only rivals require a growing heap of bespoke repairs while a pre-specified D+P model repeatedly predicts held-out results, my confidence should move toward P.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The revision restores the passage and the next sentence: skepticism allowing only one side to lose is advocacy with a lab notebook. The original omission deprived readers of the criterion that distinguishes my position from the dogmatic reductionism attacked in the article.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The revision then says, in “Rationalism: Short and Sweet”:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>That is the test this article runs, both prongs of it. The sorting, fish, and hornet results below are the first prong: what D already does, and where adding a non-physical edge changes the prediction by nothing. They are not a case in which confidence moves toward P.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>A two-sided test can legitimately yield only negative results for P. Joel describes his results as the first prong; to establish that both were tested, he must show how a specified P-model could have won under the conditions actually run.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Identify the dated model, P-linked variable, competing predictions, data and prespecified loss condition. Restore the opening quotation verbatim. A graph could contain a node labeled Poseidon; the fish will still swim.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"from-77-6-percent-validation-of-platonic-ingress-to-an-overall-score"} -->
+<h3 class="wp-block-heading" id="from-77-6-percent-validation-of-platonic-ingress-to-an-overall-score">From 77.6 percent validation of Platonic ingress to an overall score</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The title of Joel’s <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md">public working draft</a> was <em>Why Michael Levin Is 77.6++% Validated on Platonic Ingress</em>. The November 10 Substack article is titled <em>Auditing Michael Levin’s Platonism: 88.1% on the Math, 0% on the Ghosts (77.6++% Overall)</em>. The <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md">current repository article</a> uses <em>Ingressing Minds</em> in its title. All revised versions distinguish the zero for nonphysical ingress from the mathematical score.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Dietz writes in the revised article’s scoring section:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>With the dualist deductions taken out of each denominator before averaging, structural math on the same seven claims reads (100% + 40.5% + 100% + 96.1% + 95.0% + 95.0% + 90.1%) / 7 = 88.1%. 0.0% of the dualist points were earned.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Then, in the discussion of the scoreboard under “The Deep Platonic AI Stack”:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>An auditor that was ~90% AI on code, proofs, and refereeing in the technical sections (see the Transparency Heatmap under Who Wrote This, Plate IX) is, by Levin’s own argument, structurally unable to see “without”—so the 0.0% is a lower bound produced by a reviewer who can only look in one direction.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Joel discounts the zero earned by the additional cause by invoking the auditor's alleged blind spot.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Overall what? The text excludes the other tested Delphi claims, equally weights seven selected statements and includes deductions arising from the auditor’s modeling gaps. It describes an assigned rubric, rather than a probability of Platonism or a fraction of biology caused by ingress. Replace ingress with any metaphysical addition that leaves the implemented rules and equations unchanged: the results and composite arithmetic survive, and the replacement inherits credit for work it never performed. Publish the rubric's weights and sensitivity.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Would a funder reading 77.6++% validation of ingress recognize that the additional cause had earned zero? Boutron et al.’s <a href="https://pubmed.ncbi.nlm.nih.gov/25403215/">SPIIN randomized trial</a> found that clinicians given cancer-trial abstracts containing spin rated experimental treatments more beneficial (mean difference <span class="math inline">\(0.71\)</span>, 95% CI <span class="math inline">\([0.07,\,1.35]\)</span>, <span class="math inline">\(p=0.030\)</span>). Test Joel’s headline the same way: hold the results fixed and randomly show readers either the original headline or one reporting zero distinctive credit for ingress. Measure their confidence in the cause and willingness to fund it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The ++ is a particularly curious embellishment. Joel expects the score to rise because many nodes await testing. Untested propositions are equally available for refutation. His own hornet result illustrates the point. The expectation of improvement requires evidence of its own; the increment operator is an unlikely substitute. A funder should ask for a dated, independently evaluated prediction specific to P.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A defensible headline would be “Mathematical and Biological Models Tested; No Distinctive Support for Nonphysical Ingress.”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"six-wrong-doi-identities-and-the-failure-of-source-verification"} -->
+<h3 class="wp-block-heading" id="six-wrong-doi-identities-and-the-failure-of-source-verification">Six wrong DOI identities and the failure of source verification</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A DOI identifies a particular scholarly object. The links were working perfectly; they were delivering the wrong scholarship with admirable efficiency. I named five distinct DOI errors in the IDW correspondence. My <a href="https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/">earlier source audit</a> also records a sixth, Pezzulo and Levin, present in the same <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">pinned companion</a>. Here are the six source-identity errors, counting Pinet once although the wrong DOI appeared in both articles.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The first is Claverie and Wainwright's 2014 study of reef-fish body shape. Joel's <a href="https://doi.org/10.1111/evo.12502">original DOI</a> identifies a study of <a href="https://pubmed.ncbi.nlm.nih.gov/25135455/">salinity and dominance in invasive copepods</a>. The <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112732">correct DOI and publisher record</a> place the fish paper in <em>PLOS ONE</em>, volume 9, issue 11, article e112732. Joel had put it in <em>Evolution</em>, volume 68, issue 12, pages 3403–3418. The journal, volume, issue, pages and identifier were all wrong.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Friedman and colleagues' 2020 study of marine-fish body shape was linked to <a href="https://doi.org/10.1093/sysbio/syz029">deep Basidiomycota fungal phylogenomics</a>, also indexed <a href="https://pubmed.ncbi.nlm.nih.gov/31062852/">in PubMed</a>. The <a href="https://doi.org/10.1098/rspb.2020.1053">actual fish study</a> appeared in <em>Proceedings of the Royal Society B</em>, volume 287, article 20201053 (<a href="https://pubmed.ncbi.nlm.nih.gov/32693721/">bibliographic record</a>). The earlier author list, year, journal, volume and pages also differed; the revised citation names Friedman, Price, Corn, Larouche, Martinez and Wainwright. This required reconstruction of the reference, not replacement of a stray hyperlink.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>For Pietak and Levin's 2016 Bioelectric Tissue Simulation Engine paper, the <a href="https://doi.org/10.3389/fphys.2016.00178">incorrect DOI</a> leads to research on the <a href="https://pubmed.ncbi.nlm.nih.gov/27242550/">Kv1.3 ion channel, mitochondrial ultrastructure and glucose signaling</a>. The <a href="https://doi.org/10.3389/fbioe.2016.00055">correct study</a> is in <em>Frontiers in Bioengineering and Biotechnology</em>, volume 4, article 55 (<a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2016.00055/full">publisher</a>). Here, too, the journal and article number needed correction.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Pinet and colleagues' 2019 study of craniofacial correction was assigned <a href="https://doi.org/10.1242/dev.175950">a DOI belonging to Ruthig and colleagues' germ-cell reprogramming study</a>. The <a href="https://doi.org/10.1242/dev.175893">correct Pinet article</a> is in <em>Development</em>, volume 146, issue 14, article dev175893 (<a href="https://pubmed.ncbi.nlm.nih.gov/31253636/">PubMed</a>). Although the intended paper was otherwise recognizable, its article identifier was wrong.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The fifth error is the earlier companion's inline citation for Vandenberg, Adams and Levin's 2012 study of tadpole craniofacial normalization linked to <a href="https://doi.org/10.1016/j.ydbio.2012.01.027">Turlo and colleagues' work on integrin and vascular-wall extracellular matrix</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/22331032/">indexed in PubMed</a>. The <a href="https://doi.org/10.1002/dvdy.23770">correct article</a> is in <em>Developmental Dynamics</em>, volume 241, issue 5, pages 863–878. The main bibliography already identified the correct paper; the error was in the companion.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The sixth concerns Giovanni Pezzulo and Michael Levin’s <em>Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs</em> (2015). Joel’s original companion links it to <a href="https://doi.org/10.1098/rsif.2015.0772">10.1098/rsif.2015.0772</a>, which belongs to <a href="https://pubmed.ncbi.nlm.nih.gov/26763330/">Lin and Galla’s study of bursting noise in gene expression</a>. The <a href="https://doi.org/10.1039/c5ib00221d">correct article</a> appeared in <em>Integrative Biology</em>, 7(12), 1487–1517. The <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md">current main source</a> and <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">current companion source</a> contain the corrected DOI destinations for all six.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Compare the article’s own description of its engineering accomplishment: NeuroEval was built for “data transparency and neural-coding rigor,” BioEval extended the rubric to “reproducibility, statistical calibration, and information-theoretic rigor,” and MorphoEval turns the machinery inward to audit models using formal proofs, dataset locks and competing AI referees. Joel reports “1,777 source-cited claims” in Delphi. The audit is specifically advertised as a solution to the reliability problem its own references exhibit. A hash can establish that the wrong DOI has been preserved faithfully; a signed nanopublication can make a wrong attribution immutable. Neither can identify a fish in a paper about fungi.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A source-cited graph can distribute a false citation to every agent that consults it. Three providers repeating the same record are three repetitions, not three independent checks. Seed an incorrect DOI and see whether each verifier checks the publisher’s record or trusts its predecessor.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The six wrong identities prevented readers from reconstructing the evidence and could propagate into reviews, proposed mechanisms or automated research recommendations. Publish the corrections, check propositions against the actual papers and revalidate dependent figures, summaries and graph entries. Replacing the URLs tells us nothing about whether the original extraction consulted the right scholarship.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"the-900-percent-error-that-still-said-verified-execution-versus-replication"} -->
+<h3 class="wp-block-heading" id="the-900-percent-error-that-still-said-verified-execution-versus-replication">The 900 percent error that still said VERIFIED: execution versus replication</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/sorting-morphogenesis/validate_kymograph_and_paper.py">pinned validator</a> linked in my November 12 audit computes relative error and assigns a constant status. Its first target was 2,448.8. Comparing it with itself (zero error) and with ten times itself (an injected 900 percent error) prints VERIFIED in both cases. This negative control isolates the verdict assignment.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv">pinned benchmark CSV</a> records actual discrepancies: 0.370 versus 0.496 (34.11% in the stored record, based on unrounded values), and another of 11.71%. Both were labeled VERIFIED. See the <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">full explanation and executable packages</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel acknowledges that the code recorded execution rather than a successful match. A large error now returns EXECUTED. Yet the <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">current companion</a> still says:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>First, credit where credit is due: all 14 of the empirical curves published in Zhang, Goldstein &amp; Levin (2025) replicate 100%. Across Python, C++20, and Node.js, our ports produce bit-for-bit identical space-time kymographs (0 cell mismatches) and match every benchmark in the paper.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>All fourteen, perfectly? Publish the prespecified, justified acceptance rule for each benchmark and rerun the comparisons. Stochastic models may require distributional tests; a retrospective arbitrary cutoff would be equally defective. Until the criteria are established and met, withdraw the perfect-replication claim. Bit-for-bit parity among ports is a separate result.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://github.com/fractastical/morpholib/blob/main/sorting-morphogenesis/validate_kymograph_and_paper.py">current validator</a> and <a href="https://github.com/fractastical/morpholib/blob/main/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv">current benchmark CSV</a> show fourteen EXECUTED labels and exactly the old numerical discrepancies.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I reimplemented the published simulation protocol: 100 cells, twenty replicates per principal condition, base seed 42. Delayed gratification in Bubble sort with three immovable defects came out at approximately 0.490 against Joel’s 0.370 (32.33 percent discrepancy). Opposite-direction Bubble–Selection reached 47.58 percent sortedness against 42.50 (11.94 percent discrepancy). The discrepancies resemble Joel’s own.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Inject a failing benchmark record and trace it through the signed claims and summaries: a downstream AI interpreting VERIFIED as acceptance could carry the defect into papers, grant justifications and reviews, all sporting impeccable provenance. The constant verdict is the demonstrated first link. Regenerate any output that credited it as corroboration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Three providers and three languages can agree perfectly on the output of a defective oracle. An independent referee ought to inject a failure. I had rather hoped the verification system would verify something.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"internet-philosopher-who-can-code"} -->
+<h3 class="wp-block-heading" id="internet-philosopher-who-can-code">What an internet philosopher who can code ought to verify</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Joel's subtitle advertises an “internet philosopher who can code” and promises that “every single core claim can be tested.” Philosophy requires terms to retain their meaning through an inference; programming requires a verdict computed from the conditions it purports to express.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Execution means the procedure ran. A test passes when its observed result satisfies a specified acceptance criterion. Verification establishes conformance to specified requirements; validation addresses whether a product or model is suitable for its intended purpose. These are the distinctions made in <a href="https://www.nasa.gov/reference/2-4-distinctions-between-product-verification-and-product-validation/">NASA's Systems Engineering Handbook</a>. In computational science, reproducing a calculation with the same inputs and methods differs from replicating a scientific finding with independently obtained data, as explained in the National Academies' <a href="https://www.nationalacademies.org/read/25303/chapter/3"><em>Reproducibility and Replicability in Science</em></a> (2019). One may also speak of replicating a simulation result, provided the target, protocol and agreement criterion are stated. A proof establishes a conclusion from its premises and rules; empirical evidence must establish whether those premises and the model apply to the world.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Conflation collapses distinct achievements; equivocation transfers the apparent authority of one meaning into another. Calling a recorded comparison VERIFIED, then claiming perfect replication, invites just such a transfer.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Let <span class="math inline">\(E\)</span> mean the comparison ran successfully and <span class="math inline">\(V\)</span> mean its result satisfied the specified acceptance criterion. The constant verdict cannot discriminate <span class="math inline">\(E\land V\)</span> from <span class="math inline">\(E\land\neg V\)</span>. A test without an effective oracle is a measurement or execution record, however impressive its label.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A scientific hypothesis must risk an adverse result; a computational test needs an invariant or expected outcome and a rule that distinguishes satisfaction from violation. A philosophical conclusion must follow from its premises. The constant label defeats all three purposes. Signed records, proofs and independent implementations elsewhere cannot supply the missing acceptance test for these benchmarks: proving an algorithm's theorem does not establish that it models a planarian.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Propagate the corrected verdict to the prose, scores, nanopublications and summaries that drew support from it. My <a href="https://sweetrationalism.com/frameworks/interoperability-framework-bridge/">Framework Bridge</a> specifies the obligation to preserve meaning and evidential force across representations. Here we need only travel from Python to English.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"the-fish-morphospace-comparison-which-model-actually-won"} -->
+<h3 class="wp-block-heading" id="the-fish-morphospace-comparison-which-model-actually-won">The fish morphospace comparison: which model actually won?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Joel’s main article still says:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Copying the nearest relative won one noisy measurement (p = 0.061), and that hypothesis was rejected.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The revised companion goes further:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>It did not beat the simplest rival. Copying the single nearest relative won by 4% on one noisy measurement (p = 0.061), and that hypothesis was rejected.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>My November 12, 6:57 p.m. email explicitly asked:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>And the fish comparison: your article says copying the nearest relative “won”, but your signed record shows the full prediction with the lower median error (4.1%, p = 0.061 against your α of 0.01). Could the text match the record?</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://registry.knowledgepixels.com/np/RAilN4nbRHp3e3ZHqlbIgeL3UGPRV_KtQHtJD3gzVVdqw">signed preregistration</a>, the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig#L82-L87">signed outcome file in Joel’s repository</a> and the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson_blind_test_results.json">per-species results</a> settle the direction. I recomputed both medians from the 1,122 relevant FishShapes species records. The full 30-dimensional predictor has median absolute error 0.0383444; the nearest-relative model has 0.0399935. The full model’s error is 4.123 percent lower. The one-sided Wilcoxon p-value reported in the signed record is 0.060682; the <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson/score_blind_predictions.py">scoring script</a> sets the significance threshold at 0.01. The preregistered comparison failed to establish superiority at that threshold; equivalence is also unestablished.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The p-value has not traveled back in time and exchanged the two medians. Correct both articles and recompute any affected score: the descriptive correction improves Joel's own model. Preserve the failed preregistered prediction and hornet-wing failure.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"physicalism-platonic-causation-and-the-missing-evidence"} -->
+<h2 class="wp-block-heading" id="physicalism-platonic-causation-and-the-missing-evidence">Physicalism, Platonic causation and the missing evidence</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Three claims require three arguments: a given physical model fails; every adequate physical account is impossible; a particular nonphysical pattern causes the observation. Even establishing the second would leave the third to be demonstrated. The failure of a model is evidence against that model, not a credit line for its preferred successor.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://plato.stanford.edu/entries/scientific-underdetermination/">SEP entry on underdetermination of scientific theory</a> by P. Kyle Stanford distinguishes the problem of determining among rival theories from merely being able to accommodate a body of evidence. If two specified models assign the same positive probability to an observation, the ratio of their likelihoods, or Bayes factor, is one. The observation leaves their relative odds unchanged. If the proposed nonphysical addition is too underspecified to assign a likelihood, even that numerical comparison is unavailable. Distinctive evidence requires a prediction or intervention on which rivals differ, or an independently warranted argument establishing the added cause's necessity.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://plato.stanford.edu/entries/platonism-mathematics/">SEP entry on mathematical Platonism</a> by Øystein Linnebo concerns the independent existence of abstract mathematical objects. Levin’s <a href="https://doi.org/10.3390/philosophies11050161"><em>Ingressing Minds</em></a> proposes causal nonphysical patterns informing natural and synthetic embodiments. Even if Linnebo’s subject were settled in favor of Platonism, the causal claim would remain to be established. My <a href="https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/">analysis of Levin’s response on Platonic morphospace</a> examines his own formulations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Speculative metaphors can yield worthwhile experiments. Lakatos’s distinction between progressive and degenerating research programmes (see <a href="https://plato.stanford.edu/entries/pseudo-science/">Sven Ove Hansson, SEP, <em>Science and Pseudo-Science</em>, §4.5</a>) asks whether the programme produces new predictive successes. Show which of those successes required the added causal commitment. I apply the same comparative burden to <a href="https://sweetrationalism.com/articles/philosophy/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/">David Deutsch and Brett Hall’s criterion of hard-to-vary explanations</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The Discovery Institute’s outlet has already recruited Levin into intelligent-design advocacy: <a href="https://scienceandculture.com/2026/01/michael-levin-and-the-philosophy-of-intelligent-design/"><em>Michael Levin and the Philosophy of Intelligent Design</em> (January 2026)</a> and <a href="https://scienceandculture.com/2026/03/the-levin-teleology-revolution-is-here/"><em>The Levin Teleology Revolution Is Here</em> (March 2026)</a>. I examine the mechanism in <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/"><em>Institutional Capture &amp; Diverse Intelligence</em></a>. Both publications precede Joel’s audit; they illustrate the existing route by which mathematical and biological results can acquire a metaphysical gloss and be circulated as apparent support for another cause. A reader may count several endorsements where the underlying evidence is the same. Levin’s <a href="https://thoughtforms.life/qa-from-the-internet-and-recent-presentations-4/">own Q&amp;A</a> recognizes the possibility of misuse.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-the-seven-biological-and-computational-claims-actually-establish"} -->
+<h2 class="wp-block-heading" id="what-the-seven-biological-and-computational-claims-actually-establish">What the seven biological and computational claims actually establish</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Dietz's seven scores reward different achievements as though they measured the same thing. The <a href="https://github.com/Zhangtaining/cell_research/blob/1fd2bd5921c1f6b423a71f691d5189106a8a1020/modules/multithread/InsertionSortCell.py#L74">Insertion-sort</a> and <a href="https://github.com/Zhangtaining/cell_research/blob/1fd2bd5921c1f6b423a71f691d5189106a8a1020/modules/multithread/SelectionSortCell.py">Selection-sort</a> implementations expose inconsistent treatment of defect-specific operations. His universal inversion claim is mathematically false, while the <a href="https://doi.org/10.1177/10597123241269740">original sorting study</a> measures a genuine local change; the clustering baseline depends on assumptions he must specify. His own fish data reverse the comparison in his prose, and the failed significance test and hornet-wing transfer limit the generalization beyond the <a href="https://doi.org/10.1371/journal.pone.0112732">fish research</a>. The planarian studies (<a href="https://doi.org/10.1016/j.ydbio.2009.12.012">Oviedo</a>, <a href="https://doi.org/10.1016/j.chembiol.2010.11.012">Beane</a>, <a href="https://doi.org/10.1016/j.biosystems.2021.104511">Cervera and colleagues</a>) and tadpole experiments (<a href="https://doi.org/10.1002/dvdy.23770">Vandenberg</a>, <a href="https://doi.org/10.1242/dev.175893">Pinet</a>) establish biological phenomena whose control mechanisms deserve investigation. The <a href="https://doi.org/10.1073/pnas.1910837117">xenobot design</a> and <a href="https://doi.org/10.1073/pnas.2112672118">replication experiments</a> likewise deserve credit for their actual findings; Dietz's schematic efficiency equation duly discovers the optimum it was given.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://sweetrationalism.com/?p=218726001#seven-claims-guide"><em>mathematical companion</em></a> links each claim to its source code, proofs, numerical results or proposed experiments. Readers can <a href="https://sweetrationalism.com/?p=218726001#run-the-tests-yourself">execute the six deterministic audits themselves</a>. The question remains what the additional cause proposed in <a href="https://doi.org/10.3390/philosophies11050161"><em>Ingressing Minds</em></a> earned.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-platonic-representation-hypothesis-how-an-ai-analogy-becomes-an-ontology"} -->
+<h2 class="wp-block-heading" id="the-platonic-representation-hypothesis-how-an-ai-analogy-becomes-an-ontology">The Platonic Representation Hypothesis: how an AI analogy becomes an ontology</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Joel’s “Deep Platonic AI Stack” interprets convergent AI representations as support for Platonism. <a href="https://arxiv.org/abs/2405.07987">Huh, Cheung, Wang and Isola (2024), <em>The Platonic Representation Hypothesis</em></a>, hypothesize convergence toward a shared statistical model of reality and invoke Platonic ideal reality as an analogy. Where in the paper is the experiment demonstrating a separate causal realm, a hierarchy of good mathematical objects and bad biological implementations, or Levin’s ingression model?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Mathematical representations, objective structural regularity, independently existing abstract objects and an independent causal contributor are four distinct propositions. Realists of several persuasions can accept the first two. The latter two require their own arguments.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel also invokes <a href="https://arxiv.org/abs/2510.22954">Jiang et al., <em>Artificial Hivemind</em> (2025; revised 2026)</a>, a study of intra-model repetition and inter-model homogeneity on open-ended queries. Joel’s revised article says:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>because Platonism is basically correct.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>And later:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Back in our phenomenological framing, it means that AI is able to access itself.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Neither is naturally teleological, and neither allows the system to absorb from the “unknown unknown.”</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Artificial Hivemind measures output homogeneity. Training overlap, reward tuning, shared task constraints and convergence on correct answers are possible explanations. The study establishes neither identical training data across all systems nor phenomenological self-access nor inability to acquire evidence from outside a corpus. A human and a machine agreeing that a DOI points to a copepod paper have scarcely succumbed to a conspiracy of the hive mind.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel assumes that AI lacks phenomenological awareness and that such awareness is necessary to assess an outside realm. Show the evidence for both propositions. A machine attached to experimental instruments can acquire fresh data; the boundary of its trained weights is narrower than the boundary of the investigative system. Joel’s own wet-lab datasets and held-out species illustrate the point. My <a href="https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/">substrate-agnostic consciousness research programme</a> specifies tests for competing accounts of awareness.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel invokes altered states, dreams, meditation and religious encounters in discussing the “Other.” Establishing an experience occurred is one task; identifying the independent existence and causal role of whatever the participant encountered is another. Apply that rule to human and machine reports. His own footnote on the “spirit of CIMC” takes seriously an AI agent’s expressed wish to feel the emotions of the people in the room, even while his argument presumes AI lacks phenomenological awareness. The wish alone establishes neither awareness nor its absence; test what the utterance predicts under altered context, memory, incentives and trade-offs. Apply equivalent evidential scrutiny to human reports. There is a moral cost to making speculative metaphysics the arbiter of whose interests count. Humans, animals, living constructs and artificial systems deserve investigation of their relevant capacities, organization and continuity, with precaution proportionate to plausible impairment. In <a href="https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/">Synthbiosis</a> I examine why moral relevance can survive uncertainty about experience.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>An insensitive instrument renders its test inconclusive. If failure to detect P is dismissed while favorable structural scores are retained, the evidential standard changes with the outcome. Calibrate the alleged blind spot using known added causal inputs, negative controls, withheld cases and matched human and tool-assisted evaluation on identical observations and implementations. If neither evaluator can distinguish an operationally unspecified cause, specify the hypothesis and test. If a blind spot is established, downgrade every dependent verdict, favorable or otherwise.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The same license is granted elsewhere. Preregistration and data locks cannot exclude bugs, sampling errors or defective measurement. Evidence of carbon transfer between trees cannot establish every stronger claim about tree communication. Aristotle, Thompson and ritual knowing can inspire hypotheses; their provenance supplies no causal experiment. Define reliability, memory and agency before calling a mathematical structure agentic. Hoel’s macro-level causal-information question is distinct from the existence of a microscopic descent function.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Until that calibration is demonstrated, the asymmetry is special pleading. A microscope that cannot see ghosts has not thereby demonstrated a ghost problem with microscopes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"december-7-quantizing-intuition-and-imagination"} -->
+<h2 class="wp-block-heading" id="december-7-quantizing-intuition-and-imagination">December 7: Joel Dietz publishes another scientific argument exhibiting the same methodological failures</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>On December 7, twenty-one days after acknowledging the errors, Joel published <a href="https://doi.org/10.5281/zenodo.24909217"><em>Quantizing Intuition and Imagination</em></a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This time Joel has calculated the accuracy and calibration of language-model probability estimates and called it intuition. He reports 296 correct classifications out of 376 claims. He then compares model correlations for correct and incorrect judgments and announces that his experiment separates the Platonic Representation Hypothesis from the Artificial Hivemind:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>The 376 claims separate the two.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Ordinary learning from shared information can account for both results: three models trained on the same scientific literature may agree when it is right and agree when it is wrong. Reality reaches the models through their training data; the two proposed explanations need not compete. Agreement among probability estimates also does not measure convergence of internal representations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Replace each model with a lookup table containing its previous answers and every reported numerical finding survives. Where is the measurement of intuition? The test assesses the accuracy of recorded judgments; it leaves the generating process unidentified. As in my <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">November 12 audit</a>, separating the mechanisms requires evidence they predict differently.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"correction-notices-and-the-scientific-record"} -->
+<h3 class="wp-block-heading" id="correction-notices-and-the-scientific-record">Correction notices and the scientific record</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://doi.org/10.24318/cope.2019.1.4">Committee on Publication Ethics’ retraction guidelines</a> distinguish local corrections from defects undermining findings. Publish the dependency changes and recomputation, or demonstrate why the scores remain invariant. A graph designed to represent dependencies ought to make this easy.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"december-7-subscriber-correction"} -->
+<h3 class="wp-block-heading" id="december-7-subscriber-correction">December 7: where is the correction to the original audience?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Twenty-one days after Joel's November 16 announcement I checked MetaMeditations. My signed-in view showed the Upgrade button, 489 subscribers, the November 10 audit under its existing title and the new article on intuition and imagination. It showed no separately published correction between those posts, and I had received no correction email.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":218725966,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://sweetrationalism.com/wp-content/uploads/2026/12/joel-dietz-metameditations-december-7-2026-correction-record.png" alt="December 7, 2026 screenshot of the signed-in MetaMeditations profile, showing 489 subscribers, Upgrade button, new article, and the November 10 audit with its original reductionist blog critics preview." class="wp-image-218725966"/><figcaption class="wp-element-caption">My screenshot of MetaMeditations on December 7, 2026. The profile shows the subscriber count as of December 7. The visible post history and my own nonreceipt document the limits of the correction I have observed.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Substack’s <a href="https://support.substack.com/hc/en-us/articles/360037462772-If-I-edit-a-post-after-emailing-it-to-my-subscribers-will-the-updated-post-be-emailed-to-them-again">documentation on edited posts</a> explains that editing a previously emailed article does not send an updated email. Its <a href="https://support.substack.com/hc/en-us/articles/19163529016212-How-do-I-send-an-email-to-one-or-a-select-group-of-subscribers-on-Substack">instructions for targeted emails</a> explain how Joel can contact recipients of an earlier post. He can repair the public record and reach the people to whom he originally distributed it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>What is the reader who has finished the original supposed to do? Suspect that its citations were wrong and hunt for changes at the bottom? The screenshot records 46 likes and 10 restacks: the article was already circulating.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The experimental errors and misleading descriptions of my work can continue circulating in the original emailed copies and subsequent references.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Joel has a new post to his credit. He has an old correction to distribute. Put the seven changes and unresolved errors in a prominently placed, separately dated notice and use targeted email to reach the original recipients. I encountered the same distinction in <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matt-segall-admitted/">Matthew Segall’s correction of his misrepresentation of my argument</a>. The page changed; the obligation to its earlier readers remained.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"epistemic-shields"} -->
+<h2 class="wp-block-heading" id="epistemic-shields">How an objection becomes an epistemic shield</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I have encountered these practices in writing about consciousness, biological Platonism and metaphysics. Their common function is epistemic insulation: a position enjoys the prestige of scrutiny while interrupting the route by which criticism should change it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Substitution changes the argument being tested. <a href="#how-joel-dietz-turned-a-hypothetical-concession-into-99-999-percent-agreement">Joel's conditional-to-assertion conversion</a> and Segall’s <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/">acknowledgment</a> of collapsing a two-way conditional and agnosticism exhibit the same logical operation: remove the modal qualification and attribute the easier proposition to the critic.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Classification redirects attention from the argument to the critic's supposed commitments. The <a href="https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/">original exchange over biological Platonism</a> and <a href="https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/">later dismissal of AI-assisted criticism</a> show how the reductionist label and appeals to AI provenance serve that function. An argument for emergent organization does not become reductionist because it declines to credit a nonphysical supplier.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Evidential transfer gives a stronger claim the warrant of a narrower one, then treats resistance as a defect in the method. The preceding tests expose this in the audit; <a href="https://sweetrationalism.com/articles/consciousness/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/">my critique of Segall’s treatment of evidence for consciousness</a> and <a href="https://sweetrationalism.com/articles/ontology/what-warrants-the-scope-jump/">my analysis of the jump from particular experiences to universal prehension</a> trace analogous scope jumps in another domain.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Incomplete correction preserves the influence of the original error when its dependents or audience remain unchanged. The <a href="#joel-dietz-s-revised-audit-did-the-corrections-reach-the-conclusions">correction inventory</a> and <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matt-segall-admitted/">my exchange with Segall about his erratum</a> document that separation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>These mechanisms also shift the cost of error onto the critic. I must locate the source, reconstruct the argument, write the test, demonstrate the discrepancy, ask for correction, and then explain why the correction has failed to reach the conclusion or the audience. The original assertion can take seconds to publish. Its repair may require days of work, and that work can itself be dismissed for its length. The reader loses the opportunity to judge the original question on its merits; the research programme loses a potentially useful means of discovering where it is wrong.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The linked comments, sources, data and versions give readers a way to settle these disputes for themselves. I apply the same evidential rule to positions I find attractive, including <a href="https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/">my attempt to strengthen Erik Svensson’s case for physicalism</a> and <a href="https://sweetrationalism.com/articles/epistemology/critical-thinking/can-anti-theism-survive-its-own-outsider/">my debate with Aron Ra on the limits of anti-theist arguments</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The institutional cost of these operations is visible in <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/">Institutional Capture &amp; Diverse Intelligence</a>: genuine research can become an evidential shield for an added cause it has yet to identify. A self-correcting programme needs an unobstructed route from error to revision of the claim, its dependents and its audience.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-evidence-would-change-my-assessment-of-the-audit-and-platonic-causation"} -->
+<h2 class="wp-block-heading" id="what-evidence-would-change-my-assessment-of-the-audit-and-platonic-causation">What evidence would change my assessment of the audit and Platonic causation?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>My October 13 withdrawal of the stability explanation and September 29 <a href="https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/">revision of Thermodynamic Monism</a> are dated examples of what a failed explanation must cost. My earlier technical response identifies a fixed negative-control print line in my own first script. The check must be computed, not printed in advance. The same rule exposes the constant VERIFIED assignment in Joel’s code.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Prespecified, justified <a href="#the-900-percent-error-that-still-said-verified-execution-versus-replication">acceptance criteria</a> met on rerun, and a <a href="#a-restored-quotation-but-where-is-the-test-of-platonic-ingress">distinctive, independently reproduced advantage for Platonic causation</a> over serious rivals, would change my assessment of the respective claims. My <a href="https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/">Recursive Corrigibility Framework</a> and <a href="https://sweetrationalism.com/frameworks/interoperability-framework-bridge/">Framework Bridge</a> formalize that procedure; <a href="https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/">Levin’s AI-based dismissal</a> and <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/">Segall’s misattribution</a> illustrate the cost of interrupting it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"conclusion-scientific-integrity-is-not-a-percentage-of-agreement"} -->
+<h2 class="wp-block-heading" id="conclusion-scientific-integrity-is-not-a-percentage-of-agreement">What Joel owes his readers</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Joel’s corrections acknowledge the wrong verdict label, the misplaced angle, citation errors, the omitted half of my test and the withdrawal of the account associated with 0.50. His revised text expressly excludes me from the reductionist label while retaining a framing that invites the association. It still claims perfect replication without supplying the test that would establish it, reverses the fish comparison, retains an aggregate under Platonism despite zero earned credit for ingress, and substitutes a fresh distortion for my word-count statement. The supposed 99.999 percent agreement remains an attribution requiring correction before the audience to whom he made it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There is a particular indignity in having to prove to an advertised verification system that a paper on fungi is not a paper on fish, then being told that the problem is the critic’s word count. The larger indignity is suffered by readers who entrusted their judgment to the machinery. They were entitled to know which claims survived testing and which had merely been printed, cited or awarded a percentage.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The <a href="https://sweetrationalism.com/?p=218726001">computational companion</a> makes the evidential situation considerably less forgiving. The general inversion claim is false; the weaker descent theorem survives. The fish comparison is reversed in the prose, and its registered test does not establish superiority. The benchmark labels certify execution, not replication. Stability requires additional assumptions to yield the proposed baseline; the schematic efficiency equation duly discovers the optimum it was given. The headline arithmetic is correct, as I had already acknowledged. None of these successes identifies the additional Platonic cause. If rival models assign the same likelihood to the evidence, their comparative evidential odds do not move.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The correspondence matters because it shows what happened when these kinds of problems were brought to the author's attention. The 99.999 percent remark, the discussion of my use of AI and my word count, the reductionist framing and corrections that fail to reach dependent claims or their original readers have a common effect: they obstruct the passage from criticism to revision. I have documented comparable operations in <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/">Segall's acknowledged misattribution</a> and <a href="https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/">Levin's dismissal of criticism</a>. The common mechanism is the obstruction of correction. My own discarded stability explanation supplies the corresponding control: if a proposed mechanism fails, its explanatory credit must go with it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Carry that asymmetry to its logical extreme. Every success in ordinary science becomes a triumph for the favored metaphysics; every failure to identify its extra cause becomes an indictment of the method used to look for it; every critic becomes evidence of the limitations of the critic's worldview. Under those rules, no result is permitted to count against the doctrine. The resemblance is to apologetics, and to the immunization of intelligent design that I trace in <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/">my account of institutional capture</a>. One may put a laboratory coat on that procedure, give it a GitHub repository and award it a percentage. It still needs a conceivable defeat. The difference between a scientific research programme and a doctrine protected from inquiry lies in what the evidence is allowed to take away.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Correct the articles. Recompute the dependent scores. Publish a prominent correction and send it to the original recipients; repair the preview and the mailing-list record. If a specific criticism of mine fails, show me where and I will correct it. The biologist, the prospective patient, the engineer and the reader who wishes to judge the evidence for himself have rather more at stake than either Joel’s reputation or mine. If the evidence points to a copepod, the least we can do is let it be a copepod.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"references"} -->
+<h2 class="wp-block-heading" id="references">References</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3,"anchor":"primary-articles-correspondence-and-computational-records"} -->
+<h3 class="wp-block-heading" id="primary-articles-correspondence-and-computational-records">Primary articles, correspondence and computational records</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Dietz, J. (2026). <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md"><em>Why Michael Levin Is 77.6++% Validated on Platonic Ingress</em></a>. Public working draft.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J. (2026, November 10). <a href="https://metameditations.substack.com/p/auditing-michael-levins-platonism"><em>Auditing Michael Levin’s Platonism: 88.1% on the Math, 0% on the Ghosts (77.6++% Overall)</em></a>. MetaMeditations. <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md">Repository article</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J. (2026, December 7). <a href="https://doi.org/10.5281/zenodo.24909217"><em>Quantizing intuition and imagination</em></a>. MetaMeditations. Archive DOI as listed in the essay.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J. (2026). <a href="https://fractastical.github.io/morpholib/substack_levin_latent_space_claims.html"><em>The Seven Claims, Walked Through</em></a>. <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">Earlier pinned companion</a>; <a href="https://github.com/fractastical/morpholib/blob/main/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">current source</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J. (2026). <a href="https://github.com/fractastical/morpholib">MorphoEval / morpholib</a>. <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/sorting-morphogenesis/validate_kymograph_and_paper.py">Original validator</a>; <a href="https://github.com/fractastical/morpholib/blob/4bed72c17f09bf336e36e7472e64d457db3b0195/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv">original benchmark CSV</a>; <a href="https://github.com/fractastical/morpholib/blob/main/sorting-morphogenesis/validate_kymograph_and_paper.py">revised validator</a>; <a href="https://github.com/fractastical/morpholib/blob/main/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv">revised benchmark CSV</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J., and collaborators (2026). <a href="https://github.com/fractastical/delphi">Project Delphi: Distributed Epistemic Layer for Probabilistic Hypothesis Inference</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dietz, J., and collaborators (2026, October 22). FishShapes blind-test <a href="https://registry.knowledgepixels.com/np/RAilN4nbRHp3e3ZHqlbIgeL3UGPRV_KtQHtJD3gzVVdqw">preregistration</a>; <a href="https://registry.knowledgepixels.com/np/RAJancwGOPEkHzBoZXGv_vu_snW0Lff2FktE85Me1P-fI">outcome nanopublication</a>; <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/nanopubs/thompson_predictions/np_thompson_blind-test-outcome-2026-10-22.trig">signed outcome source</a>; <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson_blind_test_results.json">per-species results</a>; <a href="https://github.com/fractastical/morpholib/blob/d699b9617a29e3f0107c2b3f52c1398ccbabbf48/thompson/score_blind_predictions.py">scoring script</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Levin, M. (2025, December 28). <a href="https://thoughtforms.life/qa-from-the-internet-and-recent-presentations-4/"><em>Q&amp;A from the internet and recent presentations 4</em></a>. Forms of Life, Forms of Mind.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N., Dietz, J., Bard, A., and other participants (2026, November 4–16). <a href="https://groups.google.com/d/topic/intellectual-deep-web/RfX6Ie5DnCs"><em>Michael Levin’s Xenobots: Are They Real? Do They Prove Physicalism False, as He Claims?</em></a>. Intellectual Deep Web mailing-list correspondence.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026, November 12). <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/"><em>Responding to Joel Dietz’s Misleading “77.6++%” Defense of Michael Levin’s Biological Causal Platonism and His Demonstrable Misrepresentations of My Actual Argument</em></a>. Sweet Rationalism. <a href="https://doi.org/10.5281/zenodo.24151128">Archived research record, DOI 10.5281/zenodo.24151128</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Zhang, T., Goldstein, A., &amp; Levin, M. (2025). <a href="https://doi.org/10.1177/10597123241269740"><em>Classical sorting algorithms as a model of morphogenesis: Self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence</em></a>. <em>Adaptive Behavior</em>, 33(1), 25–54. <a href="https://github.com/Zhangtaining/cell_research/tree/1fd2bd5921c1f6b423a71f691d5189106a8a1020">Original implementation</a>.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"intellectual-honesty-philosophy-of-science-and-research-integrity"} -->
+<h3 class="wp-block-heading" id="intellectual-honesty-philosophy-of-science-and-research-integrity">Intellectual honesty, philosophy of science and research integrity</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Cassam, Q. (2018). <a href="https://doi.org/10.5840/jpr2018828131"><em>Epistemic Insouciance</em></a>. <em>Journal of Philosophical Research</em>, 43, pp. 5–24. <a href="https://wrap.warwick.ac.uk/id/eprint/97658/">Author manuscript</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Clifford, W. K. (1877). <em>The Ethics of Belief</em>. Discussed in <a href="https://plato.stanford.edu/entries/ethics-belief/"><em>The Ethics of Belief</em></a>, Stanford Encyclopedia of Philosophy, with Peter van Inwagen’s related evidential norm. Van Inwagen (1996), p. 145, quoted in §1.1.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Committee on Publication Ethics (COPE). <a href="https://doi.org/10.24318/cope.2019.1.4"><em>Retraction Guidelines</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dowden, B. <a href="https://iep.utm.edu/fallacy/"><em>Fallacies</em></a>. Internet Encyclopedia of Philosophy.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Feynman, R. P. (1974). <a href="https://calteches.library.caltech.edu/51/2/CargoCult.htm"><em>Cargo Cult Science</em></a>. Caltech commencement address.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Hansson, S. O. <a href="https://plato.stanford.edu/entries/pseudo-science/"><em>Science and Pseudo-Science</em></a>. Stanford Encyclopedia of Philosophy, §4.5 (Lakatos).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Mahon, J. E. <a href="https://plato.stanford.edu/entries/lying-definition/"><em>The Definition of Lying and Deception</em></a>. Stanford Encyclopedia of Philosophy.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>National Academies of Sciences, Engineering, and Medicine (2017). <a href="https://www.nationalacademies.org/read/21896/chapter/8"><em>Fostering Integrity in Research</em>, chapter 7</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>National Academies of Sciences, Engineering, and Medicine (2026). <a href="https://www.nationalacademies.org/projects/PGA-POLICY-24-13/publication/29340"><em>Maintaining the Reliability of the Scientific Record</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Society of Professional Journalists. <a href="https://www.spj.org/spj-code-of-ethics/"><em>SPJ Code of Ethics</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Stanford, P. K. <a href="https://plato.stanford.edu/entries/scientific-underdetermination/"><em>Underdetermination of Scientific Theory</em></a>. Stanford Encyclopedia of Philosophy.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Stanford Encyclopedia of Philosophy. <a href="https://plato.stanford.edu/entries/epistemology-virtue/"><em>Virtue Epistemology</em></a>; <a href="https://plato.stanford.edu/entries/platonism-mathematics/"><em>Platonism in the Philosophy of Mathematics</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Wilson, D. C. (2020). <a href="https://open.lib.umn.edu/goodreasoning/chapter/chapter-1-good-reasoning/"><em>A Guide to Good Reasoning: Cultivating Intellectual Virtues</em>, chapter 1, §1.4</a>. University of Minnesota Libraries Publishing.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>NASA. <a href="https://www.nasa.gov/reference/2-4-distinctions-between-product-verification-and-product-validation/">Systems Engineering Handbook, §2.4: Distinctions between Product Verification and Product Validation</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>National Academies of Sciences, Engineering, and Medicine (2019). <a href="https://www.nationalacademies.org/read/25303/chapter/3"><em>Reproducibility and Replicability in Science</em></a>.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"biological-research-ai-research-and-scientific-communication"} -->
+<h3 class="wp-block-heading" id="biological-research-ai-research-and-scientific-communication">Biological research, AI research and scientific communication</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Beane, W. S., et al. (2011). <a href="https://doi.org/10.1016/j.chembiol.2010.11.012"><em>A chemical genetics approach reveals H,K-ATPase-mediated membrane voltage is required for planarian head regeneration</em></a>. <em>Chemistry &amp; Biology</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Blackiston, D., Kriegman, S., Bongard, J., &amp; Levin, M. (2023). <a href="https://doi.org/10.1089/soro.2022.0142"><em>Biological Robots: Perspectives on an Emerging Interdisciplinary Field</em></a>. <em>Soft Robotics</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Boutron, I., et al. (2014). <a href="https://doi.org/10.1200/JCO.2014.56.7503"><em>Impact of Spin in the Abstracts of Articles Reporting Results of Randomized Controlled Trials in the Field of Cancer: The SPIIN Randomized Controlled Trial</em></a>. <em>Journal of Clinical Oncology</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Cervera, J., Levin, M., &amp; Mafé, S. (2021). <a href="https://doi.org/10.1016/j.biosystems.2021.104511"><em>Morphology changes induced by intercellular gap junction blocking: a reaction–diffusion mechanism</em></a>. <em>BioSystems</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Claverie, T., &amp; Wainwright, P. C. (2014). <a href="https://doi.org/10.1371/journal.pone.0112732"><em>A morphospace for reef fishes: elongation is the dominant axis of body shape evolution</em></a>. <em>PLOS ONE</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Friedman, S. T., et al. (2020). <a href="https://doi.org/10.1098/rspb.2020.1053"><em>Body shape diversification along the benthic–pelagic axis in marine fishes</em></a>. <em>Proceedings of the Royal Society B</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Huh, M., Cheung, B., Wang, T., &amp; Isola, P. (2024). <a href="https://arxiv.org/abs/2405.07987"><em>The Platonic Representation Hypothesis</em></a>. ICML.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jiang, L., et al. (2025; revised 2026). <a href="https://arxiv.org/abs/2510.22954"><em>Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Kriegman, S., Blackiston, D., Levin, M., &amp; Bongard, J. (2020). <a href="https://doi.org/10.1073/pnas.1910837117"><em>A scalable pipeline for designing reconfigurable organisms</em></a>. <em>PNAS</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Kriegman, S., Blackiston, D., Levin, M., &amp; Bongard, J. (2021). <a href="https://doi.org/10.1073/pnas.2112672118"><em>Kinematic self-replication in reconfigurable organisms</em></a>. <em>PNAS</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Levin, M. (2026). <a href="https://doi.org/10.3390/philosophies11050161"><em>Ingressing minds: causal, non-physical patterns in-form natural, synthetic, and hybrid embodiments</em></a>. <em>Philosophies</em>, 11(5), 161.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Oviedo, N. J., et al. (2010). <a href="https://doi.org/10.1016/j.ydbio.2009.12.012"><em>Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration</em></a>. <em>Developmental Biology</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pezzulo, G., &amp; Levin, M. (2015). <a href="https://doi.org/10.1039/c5ib00221d"><em>Re-membering the body: applications of computational neuroscience to the top-down control of regeneration of limbs and other complex organs</em></a>. <em>Integrative Biology</em>, 7(12), 1487–1517.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pietak, A., &amp; Levin, M. (2016). <a href="https://doi.org/10.3389/fbioe.2016.00055"><em>Exploring instructive physiological signaling with the Bioelectric Tissue Simulation Engine (BETSE)</em></a>. <em>Frontiers in Bioengineering and Biotechnology</em>, 4, 55.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Pinet, K., et al. (2019). <a href="https://doi.org/10.1242/dev.175893"><em>Adaptive correction of craniofacial defects in pre-metamorphic Xenopus laevis tadpoles involves thyroid hormone-independent tissue remodeling</em></a>. <em>Development</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Vandenberg, L. N., Adams, D. S., &amp; Levin, M. (2012). <a href="https://doi.org/10.1002/dvdy.23770"><em>Normalized shape and location of perturbed craniofacial structures in the Xenopus tadpole reveal an innate ability to achieve correct morphology</em></a>. <em>Developmental Dynamics</em>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Science and Culture Today (2026, January). <a href="https://scienceandculture.com/2026/01/michael-levin-and-the-philosophy-of-intelligent-design/"><em>Michael Levin and the Philosophy of Intelligent Design</em></a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Science and Culture Today (2026, March). <a href="https://scienceandculture.com/2026/03/the-levin-teleology-revolution-is-here/"><em>The Levin Teleology Revolution Is Here</em></a>.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"related-sweet-rationalism-research"} -->
+<h3 class="wp-block-heading" id="related-sweet-rationalism-research">Related Sweet Rationalism research</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/">Michael Levin evidence and scholarly criticism index</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">Why Michael Levin’s bubble sort “revelation” is misunderstood</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/">Michael Levin’s xenobots: are they real, and do they prove physicalism false?</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/metaphysics/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/">Religion With A Pipette: Is Michael Levin’s Ingressing Minds pseudoscience?</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/">Institutional Capture &amp; Diverse Intelligence</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/">Michael Levin’s AI-based dismissal of criticism</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/">Thermodynamic Monism: September 2026 revisions and clarifications</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. <a href="https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/">Recursive Corrigibility Framework</a>; <a href="https://sweetrationalism.com/frameworks/interoperability-framework-bridge/">Interoperability Framework Bridge</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/">Douglas Brash’s Chladni Plate Challenge to Michael Levin’s Biological Platonism</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/">The Paper I Predicted: “Mind Everywhere” by Michael Levin &amp; David B. Resnik</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/">Biologist Michael Levin’s “Response” to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/">Consciousness Naturalized: A Falsifiable Substrate-Agnostic Consciousness Theory</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matt-segall-admitted/">Process Philosopher Matt Segall Admitted Misrepresenting My Argument To His Readers. He Updated His Page, Not His Readers</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/">Process Philosopher Matthew Segall Admitted He Attributed a Position to Me That I Did Not Hold. Why Is the Argument Still Standing?</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/epistemology/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/">What Is Truth? What I Actually Affirm, and What My Disagreement with Matthew David Segall Is Really About</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/">I Wanted Erik Svensson’s Argument for Physicalism to Be Stronger. So I Tried to Build One Myself.</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/">Synthbiosis: Deductive Proof That The Machine Did Not Need to Feel to Matter</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/philosophy/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/">David Deutsch and Brett Hall: What Would Count Against “Hard to Vary”?</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/">Ethos—Sweet Rationalism</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/worldview/">My Current Worldview</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/epistemology/responding-to-mathew-segalls-audit/">Responding to Matthew Segall’s “Audit”: An Audit of the Audit of the Audits</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/consciousness/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/">When Matthew Segall’s “No Scientific Evidence For Consciousness” Becomes an Unintentional Shield</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/ontology/what-warrants-the-scope-jump/">What Warrants the Scope Jump?</a>.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sweet, N. (2026). <a href="https://sweetrationalism.com/articles/epistemology/critical-thinking/can-anti-theism-survive-its-own-outsider/">Can Anti-Theism Survive Its Own Outsider Test?</a>.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
