@@ -4,9 +4,16 @@
 **Canonical reading edition:** https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/  
 **Related article:** [How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism](https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/) ([archive](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15))
 
-[Exact WordPress body](article.html) · [Metadata](metadata.json) · [Changelog](CHANGELOG.md)
+[Current WordPress body](article.html) · [Metadata](metadata.json) · [Changelog](CHANGELOG.md)
 
-- [Deterministic Claim Audit v0.3.0, pinned source and evidence](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/8ce007e38d7eb82c45d129a01050fa6eaaee983d/deterministic-claim-audit)
+- [Deterministic Claim Audit v0.3.0, pinned source and evidence](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/da6f83383784eefb75dbf3e234963f5ba2a422bf/deterministic-claim-audit)
 - [Complete research package v0.3.3](https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip) (standalone interactive HTML, executable software, source evidence and results)
 
-The new software is staged on a dedicated branch of the existing sorting-audit repository, with release finalization pending. Its exact commit is linked above. Article-specific and software DOIs are pending. The earlier article and sorting-audit DOIs do not identify these new works.
+## Published citations
+
+- Article v1.0.0: [https://doi.org/10.5281/zenodo.24982455](https://doi.org/10.5281/zenodo.24982455); [concept DOI](https://doi.org/10.5281/zenodo.24982454).
+- Related article: [https://doi.org/10.5281/zenodo.24982434](https://doi.org/10.5281/zenodo.24982434).
+- Software v0.3.0: [https://doi.org/10.5281/zenodo.24982511](https://doi.org/10.5281/zenodo.24982511); [concept DOI](https://doi.org/10.5281/zenodo.24982510); [successful CI](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/actions/runs/48116961088).
+- [Immutable article snapshot deposited with Zenodo](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/94e58845b706ccd2cec51c77f7012dca22d1a48f/articles/joel-dietz-mathematical-audit-executable-tests-consolidated); [Software Heritage research repository snapshot](https://archive.softwareheritage.org/swh:1:snp:7be7df2306fee4e917a1e0e5a594c398e85b2661/); [software repository snapshot](https://archive.softwareheritage.org/swh:1:snp:63b74e67bcaacb87cf60f21b25c020b3469f51ed/).
+
+December 8, 2026: citation/navigation synchronization only. The article and software versions remain unchanged; Zenodo retains its original immutable files. The earlier article and sorting-audit DOIs identify separate works.

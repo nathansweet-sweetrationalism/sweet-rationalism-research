@@ -6,28 +6,38 @@
   "wordpress": {
     "post_id": 218726001,
     "status_at_freeze": "publish",
-    "modified_local": "2026-12-08T12:03:50",
+    "modified_local": "2026-12-08T12:47:22",
     "slug": "joel-dietz-mathematical-audit-executable-tests-consolidated",
     "final_permalink": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
-    "raw_body_git_blob_sha": "99a0ae93a0a6df24c61333a95707a1d4db87f6b8",
-    "raw_body_utf16_units": 66973
+    "raw_body_git_blob_sha": "718d5c7f1d8d3667f129174c0a9771c4cee835c9",
+    "raw_body_utf16_units": 69692
   },
   "github": {
     "repository": "nathansweet-sweetrationalism/sweet-rationalism-research",
     "article_directory": "articles/joel-dietz-mathematical-audit-executable-tests-consolidated",
-    "initial_snapshot_commit": "e7c43a02d9d9ae99b57efbd1fa8ab01bfb1639fa"
+    "initial_snapshot_commit": "e7c43a02d9d9ae99b57efbd1fa8ab01bfb1639fa",
+    "zenodo_snapshot_commit": "94e58845b706ccd2cec51c77f7012dca22d1a48f",
+    "zenodo_snapshot_blob_sha": "99a0ae93a0a6df24c61333a95707a1d4db87f6b8"
   },
   "related": {
     "companion": "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
     "companion_archive": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15",
-    "software_source": "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/8ce007e38d7eb82c45d129a01050fa6eaaee983d/deterministic-claim-audit",
+    "software_source": "https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/da6f83383784eefb75dbf3e234963f5ba2a422bf/deterministic-claim-audit",
     "research_package": "https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip",
-    "upstream": "https://github.com/fractastical/morpholib/tree/d699b9617a29e3f0107c2b3f52c1398ccbabbf48"
+    "upstream": "https://github.com/fractastical/morpholib/tree/d699b9617a29e3f0107c2b3f52c1398ccbabbf48",
+    "software_version_doi": "https://doi.org/10.5281/zenodo.24982511",
+    "companion_version_doi": "https://doi.org/10.5281/zenodo.24982434",
+    "software_heritage_snapshot": "swh:1:snp:63b74e67bcaacb87cf60f21b25c020b3469f51ed"
   },
   "zenodo": {
-    "state": "not_deposited",
-    "concept_doi": null,
-    "version_doi": null
+    "state": "published",
+    "concept_doi": "10.5281/zenodo.24982454",
+    "version_doi": "10.5281/zenodo.24982455",
+    "record_url": "https://zenodo.org/records/24982455"
   },
-  "peer_review": "None; independent research article"
+  "peer_review": "None; independent research article",
+  "administrative_sync": {
+    "date": "2026-12-08",
+    "scope": "citation and navigation metadata only; no version increment; original DOI archive preserved"
+  }
 }
