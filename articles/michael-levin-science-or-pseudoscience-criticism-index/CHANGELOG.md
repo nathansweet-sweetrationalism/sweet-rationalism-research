@@ -1,0 +1,261 @@
+# Levin index — December 8, 2026 update
+
+WordPress post 3038; verified published markup blob `c8dac7a97bb1c1446231a17a4986085ec0811613`. 128 live annotated entries, 25 in the new ID/affiliated section; five additional criticism records; three new FAQs after the existing intelligent-design question. Includes all three Dietz canonical/GitHub/DOI records. Search inventory, not exhaustive citation census. Exact live source: [article.html](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/michael-levin-science-or-pseudoscience-criticism-index/article.html).
+
+## Research record
+
+<p class="sr-publication-record"><small>Research record: <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/michael-levin-science-or-pseudoscience-criticism-index/article.html">GitHub source and revision history</a> · <a href="https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/">canonical published edition</a> · Related research: <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">Response to Joel Dietz’s 77.6% audit</a> (<a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/joel-dietz-audit-nathan-sweet-bubble-sort-response">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.24151128">DOI</a>) · <a href="https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/">How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism</a> (<a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.24982434">DOI</a>) · <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/">When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests</a> (<a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/articles/joel-dietz-mathematical-audit-executable-tests-consolidated">GitHub</a> · <a href="https://doi.org/10.5281/zenodo.24982455">DOI</a>)</small></p>
+
+## New FAQs
+
+<details class="lci-question-item" id="lci-question-id-citations"><summary><h3>Which intelligent-design scholars have cited Michael Levin’s research?</h3></summary><div><p>Jonathan Wells’s 2014 BIO-Complexity review and William Dembski’s 2025 monograph formally cite his scientific work. Discovery Institute essays also use his findings in arguments for design, immaterial information and teleology. See the <a href="#lci-advocacy">annotated chronological source record</a>.</p><p class="lci-question">Which claim is supported by the cited experiment, and which claim has been added by the citing author?</p></div></details>
+
+<details class="lci-question-item" id="lci-question-id-teleology"><summary><h3>Does biological goal-directedness establish intelligent design or Platonic ingress?</h3></summary><div><p>No. Bioelectric regulation, feedback, evolved plasticity and higher-level causal organization can support goal-directed behavior without identifying an independent designer or Platonic source. Compare the <a href="#lci-id-miller-2026">designer inference</a> with <a href="#lci-agency-2026">alternative accounts of biological agency</a>.</p><p class="lci-question">What would be observed under the additional-cause hypothesis that its naturalistic rivals would not predict?</p></div></details>
+
+<details class="lci-question-item" id="lci-question-id-policy"><summary><h3>Has Levin’s research already been used to justify claims outside biology?</h3></summary><div><p>Yes. David Klinghoffer’s <a href="#lci-id-homelessness-2025">July 2025 homelessness essay</a> invokes Levin and Sternberg’s immaterial-information claims alongside religious anthropology and policy advocacy. Dietz’s subsequent validation score concerns the same kind of evidential transfer. The essay documents advocacy, not Levin’s endorsement or a demonstrated change in government policy.</p><p class="lci-question">Which empirical and normative bridges would justify the proposed policy, and which have actually been tested?</p></div></details>
+
+## New source records
+
+<a id="lci-difrisco-gawne"></a>
+
+### [Biological agency: a concept without a research program](https://doi.org/10.1093/jeb/voae153)
+
+James DiFrisco &amp; Richard Gawne · Journal of Evolutionary Biology 38(2), 143–156 · 2025 · Direct engagement · peer-reviewed conceptual critique
+
+Engages Levin’s agency literature and argues that agency needs independent empirical consequences to become a progressive research programme. Uses mechanistic counterexamples including wound healing. Relevant to discriminating the value of agency terminology; selected publisher passages checked.
+
+<a id="lci-agency-2026"></a>
+
+### [Agency, goal directedness, and the levels of biological organization](https://academic.oup.com/bioscience/article/76/8/744/8674858)
+
+BioScience · 76(8), 744 · 2026 · Peer-reviewed · conceptual alternative
+
+Directly discusses Levin’s multiscale agency approach and proposes distinctions between weak and strong teleology and self-sustaining organization. Publisher abstract and indexed text checked; full article retrieval unavailable in this pass.
+
+<a id="lci-coyne-2026"></a>
+
+### [More wrongheaded non-naturalism in biology](https://whyevolutionistrue.com/2026/12/04/more-non-naturalistic-explanations-in-biology/)
+
+Jerry A. Coyne · Why Evolution Is True · December 4, 2026 · Direct critique · scholar’s essay
+
+Evolutionary biologist challenges the appeal to a nonphysical realm and distinguishes unexplained complexity from evidence for an additional cause. His objection to teleology is broader than the question of whether control-theoretic goal-directedness can be naturalized.
+
+<a id="lci-segall-dec2026"></a>
+
+### [The Shadow of Truth Cast Upon Eternity](https://footnotes2plato.substack.com/p/the-shadow-of-truth-cast-upon-eternity)
+
+Matthew David Segall · December 2026 · Direct critique · scholar’s essay
+
+Questions whether ingress relocates agency outside organisms; distinguishes novel competencies from older evolved capacities and entertains speculative alternatives. A constructive Whiteheadian critique, not a naturalistic refutation.
+
+<a id="lci-wolchover-2026"></a>
+
+### [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
+
+Natalie Wolchover · Quanta Magazine · November 30, 2026; corrected December 7 · Reported scholarly criticism
+
+Reports objections from scientists including Elliot Murphy and challenges whether physical explanations leave any need for a nonphysical source. Journalism and reported criticism, not a peer-reviewed experiment.
+
+<a id="lci-id-wells-2011"></a>
+
+### [Not in the Genes: Embryonic Electric Fields](https://scienceandculture.com/2011/12/not_in_the_gene/)
+
+Jonathan Wells · Science and Culture Today · December 12, 2011 · ID advocacy · research discussion
+
+Uses Levin’s ectopic-eye experiments to argue for developmental information outside DNA sequences. This is an early documented use of bioelectricity by an ID advocate; physical membrane organization does not establish a nonphysical source.
+
+<a id="lci-id-klinghoffer-2013"></a>
+
+### [In a Tadpole’s Eye: Another Case of Darwinism’s Plasticity Problem](https://scienceandculture.com/2013/03/in_a_tadpoles_e/)
+
+David Klinghoffer · Science and Culture Today · March 2013 · ID advocacy · evolutionary inference
+
+Uses ectopic-eye learning and James Barham’s argument against Darwinism. Selection for general plasticity is a rival to selection for the specific experimental behavior.
+
+<a id="lci-id-wells-2014"></a>
+
+### [Membrane Patterns Carry Ontogenetic Information That Is Specified Independently of DNA](https://bio-complexity.org/ojs/index.php/main/article/viewArticle/BIO-C.2014.2)
+
+Jonathan Wells · BIO-Complexity 2014(2) · 2014 · ID-aligned journal · formal citation
+
+Formal review discusses Levin’s bioelectric and shape-template research, using non-DNA developmental information to challenge neo-Darwinism. Extra-genetic physical information is distinct from extra-physical information.
+
+<a id="lci-id-wells-2018"></a>
+
+### [Life Exponential: Life Exhibits Intelligent Design at Many Levels](https://scienceandculture.com/2018/06/life-exponential-life-exhibits-intelligent-design-at-many-levels/)
+
+Jonathan Wells · Science and Culture Today · June 2018 · ID advocacy · formal citation
+
+Cites Tseng and Levin’s bioelectric-code research within a multilevel design argument. The earlier Salvo version is the same work, not independent evidence.
+
+<a id="lci-id-shape-2020"></a>
+
+### [Morphogenesis: Coding for Shape](https://scienceandculture.com/2020/10/morphogenesis-coding-for-shape/)
+
+Science and Culture Today · October 2020 · ID advocacy · research discussion
+
+Connects morphogenesis research to design-oriented interpretation. Compare its explanation with the primary developmental mechanisms before assigning causal credit.
+
+<a id="lci-id-mindmatters-2020"></a>
+
+### [Are Our Minds Just an Extension of the Minds of Our Cells?](https://mindmatters.ai/2020/11/are-our-minds-just-an-extension-of-the-minds-of-our-cells/)
+
+Mind Matters News · November 2, 2020 · Affiliated outlet · critique of naturalism
+
+Critiques Levin and Dennett’s naturalistic account of graded agency, including their explicit rejection of a need for an intelligent designer. Documents the outlet’s earlier disagreement with Levin, rather than implying continuous endorsement.
+
+<a id="lci-id-mindmatters-2021"></a>
+
+### [A New Theory Links Consciousness to Bioelectricity](https://mindmatters.ai/2021/03/a-new-theory-links-consciousness-to-bioelectricity/)
+
+Mind Matters News · March 15, 2021 · Affiliated outlet · consciousness and design
+
+Discusses Levin via Tam Hunt’s interview, accepts cellular design as evidence for ID while disputing cellular consciousness. Documents divergent interpretations of the same biological work.
+
+<a id="lci-id-jellyfish-2023"></a>
+
+### [Can a Brainless Jellyfish Learn?](https://scienceandculture.com/2023/09/can-a-brainless-jellyfish-learn-how-about-individual-cells-do-molecules-communicate/)
+
+Denyse O’Leary · Science and Culture Today · September 2023 · ID advocacy · cognitive attribution
+
+Discusses Levin’s collective intelligence and explicitly favors an ID interpretation. The same article also appeared at Mind Matters; these copies are not independent corroboration.
+
+<a id="lci-id-essence-2024"></a>
+
+### [What Is the Essence of Life?](https://scienceandculture.com/2024/02/what-is-the-essence-of-life/)
+
+Science and Culture Today · February 2024 · ID advocacy · design inference
+
+Treats Levin’s cellular-intelligence account as a challenge to naturalism and argues for intentional design. The argument requires a discriminator between organized physical processes and design.
+
+<a id="lci-id-witt-2025"></a>
+
+### [Biologist Michael Levin: A Farewell to Physicalism](https://scienceandculture.com/2025/02/biologist-michael-levin-a-farewell-to-physicalism/)
+
+Daniel Witt · Science and Culture Today · February 2025 · ID advocacy · metaphysical interpretation
+
+Welcomes Levin’s nonphysical-pattern proposal as a challenge to materialism. Documents the public transfer of authority from biological research to metaphysical claims.
+
+<a id="lci-id-iacoboni-2025"></a>
+
+### [Life Itself: In Michael Levin’s Platonism, Teleology Advances](https://scienceandculture.com/2025/04/life-itself-in-michael-levins-platonism-teleology-advances/)
+
+Stephen J. Iacoboni · Science and Culture Today · April 2025 · ID advocacy · teleology
+
+Presents Levin’s goal-directed biology and Platonism as progress for teleology within a defense of ID. Goal-directed control is compatible with naturalistic accounts.
+
+<a id="lci-id-mindbrain-2025"></a>
+
+### [Biologist Michael Levin Is at It Again, Now Pushing at the Mind-Brain Equation](https://scienceandculture.com/2025/04/biologist-michael-levin-is-at-it-again-now-pushing-at-the-mind-brain-equation/)
+
+Science and Culture Today · April 2025 · ID advocacy · mind–brain interpretation
+
+Discusses Kofman and Levin’s anomalous clinical cases as pressure on conventional mind–brain accounts. Case reports and unusual outcomes need independent validation and alternative explanations.
+
+<a id="lci-id-miller-mind-2025"></a>
+
+### [Mind Rules, Not Matter, Biologists Say — in Journal Article](https://mindmatters.ai/2025/04/mind-rules-not-matter-biologists-say-in-journal-article/)
+
+Brian Miller · Mind Matters · April 20, 2025 · ID advocacy · affiliated outlet reprint
+
+Uses Levin’s developmental examples via Garte, Marshall and Kauffman’s Entropy article to argue that cognition directs embryology. Distinguish observed plasticity from the asserted explanatory priority of mind. Reprint of Evolution News; count once.
+
+<a id="lci-id-sternberg-2025"></a>
+
+### [Sternberg’s Immaterial Genome: Intelligent Design in the Present Tense](https://scienceandculture.com/2025/05/sternbergs-immaterial-genome-intelligent-design-in-the-present-tense/)
+
+Science and Culture Today · May 2025 · ID advocacy · immaterial genome
+
+Invokes Levin as an independent parallel to Sternberg’s immaterial-genome hypothesis. Similarity between hypotheses does not supply independent confirmation of either.
+
+<a id="lci-id-diffident-2025"></a>
+
+### [A Diffident Revolutionary](https://scienceandculture.com/2025/06/a-diffident-revolutionary/)
+
+David Klinghoffer · Science and Culture Today · June 2025 · ID advocacy · book discussion
+
+Links Levin’s work to the immaterial-genome discussion surrounding Plato’s Revenge. This is evidence of public reception, not a verified citation inside the book.
+
+<a id="lci-id-homelessness-2025"></a>
+
+### [Homelessness, Intelligent Design, and the Unseen Realm](https://scienceandculture.com/2025/07/homelessness-intelligent-design-and-the-unseen-realm/)
+
+David Klinghoffer · Science and Culture Today · July 25, 2025 · ID advocacy · public-policy application
+
+Invokes Levin and Sternberg to support an immaterial source of biological information within an argument connecting religious anthropology and homelessness policy. Documents policy advocacy, not Levin’s endorsement or an effect on enacted policy.
+
+<a id="lci-id-dembski-2025"></a>
+
+### [The Law of Conservation of Information: Search Processes Only Redistribute Existing Information](https://bio-complexity.org/ojs/index.php/main/article/viewArticle/BIO-C.2025.2)
+
+William A. Dembski · BIO-Complexity 2025(2) · 2025 · ID-aligned journal · formal citation
+
+References 62 and 63 cite Levin’s research on biological information and cancer in an argument about the limits of Darwinian explanations. The conservation theorem and its application to evolution require separate warrants.
+
+<a id="lci-id-purpose-2025"></a>
+
+### [Science, Purpose, and Michael Levin: The Discussion Evolves](https://scienceandculture.com/2025/12/science-purpose-and-michael-levin-the-discussion-evolves/)
+
+Stephen J. Iacoboni · Science and Culture Today · December 9, 2025 · ID advocacy · immaterial agency
+
+Uses debate over Levin’s teleology to argue for immaterial agency when natural explanations are considered inadequate. Lack of a current explanation does not identify an alternative cause.
+
+<a id="lci-id-induction-2025"></a>
+
+### [Michael Levin: “Evolution by Natural Induction” (By What?)](https://scienceandculture.com/2025/12/michael-levin-evolution-by-natural-induction-by-what/)
+
+Science and Culture Today · December 2025 · ID advocacy · evolutionary interpretation
+
+Discusses Levin and Richard Watson’s natural induction while explicitly acknowledging Levin is not an ID proponent. Tests are needed to distinguish biological induction from the added design hypothesis.
+
+<a id="lci-id-dembski-2026"></a>
+
+### [Michael Levin and the Philosophy of Intelligent Design](https://scienceandculture.com/2026/01/michael-levin-and-the-philosophy-of-intelligent-design/)
+
+William A. Dembski · Science and Culture Today · January 20, 2026 · ID advocacy · philosophy of science
+
+Uses Levin’s interview as a starting point for an extended defense of ID as a scientific programme. Distinguishes the author’s design inference from Levin’s position.
+
+<a id="lci-id-miller-2026"></a>
+
+### [Platonic Minds: How Stuart Burgess’s Ultimate Engineering Challenges Maverick Biologist Michael Levin](https://scienceandculture.com/2026/02/platonic-minds-how-stuart-burgesss-ultimate-engineering-challenges-maverick-biologist-michael-levin/)
+
+Brian Miller · Science and Culture Today · February 2026 · ID advocacy · designer inference
+
+Explicitly urges Levin toward recognition of a designer, contrasting Platonic patterns with intentional engineering. Documents a direct attempt to recruit the research into ID reasoning.
+
+<a id="lci-id-teleology-2026"></a>
+
+### [The Levin Teleology Revolution Is Here](https://scienceandculture.com/2026/03/the-levin-teleology-revolution-is-here/)
+
+Science and Culture Today · March 4, 2026 · ID advocacy · teleology
+
+Celebrates Levin and Resnik’s Mind Everywhere framework while identifying the designer as the crucial difference from ID. Shared teleology supplies no evidence for that difference.
+
+<a id="lci-id-materialism-2026"></a>
+
+### [Scientists Ask, “Is Materialism Holding Science Back?”](https://scienceandculture.com/2026/06/scientists-ask-is-materialism-holding-science-back/)
+
+Science and Culture Today · June 2026 · ID outlet · debate coverage
+
+Reports the discussion among Levin, Adam Frank and Lisa Feldman Barrett. Included as evidence of circulation within an ID outlet, rather than proof that the participants endorse ID.
+
+<a id="lci-id-genome-2026"></a>
+
+### [30 Years of Intelligent Design Predicting the Unexpected Genome](https://scienceandculture.com/2026/08/thirty-years-of-intelligent-design-predicting-the-unexpected-genome/)
+
+Science and Culture Today · August 2026 · ID advocacy · evidential credit
+
+Invokes Levin as an outside source supporting immaterial-genome proposals and credits extra-genetic discoveries to ID. A retrospective attribution requires a prior distinctive prediction and comparison with rivals.
+
+<a id="lci-id-immanent-2026"></a>
+
+### [Immanent Agency: It’s Evolution by Design, After All](https://scienceandculture.com/2026/10/immanent-agency-its-evolution-by-design-after-all/)
+
+Stephen J. Iacoboni · Science and Culture Today · October 2026 · ID advocacy · agency and design
+
+Uses Levin’s cellular agency and naturalistic control theory to defend immanent design. Shows how a naturalistic mechanism can be relabeled as design without a new causal test.
+
+## Verification limits
+
+Publisher/primary-source checks vary by entry. No direct claim of policy effect or author endorsement is inferred from citation. Browser rendering and exhaustive citation-index coverage untested. Prior archive blob 28d48f41a7277d0fc1e1b720c8401f8dbea12213 remains recoverable. Excerpts for posts 218725999 and 218726001 were separately updated and read back at 76 and 79 words; article bodies unchanged by excerpt updates.
