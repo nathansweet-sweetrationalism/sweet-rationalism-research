@@ -6,4 +6,7 @@
 
 [Exact WordPress body](article.html) · [Metadata](metadata.json) · [Changelog](CHANGELOG.md)
 
-[Earlier sorting-audit software archive](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits). The new deterministic component and its full reading package are separately versioned; release links will be added upon verification. Article-specific DOI pending. Do not use the previous article's DOI as this article's identifier.
+- [Deterministic Claim Audit v0.3.0, pinned source and evidence](https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/tree/2a2fa6705fd31cc1b730e86bd076bbe2489f87f7/deterministic-claim-audit)
+- [Complete research package v0.3.3](https://sweetrationalism.com/wp-content/uploads/2026/12/deterministic-claim-audit-v0.3.3.zip) (standalone interactive HTML, executable software, source evidence and results)
+
+The new software is staged on a dedicated branch of the existing sorting-audit repository, with release finalization pending. Its exact commit is linked above. Article-specific and software DOIs are pending. The earlier article and sorting-audit DOIs do not identify these new works.
