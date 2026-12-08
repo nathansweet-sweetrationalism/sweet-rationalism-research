@@ -1,0 +1,3 @@
+# December 8, 2026 — follow-up research links
+
+The published WordPress body now links the [documentary audit](https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/) and [mathematical companion](https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/). Two annotated cards were inserted next to the prior Dietz entry. No older claim, quote, DOI, or historical archive was rewritten. The saved live body is archived here; previous Git commit a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf retains the earlier repository state. This is a link update, not a fresh scientific audit.

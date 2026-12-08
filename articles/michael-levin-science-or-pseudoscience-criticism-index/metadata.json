@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/michael-levin-science-or-pseudoscience-criticism-index/article.html",
   "original_publication_date": "2026-10-06T13:00:12",
-  "last_wordpress_modified": "2026-11-09T22:04:14",
+  "last_wordpress_modified": "2026-12-08T11:58:22",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -48,5 +48,16 @@
       "source_verified": "2026-11-09"
     }
   ],
-  "link_audit_note": "A single primary-code source path was added after the claim/source map; readback matched the WordPress body. This is a connectivity correction, not a newly completed citation-by-citation scientific audit."
+  "link_audit_note": "A single primary-code source path was added after the claim/source map; readback matched the WordPress body. This is a connectivity correction, not a newly completed citation-by-citation scientific audit.",
+  "last_link_update_2026_12_08": {
+    "modified_local": "2026-12-08T11:58:22",
+    "raw_body_utf16_units": 248300,
+    "links": [
+      "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
+      "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/"
+    ],
+    "scope": "Additive links to two published follow-up articles; no older DOI deposit edited",
+    "exact_snapshot": "article.html",
+    "prior_repository_head": "a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf"
+  }
 }

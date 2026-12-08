@@ -1,5 +1,5 @@
 <!-- wp:paragraph {"className":"sr-publication-record"} -->
-<p class="sr-publication-record"><small>Research record: <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html">GitHub source and revision history</a> · <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">canonical published edition</a></small></p>
+<p class="sr-publication-record"><small>Research record: <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html">GitHub source and revision history</a> · <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">canonical published edition</a> · <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">related: response to Joel Dietz’s 77.6% audit</a> (<a href="https://doi.org/10.5281/zenodo.24151128">DOI</a>)</small></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -11,7 +11,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"sr-related-context"} -->
-<p class="sr-related-context"><small>Related evidence and competing explanations: <a href="https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/">Michael Levin evidence and scholarly criticism index</a> · <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/">Chladni plate test of biological Platonism</a>.</small></p>
+<p class="sr-related-context"><small>Related evidence and competing explanations: <a href="https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/">Michael Levin evidence and scholarly criticism index</a> · <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/">December deterministic mathematical audit of Dietz’s claims</a> · <a href="https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/">Documentary follow-up and correction history</a> · <a href="https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/">Chladni plate test of biological Platonism</a>.</small></p>
 <!-- /wp:paragraph -->
 
 
@@ -91,7 +91,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Joel also correctly qualifies this: “Sufficiency of <code>D</code> is not falsity of <code>P</code>.” I agree 100%: his zero records what the proposed addition earned under his rubric, rather than establishing that no such source exists. That distinction is precisely what my surviving criticism asks us to preserve.</p>
+<p>Joel also correctly qualifies this: “Sufficiency of \(D\) is not falsity of \(P\).” I agree 100%: his zero records what the proposed addition earned under his rubric, rather than establishing that no such source exists. That distinction is precisely what my surviving criticism asks us to preserve.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -141,7 +141,7 @@ https://www.youtube.com/watch?v=jr1sNYY2t9A
 <!-- /wp:embed -->
 
 <!-- wp:paragraph -->
-<p>Write the implemented update schematically as <code>x(t + 1) = F(x(t), u(t))</code>, where <code>x</code> includes cell values, types and internal state, and <code>u</code> includes the scheduled choices and any random input. Once these are fixed, the model fixes the trajectory. Aggregation is another function of that state, <code>A(t) = g(x(t))</code>. There need be no instruction saying “maximize g” for g to rise. This does not make every consequence obvious, easy to prove, or computationally cheap to predict.</p>
+<p>Write the implemented update schematically as \(x(t+1)=F(x(t),u(t))\), where \(x\) includes cell values, types and internal state, and \(u\) includes the scheduled choices and any random input. Once these are fixed, the model fixes the trajectory. Aggregation is another function of that state, \(A(t)=g(x(t))\). There need be no instruction saying “maximize g” for g to rise. This does not make every consequence obvious, easy to prove, or computationally cheap to predict.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -161,7 +161,7 @@ https://www.youtube.com/watch?v=jr1sNYY2t9A
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>My original stability explanation conflated them. A globally stable sort preserves the starting relative order of every equal-key record. Strict comparisons alone do not guarantee that property in a mixed system containing nonadjacent swaps. In <code>[2a, 2b, 1c]</code>, swapping the first and last records produces <code>[1c, 2b, 2a]</code>. The equal records have reversed without being directly swapped with each other.</p>
+<p>My original stability explanation conflated them. A globally stable sort preserves the starting relative order of every equal-key record. Strict comparisons alone do not guarantee that property in a mixed system containing nonadjacent swaps. In \([2_a,2_b,1_c]\), swapping the first and last records produces \([1_c,2_b,2_a]\). The equal records have reversed without being directly swapped with each other.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -197,15 +197,15 @@ https://www.youtube.com/watch?v=jr1sNYY2t9A
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>For a linear array with exactly <code>b</code> labels of one type and <code>s</code> of another, let <code>N = b + s ≥ 2</code>, let <code>H</code> count matching neighboring pairs, and define aggregation as <code>A = H/N</code>, the measure used in Joel’s code. Uniform random arrangement gives:</p>
+<p>For a linear array with exactly \(b\) labels of one type and \(s\) of another, let \(N=b+s\ge2\), let \(H\) count matching neighboring pairs, and define aggregation as \(A=\frac{H}{N}\), the measure used in Joel’s code. Uniform random arrangement gives:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>E[A] = [b(b − 1) + s(s − 1)]/N².</strong></p>
+<p><strong>\(\mathbb E[A]=\frac{b(b-1)+s(s-1)}{N^2}\).</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>There are <code>N − 1</code> neighboring pairs. Each matches with probability <code>[b(b − 1) + s(s − 1)]/[N(N − 1)]</code>; dividing the expected matching-pair count by <code>N</code> gives the expression above. With equal fixed counts, this becomes <strong>E[A] = 1/2 − 1/N</strong>. For Joel’s 40/40, 80-cell experiment, it is <strong>0.4875</strong>, rather than exactly 0.50. A denominator of <code>N − 1</code>, or independent coin-flip labels rather than fixed counts, gives a different finite-size answer. The same expectation follows from the classical runs-count identity: if <code>R</code> is the number of contiguous same-type runs, then <code>H = N − R</code>. This is a standard runs-statistic baseline, not a distinctive prediction of a stable algorithm.</p>
+<p>There are \(N-1\) neighboring pairs. Each matches with probability \(\frac{b(b-1)+s(s-1)}{N(N-1)}\); dividing the expected matching-pair count by \(N\) gives the expression above. With equal fixed counts, this becomes <strong>\[\mathbb E[A]=\frac12-\frac1N\]</strong>. For Joel’s 40/40, 80-cell experiment, it is <strong>0.4875</strong>, rather than exactly 0.50. A denominator of \(N-1\), or independent coin-flip labels rather than fixed counts, gives a different finite-size answer. The same expectation follows from the classical runs-count identity: if \(R\) is the number of contiguous same-type runs, then \(H=N-R\). This is a standard runs-statistic baseline, not a distinctive prediction of a stable algorithm.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -327,19 +327,19 @@ https://www.youtube.com/watch?v=IIeyuI4ijkc
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Joel’s distinction between two sorting measures is useful, provided neither is promoted into physical energy without justification. Let <code>I(v)</code> count all inverted pairs and <code>E(v)</code> count adjacent descents. In his example:</p>
+<p>Joel’s distinction between two sorting measures is useful, provided neither is promoted into physical energy without justification. Let \(I(v)\) count all inverted pairs and \(E(v)\) count adjacent descents. In his example:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:table {"hasFixedLayout":false} -->
-<figure class="wp-block-table"><table><thead><tr><th>Array</th><th>All inverted pairs, I</th><th>Adjacent descents, E</th></tr></thead><tbody><tr><td><code>[2, 4, 1, 3]</code></td><td>3</td><td>1</td></tr><tr><td><code>[2, 1, 4, 3]</code></td><td>2</td><td>2</td></tr></tbody></table></figure>
+<figure class="wp-block-table"><table><thead><tr><th>Array</th><th>All inverted pairs, I</th><th>Adjacent descents, E</th></tr></thead><tbody><tr><td>\([2,4,1,3]\)</td><td>3</td><td>1</td></tr><tr><td>\([2,1,4,3]\)</td><td>2</td><td>2</td></tr></tbody></table></figure>
 <!-- /wp:table -->
 
 <!-- wp:paragraph -->
-<p>Swapping the adjacent inverted pair <code>4, 1</code> improves <code>I</code> while worsening <code>E</code>. Every strict adjacent inversion swap lowers <code>I</code> by exactly one; only that pair’s relative order changes. Both the example and this property were checked computationally, including exhaustive checks through eight distinct keys. The audit archive supplies a general Lean proof for adjacent swaps. Long-range inverted-pair swaps can lower <code>I</code> by more than one. With distinct keys the decrement is odd; with repeated keys it need not be: <code>[2, 2, 1] → [1, 2, 2]</code> removes two inversions. A temporary decline in the paper’s adjacent-order score can therefore occur without frozen cells, anticipation, or a move uphill in <code>I</code>.</p>
+<p>Swapping the adjacent inverted pair <code>4, 1</code> improves \(I\) while worsening \(E\). Every strict adjacent inversion swap lowers \(I\) by exactly one; only that pair’s relative order changes. Both the example and this property were checked computationally, including exhaustive checks through eight distinct keys. The audit archive supplies a general Lean proof for adjacent swaps. Long-range inverted-pair swaps can lower \(I\) by more than one. With distinct keys the decrement is odd; with repeated keys it need not be: \([2,2,1]\to[1,2,2]\) removes two inversions. A temporary decline in the paper’s adjacent-order score can therefore occur without frozen cells, anticipation, or a move uphill in \(I\).</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>That does not make <code>E</code> an illegitimate observable. Nor does a mathematical Lyapunov function become the system’s thermodynamic energy merely by being called its “real energy.” The paper also compares behavior across defect conditions; an example without defects does not dispose of that comparative result. It does establish that a dip-and-recovery curve alone cannot distinguish obstacle-sensitive problem solving from the projection of ordinary sorting dynamics onto this score. An adequate comparison must test the defect response beyond that baseline and distinguish movable passive cells from genuinely immovable barriers. With a genuinely immovable middle cell, <code>[2, frozen 1, 0]</code> has three inversions but no legal adjacent swap. A no-defect convergence argument cannot simply be carried across that change in the allowed moves.</p>
+<p>That does not make \(E\) an illegitimate observable. Nor does a mathematical Lyapunov function become the system’s thermodynamic energy merely by being called its “real energy.” The paper also compares behavior across defect conditions; an example without defects does not dispose of that comparative result. It does establish that a dip-and-recovery curve alone cannot distinguish obstacle-sensitive problem solving from the projection of ordinary sorting dynamics onto this score. An adequate comparison must test the defect response beyond that baseline and distinguish movable passive cells from genuinely immovable barriers. With a genuinely immovable middle cell, <code>[2, frozen 1, 0]</code> has three inversions but no legal adjacent swap. A no-defect convergence argument cannot simply be carried across that change in the allowed moves.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -395,7 +395,7 @@ https://www.youtube.com/watch?v=IIeyuI4ijkc
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>The audits themselves need corrections where they overreach. For example, an unrestricted claim that every long-range inverted-pair swap lowers the inversion count by an odd number fails with duplicates: <code>[2, 2, 1] → [1, 2, 2]</code> removes two inversions. The odd-number result needs the distinct-key qualification. This counterexample was checked separately in Python and Node.js. Auditing an audit is ordinary quality control, not disloyalty to the machine that wrote it.</p>
+<p>The audits themselves need corrections where they overreach. For example, an unrestricted claim that every long-range inverted-pair swap lowers the inversion count by an odd number fails with duplicates: \([2,2,1]\to[1,2,2]\) removes two inversions. The odd-number result needs the distinct-key qualification. This counterexample was checked separately in Python and Node.js. Auditing an audit is ordinary quality control, not disloyalty to the machine that wrote it.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -754,12 +754,12 @@ https://www.youtube.com/watch?v=IIeyuI4ijkc
 
 <!-- wp:quote -->
 <blockquote class="wp-block-quote"><!-- wp:paragraph -->
-<p>Sufficiency of <code>D</code> is not falsity of <code>P</code>.</p>
+<p>Sufficiency of \(D\) is not falsity of \(P\).</p>
 <!-- /wp:paragraph --></blockquote>
 <!-- /wp:quote -->
 
 <!-- wp:paragraph -->
-<p>As stated previously, I agree with that qualification. My argument asks what the added <code>P</code> earns; it does not infer its universal falsity from the success of <code>D</code>.</p>
+<p>As stated previously, I agree with that qualification. My argument asks what the added \(P\) earns; it does not infer its universal falsity from the success of \(D\).</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -1731,6 +1731,14 @@ https://www.youtube.com/watch?v=yIvT2Gf1_A0
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="revision-note-november-12-2026">Revision note, November 12, 2026</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>This revision adds a link to <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">my response to Joel Dietz’s 77.6++% audit</a> (archived at <a href="https://doi.org/10.5281/zenodo.24151128">10.5281/zenodo.24151128</a>), which checks his headline score, his benchmark validator and his account of my position against the sources. No claim, source or number in this article was changed.</p>
+<!-- /wp:paragraph -->
 
 <!-- wp:heading -->
 <h2 class="wp-block-heading" id="revision-note-november-1-2026">Revision note, November 1, 2026</h2>

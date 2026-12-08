@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 2130,
-  "title": "Why Michael Levin\u2019s Bubble Sort \u201cRevelation\u201d Is Misunderstood Classical Algorithm Theory Meets a God-of-the-Gaps Argument",
+  "title": "Why Michael Levin’s Bubble Sort “Revelation” Is Misunderstood Classical Algorithm Theory Meets a God-of-the-Gaps Argument",
   "slug": "why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
   "original_publication_date": "2026-10-13T07:57:29",
-  "last_wordpress_modified": "2026-11-09T15:47:52",
+  "last_wordpress_modified": "2026-12-08T11:58:15",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,16 @@
     "Michael Levin",
     "Philosophy of Science",
     "Scholarly criticism"
-  ]
+  ],
+  "last_link_update_2026_12_08": {
+    "modified_local": "2026-12-08T11:58:15",
+    "raw_body_utf16_units": 184290,
+    "links": [
+      "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
+      "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/"
+    ],
+    "scope": "Additive links to two published follow-up articles; no older DOI deposit edited",
+    "exact_snapshot": "article.html",
+    "prior_repository_head": "a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf"
+  }
 }

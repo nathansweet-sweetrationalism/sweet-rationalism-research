@@ -56,5 +56,16 @@
     "sha256": "461e97f69651a7bd4cef860868db7bd7f267647e3850a7ebd5172eb7db1dc19d",
     "revisions": 58,
     "states_after_export": 10
+  },
+  "last_link_update_2026_12_08": {
+    "modified_local": "2026-12-08T11:58:06",
+    "raw_body_utf16_units": 106234,
+    "links": [
+      "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
+      "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/"
+    ],
+    "scope": "Additive links to two published follow-up articles; no older DOI deposit edited",
+    "exact_snapshot": "article.html",
+    "prior_repository_head": "a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf"
   }
 }
