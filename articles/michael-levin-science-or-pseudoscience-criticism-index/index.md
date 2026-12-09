@@ -2,7 +2,7 @@
 
 Canonical: <https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/>
 
-Exact Gutenberg archive: [article.html](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/7aaff7ce4090a34751d5769e4c3332570b3e5fe7/articles/michael-levin-science-or-pseudoscience-criticism-index/article.html) · blob `97eb60285cc193441dfb21e81927cedea53d95b4`.
+Exact Gutenberg archive: [article.html](https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/e4e4eeae712bad3464ac8a57aad677601e83d123/articles/michael-levin-science-or-pseudoscience-criticism-index/article.html) · blob `5205a93a782b4c6202d081e939785871e8d5ca7e`.
 
 Reading export; styles, JavaScript and Gutenberg comments omitted. All visible content, source cards and anchors retained; search controls require the web edition.
 
@@ -1263,7 +1263,7 @@ Reading export; styles, JavaScript and Gutenberg comments omitted. All visible c
 
 
 
-<footer><p><strong>November 3, 2026 update:</strong> adds my xenobot article and my analysis of Levin’s post on AI-assisted email; Levin’s December 29, 2025 reply, his August 2026 statement on AI authorship and a coauthored paper’s AI-use disclosure; three peer-reviewed studies on detecting AI text and on sycophancy; a Levin-coauthored analysis that used LLMs as research instruments, with its wording verified in the preprint only; two further DOI mismatches found in inline links; validator details; page references and back-matter statements for Ingressing Minds; and the current title of my response article. Every added quotation was checked against its source.</p><p>Summaries and cross-source comparisons are my analysis, prepared with computational assistance. Peer review, code reproducibility and independent experimental replication are different forms of checking. Corrections should identify the source, passage or result at issue so the affected entry can be revised.</p><p><a href="#lci-index">Back to the top ↑</a> · <a href="https://github.com/nathansweet-sweetrationalism" rel="noopener noreferrer" target="_blank">Nathan Sweet on GitHub</a> · <a href="https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/">Recursive Corrigibility Framework</a></p></footer>
+<footer><p>Summaries and cross-source comparisons are my analysis, prepared with computational assistance. Peer review, code reproducibility and independent experimental replication are different forms of checking. Corrections should identify the source, passage or result at issue so the affected entry can be revised.</p><p><a href="#lci-index">Back to the top ↑</a> · <a href="https://github.com/nathansweet-sweetrationalism" rel="noopener noreferrer" target="_blank">Nathan Sweet on GitHub</a> · <a href="https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/">Recursive Corrigibility Framework</a></p></footer>
 
 </div>
 
