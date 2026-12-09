@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "audit_date": "2026-12-08",
-  "baseline_blob": "e9134992593bca0855908a24144d9565825fcf34",
+  "baseline_blob": "97eb60285cc193441dfb21e81927cedea53d95b4",
   "scope": "Exact external HTTP(S) href inventory; excludes sweetrationalism.com, preserves fragments and repeated occurrences. Regex extraction of double-quoted hrefs, not full browser DOM. Pending is not failed. No assertion of full-source review.",
   "destinations": 235,
   "records": [
@@ -10,7 +10,7 @@
       "occurrences": [
         {
           "card": "lci-agency-2026",
-          "offset": 35605,
+          "offset": 35505,
           "label": "Agency, goal directedness, and the levels of biological organization"
         }
       ],
@@ -26,7 +26,7 @@
       "occurrences": [
         {
           "card": "lci-toolsandbox",
-          "offset": 77738,
+          "offset": 77638,
           "label": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities"
         }
       ],
@@ -41,7 +41,7 @@
       "occurrences": [
         {
           "card": "lci-skill-following",
-          "offset": 79785,
+          "offset": 79685,
           "label": "Skill Following: Evaluating Actual Skill Use in Retrieval-Enabled LLM Agents"
         }
       ],
@@ -56,7 +56,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 228841,
+          "offset": 228741,
           "label": "foundational research"
         }
       ],
@@ -71,7 +71,7 @@
       "occurrences": [
         {
           "card": "lci-sharma",
-          "offset": 87815,
+          "offset": 87715,
           "label": "Towards Understanding Sycophancy in Language Models"
         }
       ],
@@ -86,12 +86,12 @@
       "occurrences": [
         {
           "card": "lci-sorting-paper",
-          "offset": 147453,
+          "offset": 147353,
           "label": "Author manuscript: arXiv:2401.05375"
         },
         {
           "card": "lci-ludwig",
-          "offset": 184244,
+          "offset": 184144,
           "label": "https://arxiv.org/abs/2401.05375"
         }
       ],
@@ -106,7 +106,7 @@
       "occurrences": [
         {
           "card": "lci-what-lives",
-          "offset": 166686,
+          "offset": 166586,
           "label": "Preprint"
         }
       ],
@@ -121,7 +121,7 @@
       "occurrences": [
         {
           "card": "lci-levin-lab-category",
-          "offset": 156637,
+          "offset": 156537,
           "label": "Levin Lab resources: frequently asked questions"
         }
       ],
@@ -136,7 +136,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 228207,
+          "offset": 228107,
           "label": "Astonishing Labs’ portfolio page"
         }
       ],
@@ -151,7 +151,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 212305,
+          "offset": 212205,
           "label": "science page"
         }
       ],
@@ -166,7 +166,7 @@
       "occurrences": [
         {
           "card": "lci-overfit",
-          "offset": 50611,
+          "offset": 50511,
           "label": "Prediction Versus Accommodation and the Risk of Overfitting"
         }
       ],
@@ -181,7 +181,7 @@
       "occurrences": [
         {
           "card": "lci-id-wells-2014",
-          "offset": 191407,
+          "offset": 191307,
           "label": "Membrane Patterns Carry Ontogenetic Information That Is Specified Independently of DNA"
         }
       ],
@@ -196,7 +196,7 @@
       "occurrences": [
         {
           "card": "lci-id-dembski-2025",
-          "offset": 190663,
+          "offset": 190563,
           "label": "The Law of Conservation of Information: Search Processes Only Redistribute Existing Information"
         }
       ],
@@ -211,7 +211,7 @@
       "occurrences": [
         {
           "card": "lci-hall-category",
-          "offset": 180288,
+          "offset": 180188,
           "label": "Brett Hall: Reaction to Michael Levin, Part 1: Categories and Continuums"
         }
       ],
@@ -226,7 +226,7 @@
       "occurrences": [
         {
           "card": "lci-anatol-ii",
-          "offset": 186784,
+          "offset": 186684,
           "label": "Michael Levin’s Platonic Biology -II"
         }
       ],
@@ -241,7 +241,7 @@
       "occurrences": [
         {
           "card": "lci-anatol",
-          "offset": 185307,
+          "offset": 185207,
           "label": "Michael Levin’s Platonic Biology"
         }
       ],
@@ -256,7 +256,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235242,
+          "offset": 235142,
           "label": "Ostachuk’s 2020 paper"
         }
       ],
@@ -271,7 +271,7 @@
       "occurrences": [
         {
           "card": "lci-credit",
-          "offset": 243602,
+          "offset": 243502,
           "label": "CRediT contributor roles"
         }
       ],
@@ -286,7 +286,7 @@
       "occurrences": [
         {
           "card": "lci-anthrobots-study",
-          "offset": 172194,
+          "offset": 172094,
           "label": "10.1002/advs.202303575"
         }
       ],
@@ -301,7 +301,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 114054,
+          "offset": 113954,
           "label": "10.1002/dvdy.23770"
         }
       ],
@@ -316,12 +316,12 @@
       "occurrences": [
         {
           "card": "lci-stability",
-          "offset": 57023,
+          "offset": 56923,
           "label": "Sorting Stably, in Place, with O(n log n) Comparisons and O(n) Moves"
         },
         {
           "card": "lci-stability",
-          "offset": 57802,
+          "offset": 57702,
           "label": "10.1007/s00224-006-1311-1"
         }
       ],
@@ -336,7 +336,7 @@
       "occurrences": [
         {
           "card": "lci-historical-sources",
-          "offset": 46404,
+          "offset": 46304,
           "label": "https://doi.org/10.1007/s00709-024-01993-4"
         }
       ],
@@ -351,12 +351,12 @@
       "occurrences": [
         {
           "card": "lci-chis-ciure-disclosure",
-          "offset": 163975,
+          "offset": 163875,
           "label": "Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era"
         },
         {
           "card": "lci-chis-ciure-disclosure",
-          "offset": 165109,
+          "offset": 165009,
           "label": "10.1007/s11229-025-05319-6"
         }
       ],
@@ -371,7 +371,7 @@
       "occurrences": [
         {
           "card": "lci-owesen-brain",
-          "offset": 93357,
+          "offset": 93257,
           "label": "Does the Brain Think?"
         }
       ],
@@ -386,12 +386,12 @@
       "occurrences": [
         {
           "card": "lci-what-lives",
-          "offset": 165524,
+          "offset": 165424,
           "label": "What Lives? A Meta-Analysis of Diverse Opinions on the Definition of Life"
         },
         {
           "card": "lci-what-lives",
-          "offset": 166814,
+          "offset": 166714,
           "label": "10.1007/s13752-026-00544-9"
         }
       ],
@@ -406,7 +406,7 @@
       "occurrences": [
         {
           "card": "lci-durant-2017",
-          "offset": 168368,
+          "offset": 168268,
           "label": "10.1016/j.bpj.2017.04.011"
         }
       ],
@@ -421,7 +421,7 @@
       "occurrences": [
         {
           "card": "lci-closure",
-          "offset": 68800,
+          "offset": 68700,
           "label": "10.1016/j.jtbi.2015.02.029"
         }
       ],
@@ -436,12 +436,12 @@
       "occurrences": [
         {
           "card": "lci-liang",
-          "offset": 86108,
+          "offset": 86008,
           "label": "GPT detectors are biased against non-native English writers"
         },
         {
           "card": "lci-liang",
-          "offset": 87222,
+          "offset": 87122,
           "label": "10.1016/j.patter.2023.100779"
         }
       ],
@@ -456,7 +456,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 71726,
+          "offset": 71626,
           "label": "10.1016/j.shpsa.2021.02.002"
         }
       ],
@@ -471,7 +471,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 113870,
+          "offset": 113770,
           "label": "10.1016/j.ydbio.2012.01.027"
         }
       ],
@@ -486,12 +486,12 @@
       "occurrences": [
         {
           "card": "lci-bennett",
-          "offset": 75624,
+          "offset": 75524,
           "label": "Notes on Landauer’s principle, reversible computation, and Maxwell’s Demon"
         },
         {
           "card": "lci-bennett",
-          "offset": 76392,
+          "offset": 76292,
           "label": "10.1016/S1355-2198(03)00039-X"
         }
       ],
@@ -506,7 +506,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 72469,
+          "offset": 72369,
           "label": "10.1017/psa.2024.8"
         }
       ],
@@ -521,7 +521,7 @@
       "occurrences": [
         {
           "card": "lci-blankets",
-          "offset": 49366,
+          "offset": 49266,
           "label": "The Emperor’s New Markov Blankets"
         }
       ],
@@ -536,7 +536,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 114667,
+          "offset": 114567,
           "label": "10.1039/c5ib00221d"
         }
       ],
@@ -556,7 +556,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 73272,
+          "offset": 73172,
           "label": "10.1073/pnas.0900215106"
         }
       ],
@@ -567,7 +567,7 @@
       "occurrences": [
         {
           "card": "lci-hoel-2013",
-          "offset": 65035,
+          "offset": 64935,
           "label": "10.1073/pnas.1314922110"
         }
       ],
@@ -582,7 +582,7 @@
       "occurrences": [
         {
           "card": "lci-xenobot-replication",
-          "offset": 170967,
+          "offset": 170867,
           "label": "10.1073/pnas.2112672118"
         }
       ],
@@ -597,12 +597,12 @@
       "occurrences": [
         {
           "card": "lci-jakesch",
-          "offset": 84385,
+          "offset": 84285,
           "label": "Human heuristics for AI-generated language are flawed"
         },
         {
           "card": "lci-jakesch",
-          "offset": 85410,
+          "offset": 85310,
           "label": "10.1073/pnas.2208839120"
         }
       ],
@@ -617,12 +617,12 @@
       "occurrences": [
         {
           "card": "lci-schelling",
-          "offset": 59327,
+          "offset": 59227,
           "label": "Dynamic models of segregation"
         },
         {
           "card": "lci-schelling",
-          "offset": 59978,
+          "offset": 59878,
           "label": "10.1080/0022250X.1971.9989794"
         }
       ],
@@ -637,7 +637,7 @@
       "occurrences": [
         {
           "card": "lci-organoid-personification",
-          "offset": 94723,
+          "offset": 94623,
           "label": "The End of Personification: The Mereological Fallacy in Science Communication on Brain Organoids"
         }
       ],
@@ -652,7 +652,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 70281,
+          "offset": 70181,
           "label": "10.1093/bjps/axs012"
         }
       ],
@@ -667,7 +667,7 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 31346,
+          "offset": 31246,
           "label": "Biological agency: a concept without a research program"
         }
       ],
@@ -682,7 +682,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 112638,
+          "offset": 112538,
           "label": "10.1093/sysbio/syz029"
         }
       ],
@@ -697,7 +697,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 114476,
+          "offset": 114376,
           "label": "10.1098/rsif.2015.0772"
         }
       ],
@@ -712,7 +712,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 112762,
+          "offset": 112662,
           "label": "10.1098/rspb.2020.1053"
         }
       ],
@@ -727,12 +727,12 @@
       "occurrences": [
         {
           "card": "lci-turing",
-          "offset": 89079,
+          "offset": 88979,
           "label": "The Chemical Basis of Morphogenesis"
         },
         {
           "card": "lci-turing",
-          "offset": 89913,
+          "offset": 89813,
           "label": "10.1098/rstb.1952.0012"
         }
       ],
@@ -747,7 +747,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 112298,
+          "offset": 112198,
           "label": "10.1111/evo.12502"
         }
       ],
@@ -762,12 +762,12 @@
       "occurrences": [
         {
           "card": "lci-raup-michelson",
-          "offset": 90606,
+          "offset": 90506,
           "label": "Theoretical Morphology of the Coiled Shell"
         },
         {
           "card": "lci-raup-michelson",
-          "offset": 91382,
+          "offset": 91282,
           "label": "10.1126/science.147.3663.1294"
         }
       ],
@@ -782,12 +782,12 @@
       "occurrences": [
         {
           "card": "lci-fluckiger",
-          "offset": 62979,
+          "offset": 62879,
           "label": "Correctness of speculative optimizations with dynamic deoptimization"
         },
         {
           "card": "lci-fluckiger",
-          "offset": 63760,
+          "offset": 63660,
           "label": "10.1145/3158137"
         }
       ],
@@ -802,7 +802,7 @@
       "occurrences": [
         {
           "card": "lci-reynolds",
-          "offset": 61871,
+          "offset": 61771,
           "label": "10.1145/37402.37406"
         }
       ],
@@ -817,12 +817,12 @@
       "occurrences": [
         {
           "card": "lci-landauer",
-          "offset": 74462,
+          "offset": 74362,
           "label": "Irreversibility and Heat Generation in the Computing Process"
         },
         {
           "card": "lci-landauer",
-          "offset": 75263,
+          "offset": 75163,
           "label": "10.1147/rd.53.0183"
         }
       ],
@@ -837,12 +837,12 @@
       "occurrences": [
         {
           "card": "lci-sorting-paper",
-          "offset": 146788,
+          "offset": 146688,
           "label": "Classical sorting algorithms as a model of morphogenesis: Self-sorting arrays reveal unexpected competencies in a minimal model of basal intelligence"
         },
         {
           "card": "lci-sorting-paper",
-          "offset": 147834,
+          "offset": 147734,
           "label": "10.1177/10597123241269740"
         }
       ],
@@ -857,7 +857,7 @@
       "occurrences": [
         {
           "card": "lci-masuelli-correction",
-          "offset": 233572,
+          "offset": 233472,
           "label": "Original article"
         }
       ],
@@ -872,7 +872,7 @@
       "occurrences": [
         {
           "card": "lci-masuelli-correction",
-          "offset": 233847,
+          "offset": 233747,
           "label": "10.1186/s10020-022-00457-w"
         }
       ],
@@ -887,12 +887,12 @@
       "occurrences": [
         {
           "card": "lci-runs",
-          "offset": 58151,
+          "offset": 58051,
           "label": "On a Test Whether Two Samples are from the Same Population"
         },
         {
           "card": "lci-runs",
-          "offset": 58954,
+          "offset": 58854,
           "label": "10.1214/aoms/1177731909"
         }
       ],
@@ -907,7 +907,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 113427,
+          "offset": 113327,
           "label": "10.1242/dev.175893"
         }
       ],
@@ -922,7 +922,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 113309,
+          "offset": 113209,
           "label": "10.1242/dev.175950"
         }
       ],
@@ -937,7 +937,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 112414,
+          "offset": 112314,
           "label": "10.1371/journal.pone.0112732"
         }
       ],
@@ -952,7 +952,7 @@
       "occurrences": [
         {
           "card": "lci-toolsandbox",
-          "offset": 78552,
+          "offset": 78452,
           "label": "10.18653/v1/2025.findings-naacl.65"
         }
       ],
@@ -967,7 +967,7 @@
       "occurrences": [
         {
           "card": "lci-ingressing-minds",
-          "offset": 150424,
+          "offset": 150324,
           "label": "Earlier manuscript, version 3"
         }
       ],
@@ -982,12 +982,12 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 113095,
+          "offset": 112995,
           "label": "10.3389/fbioe.2016.00055"
         },
         {
           "card": "lci-betse",
-          "offset": 169675,
+          "offset": 169575,
           "label": "10.3389/fbioe.2016.00055"
         }
       ],
@@ -1002,7 +1002,7 @@
       "occurrences": [
         {
           "card": "lci-tame-paper",
-          "offset": 151853,
+          "offset": 151753,
           "label": "10.3389/fnsys.2022.768201"
         }
       ],
@@ -1017,7 +1017,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 112965,
+          "offset": 112865,
           "label": "10.3389/fphys.2016.00178"
         }
       ],
@@ -1032,7 +1032,7 @@
       "occurrences": [
         {
           "card": "lci-relevance",
-          "offset": 34177,
+          "offset": 34077,
           "label": "10.3389/fpsyg.2024.1362658"
         }
       ],
@@ -1048,12 +1048,12 @@
       "occurrences": [
         {
           "card": "lci-hoel-2017",
-          "offset": 65690,
+          "offset": 65590,
           "label": "When the Map Is Better Than the Territory"
         },
         {
           "card": "lci-hoel-2017",
-          "offset": 66335,
+          "offset": 66235,
           "label": "10.3390/e19050188"
         }
       ],
@@ -1068,12 +1068,12 @@
       "occurrences": [
         {
           "card": "lci-ingressing-minds",
-          "offset": 149061,
+          "offset": 148961,
           "label": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments"
         },
         {
           "card": "lci-ingressing-minds",
-          "offset": 150579,
+          "offset": 150479,
           "label": "10.3390/philosophies11050161"
         }
       ],
@@ -1088,12 +1088,12 @@
       "occurrences": [
         {
           "card": "lci-eberhardt-lee",
-          "offset": 66968,
+          "offset": 66868,
           "label": "Causal Emergence: When Distortions in a Map Obscure the Territory"
         },
         {
           "card": "lci-eberhardt-lee",
-          "offset": 67680,
+          "offset": 67580,
           "label": "10.3390/philosophies7020030"
         }
       ],
@@ -1108,7 +1108,7 @@
       "occurrences": [
         {
           "card": "lci-hivemind",
-          "offset": 83773,
+          "offset": 83673,
           "label": "10.52202/085713-2732"
         }
       ],
@@ -1123,7 +1123,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 111269,
+          "offset": 111169,
           "label": "All versions: 10.5281/zenodo.23866304"
         }
       ],
@@ -1138,7 +1138,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 111130,
+          "offset": 111030,
           "label": "Archived v1.0.1: 10.5281/zenodo.23866847"
         }
       ],
@@ -1153,7 +1153,7 @@
       "occurrences": [
         {
           "card": "lci-sweet-morphospace",
-          "offset": 124567,
+          "offset": 124467,
           "label": "DOI 10.5281/zenodo.24097599"
         }
       ],
@@ -1168,7 +1168,7 @@
       "occurrences": [
         {
           "card": "lci-rel-consciousness-naturalized",
-          "offset": 144736,
+          "offset": 144636,
           "label": "DOI 10.5281/zenodo.24119681"
         }
       ],
@@ -1183,12 +1183,12 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 902,
+          "offset": 881,
           "label": "DOI"
         },
         {
           "card": "lci-sweet-joel-response",
-          "offset": 121049,
+          "offset": 120949,
           "label": "DOI 10.5281/zenodo.24151128"
         }
       ],
@@ -1203,7 +1203,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 1477,
+          "offset": 1456,
           "label": "DOI"
         }
       ],
@@ -1218,7 +1218,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 2000,
+          "offset": 1979,
           "label": "DOI"
         }
       ],
@@ -1233,7 +1233,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 247668,
+          "offset": 247568,
           "label": "Levin Lab’s official software catalogue"
         }
       ],
@@ -1248,7 +1248,7 @@
       "occurrences": [
         {
           "card": "lci-segall-paradigm",
-          "offset": 105407,
+          "offset": 105307,
           "label": "Some Philosophical Implications of Michael Levin’s New Paradigm Biology"
         }
       ],
@@ -1263,7 +1263,7 @@
       "occurrences": [
         {
           "card": "lci-puppeteers",
-          "offset": 101511,
+          "offset": 101411,
           "label": "Patterns Are Not Puppeteers: The Return and Reformation of Platonic Form in Biology"
         }
       ],
@@ -1278,7 +1278,7 @@
       "occurrences": [
         {
           "card": "lci-segall-dec2026",
-          "offset": 104441,
+          "offset": 104341,
           "label": "The Shadow of Truth Cast Upon Eternity"
         }
       ],
@@ -1293,7 +1293,7 @@
       "occurrences": [
         {
           "card": "lci-segall-novel-form",
-          "offset": 106217,
+          "offset": 106117,
           "label": "Whitehead on the Ingression of Novel Form: Toward a New Formal Causality in the Life Sciences"
         }
       ],
@@ -1308,7 +1308,7 @@
       "occurrences": [
         {
           "card": "lci-dietz-draft",
-          "offset": 117404,
+          "offset": 117304,
           "label": "Joel Dietz’s public working draft: Why Michael Levin Is 77.6++% Validated on Platonic Ingress"
         }
       ],
@@ -1323,7 +1323,7 @@
       "occurrences": [
         {
           "card": "lci-dietz-draft",
-          "offset": 117948,
+          "offset": 117848,
           "label": "“Non-physical ingress is 0.0% earned.”"
         }
       ],
@@ -1338,12 +1338,12 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 113657,
+          "offset": 113557,
           "label": "claims file"
         },
         {
           "card": "lci-audit-release",
-          "offset": 114263,
+          "offset": 114163,
           "label": "claims file"
         }
       ],
@@ -1358,7 +1358,7 @@
       "occurrences": [
         {
           "card": "lci-validator",
-          "offset": 116964,
+          "offset": 116864,
           "label": "Benchmark CSV →"
         }
       ],
@@ -1373,7 +1373,7 @@
       "occurrences": [
         {
           "card": "lci-validator",
-          "offset": 115566,
+          "offset": 115466,
           "label": "What the kymograph and paper validator’s VERIFIED status checks"
         }
       ],
@@ -1388,12 +1388,12 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 111579,
+          "offset": 111479,
           "label": "My GitHub profile"
         },
         {
           "card": null,
-          "offset": 278208,
+          "offset": 277574,
           "label": "Nathan Sweet on GitHub"
         }
       ],
@@ -1408,7 +1408,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 111405,
+          "offset": 111305,
           "label": "Repository, rerun instructions and corrections"
         }
       ],
@@ -1423,7 +1423,7 @@
       "occurrences": [
         {
           "card": "lci-audit-release",
-          "offset": 110250,
+          "offset": 110150,
           "label": "Rerunning the Bubble-Sort Debate: Two AI audits of the Dietz and Sweet articles"
         }
       ],
@@ -1439,7 +1439,7 @@
         {
           "card": null,
           "offset": 118,
-          "label": "GitHub source and revision history"
+          "label": "GitHub source"
         }
       ],
       "access": "not_checked_this_pass",
@@ -1453,7 +1453,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 1245,
+          "offset": 1224,
           "label": "GitHub"
         }
       ],
@@ -1468,7 +1468,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 692,
+          "offset": 671,
           "label": "GitHub"
         }
       ],
@@ -1483,7 +1483,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 1781,
+          "offset": 1760,
           "label": "GitHub"
         }
       ],
@@ -1498,7 +1498,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 247872,
+          "offset": 247772,
           "label": "BioElectricNetwork simulation code"
         }
       ],
@@ -1513,7 +1513,7 @@
       "occurrences": [
         {
           "card": "lci-original-code",
-          "offset": 108739,
+          "offset": 108639,
           "label": "Zhang, Goldstein and Levin: original self-sorting-array code"
         }
       ],
@@ -1528,7 +1528,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 248022,
+          "offset": 247922,
           "label": "BETSE bioelectric tissue simulation engine"
         }
       ],
@@ -1543,7 +1543,7 @@
       "occurrences": [
         {
           "card": "lci-military-enlistment",
-          "offset": 55638,
+          "offset": 55538,
           "label": "Basic research, lethal effects: Military artificial intelligence research funding as enlistment"
         }
       ],
@@ -1558,7 +1558,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 213166,
+          "offset": 213066,
           "label": "Zhang, Goldstein and Levin sorting-algorithm paper"
         }
       ],
@@ -1573,7 +1573,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 210888,
+          "offset": 210788,
           "label": "Lex Fridman Podcast #486, around 2:51"
         }
       ],
@@ -1588,7 +1588,7 @@
       "occurrences": [
         {
           "card": "lci-lex-transcript",
-          "offset": 157476,
+          "offset": 157376,
           "label": "Michael Levin on the Lex Fridman Podcast: official transcript, episode 486"
         }
       ],
@@ -1604,7 +1604,7 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 21598,
+          "offset": 21498,
           "label": "&quot;I actually suspect we can get free compute out of it.&quot;"
         }
       ],
@@ -1620,7 +1620,7 @@
       "occurrences": [
         {
           "card": "lci-hall-category",
-          "offset": 181035,
+          "offset": 180935,
           "label": "&quot;The categories should change with the science.&quot;"
         }
       ],
@@ -1636,12 +1636,12 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 21868,
+          "offset": 21768,
           "label": "&quot;The clustering is an intrinsic motivation.&quot;"
         },
         {
           "card": "lci-sweet-22",
-          "offset": 136197,
+          "offset": 136097,
           "label": "&quot;The clustering is an intrinsic motivation.&quot;"
         }
       ],
@@ -1657,7 +1657,7 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 22124,
+          "offset": 22024,
           "label": "&quot;We can track through the algorithm.&quot;"
         }
       ],
@@ -1673,7 +1673,7 @@
       "occurrences": [
         {
           "card": "lci-plant-myth",
-          "offset": 42180,
+          "offset": 42080,
           "label": "Debunking a myth: plant consciousness"
         }
       ],
@@ -1688,7 +1688,7 @@
       "occurrences": [
         {
           "card": "lci-historical-sources",
-          "offset": 45593,
+          "offset": 45493,
           "label": "Plant “intelligence” and the misuse of historical sources as evidence"
         }
       ],
@@ -1703,7 +1703,7 @@
       "occurrences": [
         {
           "card": "lci-multicriterial",
-          "offset": 53587,
+          "offset": 53487,
           "label": "The Multicriterial Approach to the Problem of Demarcation"
         }
       ],
@@ -1718,7 +1718,7 @@
       "occurrences": [
         {
           "card": "lci-boudry",
-          "offset": 52344,
+          "offset": 52244,
           "label": "Diagnosing Pseudoscience – by Getting Rid of the Demarcation Problem"
         }
       ],
@@ -1733,7 +1733,7 @@
       "occurrences": [
         {
           "card": "lci-beni",
-          "offset": 48432,
+          "offset": 48332,
           "label": "A critical analysis of Markovian monism"
         }
       ],
@@ -1748,7 +1748,7 @@
       "occurrences": [
         {
           "card": "lci-plant-value",
-          "offset": 46807,
+          "offset": 46707,
           "label": "Why studying plant cognition is valuable, even if plants aren’t cognitive"
         }
       ],
@@ -1764,7 +1764,7 @@
       "occurrences": [
         {
           "card": "lci-sweet-5",
-          "offset": 133511,
+          "offset": 133411,
           "label": "Mind Everywhere, Part One"
         }
       ],
@@ -1779,7 +1779,7 @@
       "occurrences": [
         {
           "card": "lci-sweet-5",
-          "offset": 133658,
+          "offset": 133558,
           "label": "Part Two"
         }
       ],
@@ -1794,7 +1794,7 @@
       "occurrences": [
         {
           "card": "lci-chirimuuta",
-          "offset": 36596,
+          "offset": 36496,
           "label": "A Mark of the Noncognitive"
         }
       ],
@@ -1810,7 +1810,7 @@
       "occurrences": [
         {
           "card": "lci-basal-evolution",
-          "offset": 38839,
+          "offset": 38739,
           "label": "On the prospects of basal cognition research becoming fully evolutionary: promising avenues and cautionary notes"
         }
       ],
@@ -1825,7 +1825,7 @@
       "occurrences": [
         {
           "card": "lci-cell-dissent",
-          "offset": 40317,
+          "offset": 40217,
           "label": "Cell consciousness: a dissenting opinion"
         }
       ],
@@ -1840,7 +1840,7 @@
       "occurrences": [
         {
           "card": "lci-softmax-shapira-june",
-          "offset": 216783,
+          "offset": 216683,
           "label": "Emmett Shear (OpenAI Ex-Interim-CEO)’s New “Softmax” AI Alignment Plan — Is It Legit?"
         }
       ],
@@ -1855,7 +1855,7 @@
       "occurrences": [
         {
           "card": "lci-ludwig",
-          "offset": 183546,
+          "offset": 183446,
           "label": "On Michael Levin’s research and approach"
         }
       ],
@@ -1870,7 +1870,7 @@
       "occurrences": [
         {
           "card": "lci-blankets",
-          "offset": 50123,
+          "offset": 50023,
           "label": "https://manuelbaltieri.com/assets/pdf/EmperorMarkovBlanketsPrePublished.pdf"
         }
       ],
@@ -1885,7 +1885,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 71319,
+          "offset": 71219,
           "label": "What could mathematics be for it to function in distinctively mathematical scientific explanations?"
         }
       ],
@@ -1900,7 +1900,7 @@
       "occurrences": [
         {
           "card": "lci-id-mindmatters-2020",
-          "offset": 196604,
+          "offset": 196504,
           "label": "Are Our Minds Just an Extension of the Minds of Our Cells?"
         }
       ],
@@ -1915,7 +1915,7 @@
       "occurrences": [
         {
           "card": "lci-id-mindmatters-2021",
-          "offset": 197352,
+          "offset": 197252,
           "label": "A New Theory Links Consciousness to Bioelectricity"
         }
       ],
@@ -1930,7 +1930,7 @@
       "occurrences": [
         {
           "card": "lci-id-miller-mind-2025",
-          "offset": 201409,
+          "offset": 201309,
           "label": "Mind Rules, Not Matter, Biologists Say — in Journal Article"
         }
       ],
@@ -1945,7 +1945,7 @@
       "occurrences": [
         {
           "card": "lci-syntax-semantics",
-          "offset": 162660,
+          "offset": 162560,
           "label": "The syntax semantics continuum"
         }
       ],
@@ -1960,7 +1960,7 @@
       "occurrences": [
         {
           "card": "lci-closure",
-          "offset": 68054,
+          "offset": 67954,
           "label": "Biological organisation as closure of constraints"
         }
       ],
@@ -1975,7 +1975,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 222819,
+          "offset": 222719,
           "label": "Tufts’ 2014 cancer-research announcement"
         }
       ],
@@ -1990,7 +1990,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 230005,
+          "offset": 229905,
           "label": "Tufts’ March 2016 announcement"
         }
       ],
@@ -2005,7 +2005,7 @@
       "occurrences": [
         {
           "card": "lci-weil-profile",
-          "offset": 181777,
+          "offset": 181677,
           "label": "What Is It Like to Be a Cucumber?"
         }
       ],
@@ -2020,7 +2020,7 @@
       "occurrences": [
         {
           "card": "lci-searchr1",
-          "offset": 78897,
+          "offset": 78797,
           "label": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning"
         }
       ],
@@ -2035,7 +2035,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 228501,
+          "offset": 228401,
           "label": "Tufts’ FY2023 inventor-recognition page"
         }
       ],
@@ -2050,7 +2050,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235958,
+          "offset": 235858,
           "label": "Comparative analysis"
         }
       ],
@@ -2065,7 +2065,7 @@
       "occurrences": [
         {
           "card": "lci-potter-mitchell",
-          "offset": 97106,
+          "offset": 97006,
           "label": "A Critique of the Agential Stance in Development and Evolution"
         }
       ],
@@ -2080,7 +2080,7 @@
       "occurrences": [
         {
           "card": "lci-rorot",
-          "offset": 176255,
+          "offset": 176155,
           "label": "Looking for keys in model organisms: Interpreting and keying-up in basal cognition"
         }
       ],
@@ -2095,7 +2095,7 @@
       "occurrences": [
         {
           "card": "lci-category-mistakes-sep",
-          "offset": 237513,
+          "offset": 237413,
           "label": "Category Mistakes"
         }
       ],
@@ -2110,7 +2110,7 @@
       "occurrences": [
         {
           "card": "lci-math-platonism",
-          "offset": 241285,
+          "offset": 241185,
           "label": "Platonism in the Philosophy of Mathematics"
         }
       ],
@@ -2125,7 +2125,7 @@
       "occurrences": [
         {
           "card": "lci-reduction-definitions",
-          "offset": 243053,
+          "offset": 242953,
           "label": "Reductionism in Biology"
         }
       ],
@@ -2140,7 +2140,7 @@
       "occurrences": [
         {
           "card": "lci-reduction-definitions",
-          "offset": 242547,
+          "offset": 242447,
           "label": "Scientific Reduction and Reductionism in Biology"
         }
       ],
@@ -2155,7 +2155,7 @@
       "occurrences": [
         {
           "card": "lci-jakesch",
-          "offset": 85253,
+          "offset": 85153,
           "label": "Open-access full text"
         }
       ],
@@ -2170,12 +2170,12 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 213706,
+          "offset": 213606,
           "label": "2023 perspective"
         },
         {
           "card": null,
-          "offset": 226457,
+          "offset": 226357,
           "label": "2023 perspective"
         }
       ],
@@ -2190,7 +2190,7 @@
       "occurrences": [
         {
           "card": "lci-liang",
-          "offset": 87065,
+          "offset": 86965,
           "label": "Open-access full text"
         }
       ],
@@ -2205,12 +2205,12 @@
       "occurrences": [
         {
           "card": "lci-templeton",
-          "offset": 54717,
+          "offset": 54617,
           "label": "Questioning the Integrity of the John Templeton Foundation"
         },
         {
           "card": null,
-          "offset": 231087,
+          "offset": 230987,
           "label": "Sunny Bains’ peer-reviewed Templeton critique"
         }
       ],
@@ -2225,7 +2225,7 @@
       "occurrences": [
         {
           "card": "lci-anthrobots-study",
-          "offset": 171364,
+          "offset": 171264,
           "label": "Motile Living Biobots Self-Construct from Adult Human Somatic Progenitor Seed Cells"
         }
       ],
@@ -2240,7 +2240,7 @@
       "occurrences": [
         {
           "card": "lci-relevance",
-          "offset": 34304,
+          "offset": 34204,
           "label": "Open full text (PubMed Central)"
         }
       ],
@@ -2255,7 +2255,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 227123,
+          "offset": 227023,
           "label": "A 2025 paper"
         }
       ],
@@ -2270,12 +2270,12 @@
       "occurrences": [
         {
           "card": "lci-sweet-5",
-          "offset": 134212,
+          "offset": 134112,
           "label": "Part Two"
         },
         {
           "card": "lci-mind-everywhere-two",
-          "offset": 153003,
+          "offset": 152903,
           "label": "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part Two"
         }
       ],
@@ -2290,12 +2290,12 @@
       "occurrences": [
         {
           "card": "lci-sweet-5",
-          "offset": 134092,
+          "offset": 133992,
           "label": "Part One"
         },
         {
           "card": "lci-mind-everywhere-one",
-          "offset": 152199,
+          "offset": 152099,
           "label": "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part One"
         }
       ],
@@ -2315,7 +2315,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 73053,
+          "offset": 72953,
           "label": "Allee effect in the selection for prime-numbered cycles in periodical cicadas"
         }
       ],
@@ -2326,7 +2326,7 @@
       "occurrences": [
         {
           "card": "lci-hoel-2013",
-          "offset": 64197,
+          "offset": 64097,
           "label": "Quantifying causal emergence shows that macro can beat micro"
         }
       ],
@@ -2341,7 +2341,7 @@
       "occurrences": [
         {
           "card": "lci-durant-2017",
-          "offset": 167296,
+          "offset": 167196,
           "label": "Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients"
         }
       ],
@@ -2356,7 +2356,7 @@
       "occurrences": [
         {
           "card": "lci-xenobot-replication",
-          "offset": 170060,
+          "offset": 169960,
           "label": "Kinematic self-replication in reconfigurable organisms"
         }
       ],
@@ -2371,7 +2371,7 @@
       "occurrences": [
         {
           "card": "lci-masuelli-correction",
-          "offset": 233690,
+          "offset": 233590,
           "label": "Full correction notice"
         }
       ],
@@ -2386,7 +2386,7 @@
       "occurrences": [
         {
           "card": "lci-huh",
-          "offset": 80701,
+          "offset": 80601,
           "label": "Position: The Platonic Representation Hypothesis"
         }
       ],
@@ -2401,7 +2401,7 @@
       "occurrences": [
         {
           "card": "lci-groger",
-          "offset": 81591,
+          "offset": 81491,
           "label": "Revisiting the Platonic Representation Hypothesis: An Aristotelian View"
         }
       ],
@@ -2416,7 +2416,7 @@
       "occurrences": [
         {
           "card": "lci-hivemind",
-          "offset": 82923,
+          "offset": 82823,
           "label": "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)"
         }
       ],
@@ -2431,7 +2431,7 @@
       "occurrences": [
         {
           "card": "lci-construct-validity",
-          "offset": 91723,
+          "offset": 91623,
           "label": "Construct validity in psychological tests"
         }
       ],
@@ -2446,7 +2446,7 @@
       "occurrences": [
         {
           "card": "lci-plants-neither",
-          "offset": 43983,
+          "offset": 43883,
           "label": "Plants Neither Possess nor Require Consciousness"
         }
       ],
@@ -2461,7 +2461,7 @@
       "occurrences": [
         {
           "card": "lci-masuelli-correction",
-          "offset": 232852,
+          "offset": 232752,
           "label": "Correction to: When left does not seem right: epigenetic and bioelectric differences between left and right-sided breast cancer"
         }
       ],
@@ -2476,12 +2476,12 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 226309,
+          "offset": 226209,
           "label": "Levin and Watson’s February 2026 declaration →"
         },
         {
           "card": null,
-          "offset": 230279,
+          "offset": 230179,
           "label": "2026 review disclosure"
         }
       ],
@@ -2496,7 +2496,7 @@
       "occurrences": [
         {
           "card": "lci-react",
-          "offset": 76838,
+          "offset": 76738,
           "label": "ReAct: Synergizing Reasoning and Acting in Language Models"
         }
       ],
@@ -2511,7 +2511,7 @@
       "occurrences": [
         {
           "card": "lci-id-wells-2011",
-          "offset": 193967,
+          "offset": 193867,
           "label": "Not in the Genes: Embryonic Electric Fields"
         }
       ],
@@ -2526,7 +2526,7 @@
       "occurrences": [
         {
           "card": "lci-id-klinghoffer-2013",
-          "offset": 194669,
+          "offset": 194569,
           "label": "In a Tadpole’s Eye: Another Case of Darwinism’s Plasticity Problem"
         }
       ],
@@ -2541,7 +2541,7 @@
       "occurrences": [
         {
           "card": "lci-id-wells-2018",
-          "offset": 195307,
+          "offset": 195207,
           "label": "Life Exponential: Life Exhibits Intelligent Design at Many Levels"
         }
       ],
@@ -2556,7 +2556,7 @@
       "occurrences": [
         {
           "card": "lci-id-shape-2020",
-          "offset": 195980,
+          "offset": 195880,
           "label": "Morphogenesis: Coding for Shape"
         }
       ],
@@ -2571,7 +2571,7 @@
       "occurrences": [
         {
           "card": "lci-id-jellyfish-2023",
-          "offset": 198008,
+          "offset": 197908,
           "label": "Can a Brainless Jellyfish Learn?"
         }
       ],
@@ -2586,7 +2586,7 @@
       "occurrences": [
         {
           "card": "lci-id-essence-2024",
-          "offset": 198696,
+          "offset": 198596,
           "label": "What Is the Essence of Life?"
         }
       ],
@@ -2601,7 +2601,7 @@
       "occurrences": [
         {
           "card": "lci-id-witt-2025",
-          "offset": 199328,
+          "offset": 199228,
           "label": "Biologist Michael Levin: A Farewell to Physicalism"
         }
       ],
@@ -2616,7 +2616,7 @@
       "occurrences": [
         {
           "card": "lci-id-mindbrain-2025",
-          "offset": 200666,
+          "offset": 200566,
           "label": "Biologist Michael Levin Is at It Again, Now Pushing at the Mind-Brain Equation"
         }
       ],
@@ -2631,7 +2631,7 @@
       "occurrences": [
         {
           "card": "lci-id-iacoboni-2025",
-          "offset": 199977,
+          "offset": 199877,
           "label": "Life Itself: In Michael Levin’s Platonism, Teleology Advances"
         }
       ],
@@ -2646,7 +2646,7 @@
       "occurrences": [
         {
           "card": "lci-id-sternberg-2025",
-          "offset": 202145,
+          "offset": 202045,
           "label": "Sternberg’s Immaterial Genome: Intelligent Design in the Present Tense"
         }
       ],
@@ -2661,7 +2661,7 @@
       "occurrences": [
         {
           "card": "lci-id-diffident-2025",
-          "offset": 202820,
+          "offset": 202720,
           "label": "A Diffident Revolutionary"
         }
       ],
@@ -2676,7 +2676,7 @@
       "occurrences": [
         {
           "card": "lci-id-homelessness-2025",
-          "offset": 189911,
+          "offset": 189811,
           "label": "Homelessness, Intelligent Design, and the Unseen Realm"
         }
       ],
@@ -2691,7 +2691,7 @@
       "occurrences": [
         {
           "card": "lci-id-induction-2025",
-          "offset": 204138,
+          "offset": 204038,
           "label": "Michael Levin: “Evolution by Natural Induction” (By What?)"
         }
       ],
@@ -2706,7 +2706,7 @@
       "occurrences": [
         {
           "card": "lci-id-purpose-2025",
-          "offset": 203423,
+          "offset": 203323,
           "label": "Science, Purpose, and Michael Levin: The Discussion Evolves"
         }
       ],
@@ -2721,12 +2721,12 @@
       "occurrences": [
         {
           "card": "lci-sweet-3",
-          "offset": 131789,
+          "offset": 131689,
           "label": "William Dembski, “Michael Levin and the Philosophy of Intelligent Design”"
         },
         {
           "card": "lci-id-dembski-2026",
-          "offset": 193294,
+          "offset": 193194,
           "label": "Michael Levin and the Philosophy of Intelligent Design"
         }
       ],
@@ -2741,7 +2741,7 @@
       "occurrences": [
         {
           "card": "lci-id-oxford-2026",
-          "offset": 204822,
+          "offset": 204722,
           "label": "Oxford Conference on Evolution: Heresies and New Ideas Every Day"
         }
       ],
@@ -2756,7 +2756,7 @@
       "occurrences": [
         {
           "card": "lci-id-miller-2026",
-          "offset": 192132,
+          "offset": 192032,
           "label": "Platonic Minds: How Stuart Burgess’s Ultimate Engineering Challenges Maverick Biologist Michael Levin"
         }
       ],
@@ -2771,7 +2771,7 @@
       "occurrences": [
         {
           "card": "lci-id-teleology-2026",
-          "offset": 205484,
+          "offset": 205384,
           "label": "The Levin Teleology Revolution Is Here"
         }
       ],
@@ -2786,7 +2786,7 @@
       "occurrences": [
         {
           "card": "lci-id-materialism-2026",
-          "offset": 206115,
+          "offset": 206015,
           "label": "Scientists Ask, “Is Materialism Holding Science Back?”"
         }
       ],
@@ -2801,7 +2801,7 @@
       "occurrences": [
         {
           "card": "lci-id-genome-2026",
-          "offset": 206770,
+          "offset": 206670,
           "label": "30 Years of Intelligent Design Predicting the Unexpected Genome"
         }
       ],
@@ -2816,7 +2816,7 @@
       "occurrences": [
         {
           "card": "lci-id-slime-2026",
-          "offset": 207499,
+          "offset": 207399,
           "label": "Slime Smarts: These Brainless Blobs Are Brighter than You Thought"
         }
       ],
@@ -2831,7 +2831,7 @@
       "occurrences": [
         {
           "card": "lci-id-immanent-2026",
-          "offset": 208248,
+          "offset": 208148,
           "label": "Immanent Agency: It’s Evolution by Design, After All"
         }
       ],
@@ -2846,7 +2846,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 189495,
+          "offset": 189395,
           "label": "the outlet’s tag archive"
         }
       ],
@@ -2861,7 +2861,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 210419,
+          "offset": 210319,
           "label": "Softmax’s reading list"
         }
       ],
@@ -2876,7 +2876,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 215837,
+          "offset": 215737,
           "label": "Red Button, Blue Button"
         }
       ],
@@ -2891,7 +2891,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 210643,
+          "offset": 210543,
           "label": "mission"
         }
       ],
@@ -2906,7 +2906,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 209992,
+          "offset": 209892,
           "label": "current team page"
         }
       ],
@@ -2921,7 +2921,7 @@
       "occurrences": [
         {
           "card": "lci-short-argument",
-          "offset": 172642,
+          "offset": 172542,
           "label": "A short argument on Platonic Space: variable-agency patterns that in-form physics, biology, computer science, and cognitive science"
         }
       ],
@@ -2937,7 +2937,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 70498,
+          "offset": 70398,
           "label": "&quot;they are causal in Judea Pearl’s sense of counterfactual&quot;"
         }
       ],
@@ -2953,7 +2953,7 @@
       "occurrences": [
         {
           "card": "lci-syntax-semantics",
-          "offset": 163376,
+          "offset": 163276,
           "label": "July 11, 2026 post"
         }
       ],
@@ -2968,12 +2968,12 @@
       "occurrences": [
         {
           "card": "lci-dietz-draft",
-          "offset": 118475,
+          "offset": 118375,
           "label": "Dietz symposium presentation"
         },
         {
           "card": "lci-symposium",
-          "offset": 159399,
+          "offset": 159299,
           "label": "Joel Dietz: Radical Platonism and Radical Empiricism"
         }
       ],
@@ -2988,7 +2988,7 @@
       "occurrences": [
         {
           "card": "lci-platonic-space-roadmap",
-          "offset": 148175,
+          "offset": 148075,
           "label": "Platonic space: where cognitive and morphological patterns come from (besides genetics and environment)"
         }
       ],
@@ -3004,7 +3004,7 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 18633,
+          "offset": 18533,
           "label": "&quot;some of the causal input into mind and life originates outside the physical world&quot;"
         }
       ],
@@ -3020,12 +3020,12 @@
       "occurrences": [
         {
           "card": "lci-levin-category-qa",
-          "offset": 153748,
+          "offset": 153648,
           "label": "Q&amp;A from the internet and recent presentations 2"
         },
         {
           "card": null,
-          "offset": 255343,
+          "offset": 255243,
           "label": "criterion of correctness by discovery"
         }
       ],
@@ -3041,22 +3041,22 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 23391,
+          "offset": 23291,
           "label": "&quot;the only judge of how correct an idea/approach/category is whether it helps discovery&quot;"
         },
         {
           "card": "lci-chirimuuta",
-          "offset": 37904,
+          "offset": 37804,
           "label": "&quot;the only judge of how correct an idea/approach/category is whether it helps discovery&quot;"
         },
         {
           "card": "lci-plant-value",
-          "offset": 47578,
+          "offset": 47478,
           "label": "&quot;the only judge of how correct an idea/approach/category is whether it helps discovery&quot;"
         },
         {
           "card": "lci-construct-validity",
-          "offset": 92522,
+          "offset": 92422,
           "label": "&quot;the only judge of how correct an idea/approach/category is whether it helps discovery&quot;"
         }
       ],
@@ -3072,7 +3072,7 @@
       "occurrences": [
         {
           "card": "lci-levin-agency-reply",
-          "offset": 154643,
+          "offset": 154543,
           "label": "Q&amp;A from the internet and recent presentations 3"
         }
       ],
@@ -3088,12 +3088,12 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 32439,
+          "offset": 32339,
           "label": "&quot;if and only if it facilitates new discoveries and new capabilities at the bench&quot;"
         },
         {
           "card": "lci-potter-mitchell",
-          "offset": 98133,
+          "offset": 98033,
           "label": "&quot;if and only if it facilitates new discoveries and new capabilities at the bench&quot;"
         }
       ],
@@ -3109,12 +3109,12 @@
       "occurrences": [
         {
           "card": "lci-qna-4",
-          "offset": 173784,
+          "offset": 173684,
           "label": "Q&amp;A from the internet and recent presentations 4"
         },
         {
           "card": null,
-          "offset": 267661,
+          "offset": 267561,
           "label": "“I think the things my lab has discovered do way more good on balance.”"
         }
       ],
@@ -3129,7 +3129,7 @@
       "occurrences": [
         {
           "card": "lci-levin-dec29",
-          "offset": 161568,
+          "offset": 161468,
           "label": "commenter"
         }
       ],
@@ -3144,7 +3144,7 @@
       "occurrences": [
         {
           "card": "lci-levin-dec29",
-          "offset": 161152,
+          "offset": 161052,
           "label": "Levin’s December 29, 2025 reply on suspected AI-generated criticism"
         }
       ],
@@ -3159,17 +3159,17 @@
       "occurrences": [
         {
           "card": "lci-cell-dissent",
-          "offset": 41195,
+          "offset": 41095,
           "label": "&quot;I suspect it’s qualitative experience all the way down.&quot;"
         },
         {
           "card": "lci-plant-myth",
-          "offset": 43124,
+          "offset": 43024,
           "label": "&quot;I suspect it’s qualitative experience all the way down.&quot;"
         },
         {
           "card": "lci-plants-neither",
-          "offset": 44708,
+          "offset": 44608,
           "label": "&quot;I suspect it’s qualitative experience all the way down.&quot;"
         }
       ],
@@ -3185,7 +3185,7 @@
       "occurrences": [
         {
           "card": "lci-symposium",
-          "offset": 158844,
+          "offset": 158744,
           "label": "Symposium on the Platonic Space"
         }
       ],
@@ -3200,17 +3200,17 @@
       "occurrences": [
         {
           "card": "lci-schelling",
-          "offset": 60245,
+          "offset": 60145,
           "label": "&quot;implemented nowhere in the algorithms themselves&quot;"
         },
         {
           "card": "lci-reynolds",
-          "offset": 62118,
+          "offset": 62018,
           "label": "&quot;implemented nowhere in the algorithms themselves&quot;"
         },
         {
           "card": "lci-ludwig",
-          "offset": 184473,
+          "offset": 184373,
           "label": "&quot;implemented nowhere in the algorithms themselves&quot;"
         }
       ],
@@ -3226,7 +3226,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 227919,
+          "offset": 227819,
           "label": "June 2026 lecture disclosures"
         }
       ],
@@ -3241,7 +3241,7 @@
       "occurrences": [
         {
           "card": "lci-levin-ferriss",
-          "offset": 155657,
+          "offset": 155557,
           "label": "The Tim Ferriss Show #849: Dr. Michael Levin"
         }
       ],
@@ -3256,7 +3256,7 @@
       "occurrences": [
         {
           "card": "lci-coyne-2026",
-          "offset": 102798,
+          "offset": 102698,
           "label": "More wrongheaded non-naturalism in biology"
         }
       ],
@@ -3271,7 +3271,7 @@
       "occurrences": [
         {
           "card": "lci-rorot",
-          "offset": 176899,
+          "offset": 176799,
           "label": "https://wiktor.rorot.pl/files/publications/rorot-2025-keys.pdf"
         }
       ],
@@ -3286,7 +3286,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 224248,
+          "offset": 224148,
           "label": "June 2026 purinergic-signaling xenobot preprint"
         }
       ],
@@ -3301,7 +3301,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 226967,
+          "offset": 226867,
           "label": "September 2026 preprint declaration →"
         }
       ],
@@ -3316,7 +3316,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 72116,
+          "offset": 72016,
           "label": "Are Mathematical Explanations Causal Explanations in Disguise?"
         }
       ],
@@ -3331,7 +3331,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 223479,
+          "offset": 223379,
           "label": "Fields and Levin’s Thoughts and thinkers, acknowledgments on PDF page 30"
         }
       ],
@@ -3346,7 +3346,7 @@
       "occurrences": [
         {
           "card": "lci-softmax-shapira-april",
-          "offset": 217702,
+          "offset": 217602,
           "label": "AI News Crossover: A Candid Chat with Liron Shapira of Doom Debates"
         }
       ],
@@ -3361,7 +3361,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 211816,
+          "offset": 211716,
           "label": "Ashlee Vance’s March 2025 launch report"
         }
       ],
@@ -3376,7 +3376,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 234213,
+          "offset": 234113,
           "label": "Ostachuk’s published conceptual-priority allegation and the underlying correspondence"
         }
       ],
@@ -3391,7 +3391,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235807,
+          "offset": 235707,
           "label": "Separate March 16 OSF complaint"
         }
       ],
@@ -3406,7 +3406,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235658,
+          "offset": 235558,
           "label": "March 16 notification"
         }
       ],
@@ -3421,7 +3421,7 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235489,
+          "offset": 235389,
           "label": "Published 2021 correspondence"
         }
       ],
@@ -3436,7 +3436,7 @@
       "occurrences": [
         {
           "card": "lci-betse",
-          "offset": 168727,
+          "offset": 168627,
           "label": "Exploring Instructive Physiological Signaling with the Bioelectric Tissue Simulation Engine"
         }
       ],
@@ -3451,7 +3451,7 @@
       "occurrences": [
         {
           "card": "lci-relevance",
-          "offset": 33454,
+          "offset": 33354,
           "label": "Naturalizing relevance realization: why agency and cognition are fundamentally not computational"
         }
       ],
@@ -3467,7 +3467,7 @@
       "occurrences": [
         {
           "card": "lci-tame-paper",
-          "offset": 150936,
+          "offset": 150836,
           "label": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds"
         }
       ],
@@ -3482,7 +3482,7 @@
       "occurrences": [
         {
           "card": "lci-intentional",
-          "offset": 100310,
+          "offset": 100210,
           "label": "Intentional Confusion"
         }
       ],
@@ -3497,7 +3497,7 @@
       "occurrences": [
         {
           "card": "lci-tame",
-          "offset": 99098,
+          "offset": 98998,
           "label": "Why TAME is lame"
         }
       ],
@@ -3512,7 +3512,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 69513,
+          "offset": 69413,
           "label": "What Makes a Scientific Explanation Distinctively Mathematical?"
         }
       ],
@@ -3527,7 +3527,7 @@
       "occurrences": [
         {
           "card": "lci-softmax-leong",
-          "offset": 218810,
+          "offset": 218710,
           "label": "Chris_Leong’s critique and reported exchange with Emmett Shear"
         }
       ],
@@ -3542,12 +3542,12 @@
       "occurrences": [
         {
           "card": "lci-ostachuk-dispute",
-          "offset": 235095,
+          "offset": 234995,
           "label": "Ingressing Minds"
         },
         {
           "card": null,
-          "offset": 250748,
+          "offset": 250648,
           "label": "Ingressing Minds, §1(i)"
         }
       ],
@@ -3563,17 +3563,17 @@
       "occurrences": [
         {
           "card": "lci-index",
-          "offset": 20292,
+          "offset": 20192,
           "label": "&quot;and if these ideas result in no new discoveries or capabilities at the bench&quot;"
         },
         {
           "card": "lci-overfit",
-          "offset": 51401,
+          "offset": 51301,
           "label": "&quot;and if these ideas result in no new discoveries or capabilities at the bench&quot;"
         },
         {
           "card": "lci-sweet-0",
-          "offset": 129923,
+          "offset": 129823,
           "label": "&quot;and if these ideas result in no new discoveries or capabilities at the bench&quot;"
         }
       ],
@@ -3589,32 +3589,32 @@
       "occurrences": [
         {
           "card": "lci-coyne-2026",
-          "offset": 103652,
+          "offset": 103552,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         },
         {
           "card": "lci-sweet-morphospace",
-          "offset": 125316,
+          "offset": 125216,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         },
         {
           "card": "lci-sweet-43",
-          "offset": 137761,
+          "offset": 137661,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         },
         {
           "card": "lci-sweet-47",
-          "offset": 139488,
+          "offset": 139388,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         },
         {
           "card": "lci-anatol",
-          "offset": 185983,
+          "offset": 185883,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         },
         {
           "card": "lci-anatol-ii",
-          "offset": 187532,
+          "offset": 187432,
           "label": "&quot;These patterns are functionally causal and interact with physical systems&quot;"
         }
       ],
@@ -3630,7 +3630,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 227670,
+          "offset": 227570,
           "label": "Morphoceuticals’ July 2025 announcement"
         }
       ],
@@ -3645,7 +3645,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 222262,
+          "offset": 222162,
           "label": "McMillen and Levin’s 2024 collective-intelligence paper"
         }
       ],
@@ -3665,7 +3665,7 @@
       "occurrences": [
         {
           "card": "lci-lange",
-          "offset": 73579,
+          "offset": 73479,
           "label": "Ito et al. (2015), Evolution of periodicity in periodical cicadas"
         }
       ],
@@ -3676,7 +3676,7 @@
       "occurrences": [
         {
           "card": "lci-wolchover-2026",
-          "offset": 178563,
+          "offset": 178463,
           "label": "Does Behavior Emerge From Beyond the Physical World?"
         }
       ],
@@ -3691,7 +3691,7 @@
       "occurrences": [
         {
           "card": "lci-reynolds",
-          "offset": 61173,
+          "offset": 61073,
           "label": "Flocks, herds and schools: A distributed behavioral model"
         }
       ],
@@ -3706,17 +3706,17 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 211373,
+          "offset": 211273,
           "label": "2026 Lancet Psychiatry declaration"
         },
         {
           "card": null,
-          "offset": 225407,
+          "offset": 225307,
           "label": "2026 declaration →"
         },
         {
           "card": null,
-          "offset": 225860,
+          "offset": 225760,
           "label": "2026 declaration →"
         }
       ],
@@ -3731,7 +3731,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 221328,
+          "offset": 221228,
           "label": "John Templeton Foundation grant 62212"
         }
       ],
@@ -3746,7 +3746,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 221888,
+          "offset": 221788,
           "label": "Templeton World Charity Foundation grant 0315"
         }
       ],
@@ -3761,7 +3761,7 @@
       "occurrences": [
         {
           "card": "lci-guardian-cognition",
-          "offset": 182730,
+          "offset": 182630,
           "label": "Slime moulds and intelligence"
         }
       ],
@@ -3776,7 +3776,7 @@
       "occurrences": [
         {
           "card": null,
-          "offset": 223126,
+          "offset": 223026,
           "label": "2017 announcement of Levin joining the Wyss Institute"
         }
       ],
@@ -3791,7 +3791,7 @@
       "occurrences": [
         {
           "card": "lci-levin-ai",
-          "offset": 159916,
+          "offset": 159816,
           "label": "Michael Levin’s clarification on AI-generated emails and collaboration"
         }
       ],
