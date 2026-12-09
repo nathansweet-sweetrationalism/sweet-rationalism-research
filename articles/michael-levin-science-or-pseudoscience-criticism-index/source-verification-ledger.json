@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "audit_date": "2026-12-08",
-  "baseline_blob": "97eb60285cc193441dfb21e81927cedea53d95b4",
+  "baseline_blob": "5205a93a782b4c6202d081e939785871e8d5ca7e",
   "scope": "Exact external HTTP(S) href inventory; excludes sweetrationalism.com, preserves fragments and repeated occurrences. Regex extraction of double-quoted hrefs, not full browser DOM. Pending is not failed. No assertion of full-source review.",
   "destinations": 235,
   "records": [
@@ -1393,7 +1393,7 @@
         },
         {
           "card": null,
-          "offset": 277574,
+          "offset": 276910,
           "label": "Nathan Sweet on GitHub"
         }
       ],
