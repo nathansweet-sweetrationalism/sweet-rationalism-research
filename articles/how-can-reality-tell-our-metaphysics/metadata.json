@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 212911058,
-  "title": "\ud83d\udcab How Can Reality Tell Our Metaphysics \u201cNo\u201d? What Does a Metaphysical Claim Have to Do to Earn Its Keep? \ud83e\udd14",
+  "title": "💫 How Can Reality Tell Our Metaphysics “No”? What Does a Metaphysical Claim Have to Do to Earn Its Keep? 🤔",
   "slug": "how-can-reality-tell-our-metaphysics",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/methodology/how-can-reality-tell-our-metaphysics/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/how-can-reality-tell-our-metaphysics/article.html",
   "original_publication_date": "2026-08-27T00:08:09",
-  "last_wordpress_modified": "2026-11-09T15:44:48",
+  "last_wordpress_modified": "2026-12-10T22:50:05",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Ontology",
     "Philosophy of Science",
     "Scientific Realism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "💫 How Can Reality Tell Our Metaphysics “No”? What Does a Metaphysical Claim Have to Do to Earn Its Keep? 🤔",
+    "canonical_url": "https://sweetrationalism.com/articles/methodology/how-can-reality-tell-our-metaphysics/",
+    "modified_local": "2026-12-10T22:50:05",
+    "git_blob_sha": "2531490c58a832f82964318293b0602274f41f28",
+    "html_path": "articles/how-can-reality-tell-our-metaphysics/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/how-can-reality-tell-our-metaphysics/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

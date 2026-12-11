@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 213052713,
-  "title": "I Wanted Erik Svensson\u2019s Argument for Physicalism to Be Stronger. So I Tried to Build One Myself.",
+  "title": "I Wanted Erik Svensson’s Argument for Physicalism to Be Stronger. So I Tried to Build One Myself.",
   "slug": "i-wanted-erik-svenssons-argument",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/i-wanted-erik-svenssons-argument/article.html",
   "original_publication_date": "2026-08-27T23:25:18",
-  "last_wordpress_modified": "2026-11-09T15:44:51",
+  "last_wordpress_modified": "2026-12-10T22:49:35",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Physicalism",
     "Scholarly criticism",
     "Scientific Realism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "I Wanted Erik Svensson’s Argument for Physicalism to Be Stronger. So I Tried to Build One Myself.",
+    "canonical_url": "https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/",
+    "modified_local": "2026-12-10T22:49:35",
+    "git_blob_sha": "bff3fbdf1c6763d06d0617cea5960bf769c0f853",
+    "html_path": "articles/i-wanted-erik-svenssons-argument/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-wanted-erik-svenssons-argument/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

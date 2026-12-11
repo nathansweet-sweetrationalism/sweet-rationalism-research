@@ -8,7 +8,7 @@
   "canonical_authority": "SweetRationalism.com",
   "github_source_path": "articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/article.html",
   "original_publication_date": "2026-02-05T16:04:31",
-  "last_wordpress_modified": "2026-11-11T03:37:15",
+  "last_wordpress_modified": "2026-12-10T22:52:46",
   "article_specific_doi": "10.5281/zenodo.24097599",
   "article_concept_doi": "10.5281/zenodo.24095565",
   "doi_status": "Zenodo v2 frozen deposit retained; November 11 website and GitHub editorial scope corrections have no new DOI deposit",
@@ -163,6 +163,20 @@
     "Process philosophy",
     "scientific falsifiability"
   ],
-  "last_archive_sync_date": "2026-11-11",
-  "last_audit_note": "2026-11-11: narrowed historical revision-note characterizations to distinguish the original target (causal ingression), genuinely overbroad Landauer phrasing, and the interaction/accounting question; current WordPress text is newer than Zenodo v2 frozen release."
+  "last_archive_sync_date": "2026-12-10",
+  "last_audit_note": "2026-11-11: narrowed historical revision-note characterizations to distinguish the original target (causal ingression), genuinely overbroad Landauer phrasing, and the interaction/accounting question; current WordPress text is newer than Zenodo v2 frozen release.",
+  "current_web_edition": {
+    "title": "Michael Levin’s Platonic Morphospace: The Ingression Challenge and Its Evidence",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/",
+    "modified_local": "2026-12-10T22:52:46",
+    "git_blob_sha": "729e63f9a8c466e1950ee6110424052ab9116987",
+    "html_path": "articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/article.html",
+    "revision_note_paths": [
+      "articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

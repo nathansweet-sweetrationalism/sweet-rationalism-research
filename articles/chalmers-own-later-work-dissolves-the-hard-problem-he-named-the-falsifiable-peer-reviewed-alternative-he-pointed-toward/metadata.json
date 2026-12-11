@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/article.html",
   "original_publication_date": "2026-03-05T22:09:59",
-  "last_wordpress_modified": "2026-11-09T15:48:01",
+  "last_wordpress_modified": "2026-12-10T22:41:23",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,20 @@
     "Philosophy of Science",
     "Physicalism",
     "Scientific Realism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "David Chalmers’s Hard Problem of Consciousness: An Organizational Alternative and Its Unresolved Identity Hypothesis",
+    "canonical_url": "https://sweetrationalism.com/articles/consciousness/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/",
+    "modified_local": "2026-12-10T22:41:23",
+    "git_blob_sha": "4ecd946a2d424cb87743e808c285b6efd452428b",
+    "html_path": "articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/article.html",
+    "revision_note_paths": [
+      "articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

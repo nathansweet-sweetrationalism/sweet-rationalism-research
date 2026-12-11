@@ -8,14 +8,14 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/article.html",
   "original_publication_date": "2026-01-10T13:47:23",
-  "last_wordpress_modified": "2026-11-11T03:37:10",
+  "last_wordpress_modified": "2026-12-10T22:50:14",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
   "version_policy": "Every public article revision must update WordPress canonical and this GitHub file; create/update article-specific Zenodo record only after authenticated deposit; preserve existing framework/ethos deposits.",
   "audit_status": "verbatim_publication_snapshot_not_independent_scientific_audit",
   "historical_terms_policy": "Preserve verified historical titles and explicit historical quotations; use Recursive Corrigibility Framework for current methodology.",
-  "last_archive_sync_date": "2026-11-11",
+  "last_archive_sync_date": "2026-12-10",
   "last_audit_note": "2026-11-11 contextual repair: the January 'complete' and 'cannot match' shorthand targeted incremental Platonic necessity, not a complete Brash model or fitted-model victory. Preserved genuine predictive, Landauer, and source corrections.",
   "wordpress_tags": [
     "Bioelectricity",
@@ -26,5 +26,19 @@
     "Michael Levin",
     "morphogenesis",
     "Philosophy of Science"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "The Chladni Plate Alternative to Platonic Necessity: Douglas Brash, Bioelectric Morphogenesis, and Constraint-Based Explanation",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/",
+    "modified_local": "2026-12-10T22:50:14",
+    "git_blob_sha": "15741605264d458be8f8edc6585c7929861d6f5d",
+    "html_path": "articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/article.html",
+    "revision_note_paths": [
+      "articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

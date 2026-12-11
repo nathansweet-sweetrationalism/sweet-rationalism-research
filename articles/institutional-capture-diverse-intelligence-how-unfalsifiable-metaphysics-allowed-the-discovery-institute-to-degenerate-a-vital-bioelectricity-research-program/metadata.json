@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/article.html",
   "original_publication_date": "2026-03-11T16:59:53",
-  "last_wordpress_modified": "2026-11-11T03:51:55",
+  "last_wordpress_modified": "2026-12-10T22:41:19",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -25,6 +25,20 @@
     "Philosophy of Science",
     "Scholarly criticism"
   ],
-  "last_archive_sync_date": "2026-11-11",
-  "last_audit_note": "2026-11-11: corrected unsupported negative ontology verdict and monistic explanatory finality; preserved the local comparative challenge to Platonic causal necessity; dated revision note added."
+  "last_archive_sync_date": "2026-12-10",
+  "last_audit_note": "2026-11-11: corrected unsupported negative ontology verdict and monistic explanatory finality; preserved the local comparative challenge to Platonic causal necessity; dated revision note added.",
+  "current_web_edition": {
+    "title": "Institutional Capture & Diverse Intelligence: How Michael Levin’s Bioelectricity Research Can Acquire Unearned Metaphysical Authority",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/",
+    "modified_local": "2026-12-10T22:41:19",
+    "git_blob_sha": "f3cd87a168d14c7c4e4b1857f65ddd02f528cdb8",
+    "html_path": "articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/article.html",
+    "revision_note_paths": [
+      "articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

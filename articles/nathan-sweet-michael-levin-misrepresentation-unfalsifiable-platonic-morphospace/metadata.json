@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 827,
-  "title": "Biologist Michael Levin\u2019s \"Response\" to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated",
+  "title": "Biologist Michael Levin’s \"Response\" to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated",
   "slug": "nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/article.html",
   "original_publication_date": "2026-01-07T10:58:53",
-  "last_wordpress_modified": "2026-11-09T15:43:48",
+  "last_wordpress_modified": "2026-12-10T22:50:18",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,18 @@
     "Michael Levin",
     "Philosophy of Science",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Biologist Michael Levin’s “Response” to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/",
+    "modified_local": "2026-12-10T22:50:18",
+    "git_blob_sha": "3d0b11ec9b36e9ce0d95cd2a78f8578c5d8555c4",
+    "html_path": "articles/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }
