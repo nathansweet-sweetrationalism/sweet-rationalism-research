@@ -95,3 +95,8 @@
 - Added `scripts/core_framework_links_gate.py` and four tests. Its hard structural result checks the four exact page targets; its unlinked-mention queue is for human disposition and cannot establish contextual relevance or ranking gain.
 - **Every substantive audit pass must provide the full current UTF-8 HTML as a standalone accessible file**, with version/date, SHA-256 and pass-to-pass diff; a patch or ZIP alone is insufficient. Protected article versions stay private until explicit owner signoff; an archived old version is not a current full deliverable.
 - Locally, the four-link gate and updated quote-retention gate pass their structural tests on a private candidate for #2115; this is not a DOI, indexing or scholarly completion claim. The original and all prior candidates remain preserved.
+
+
+## 2026-12-10: Editorial correction and version-history relocation
+
+See [the December 10 synchronization record](audits/2026-12-10-web-edition-sync.md) and the updated 42-article index. All current article paths are retained; detailed notes now live beside article versions. No immutable deposit or visibility state was changed.

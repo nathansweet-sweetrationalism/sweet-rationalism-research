@@ -14,7 +14,7 @@ Public, version-controlled research editions of Nathan Sweet's articles.
 
 ## Find the versioned records
 
-- [Public article index](articles/index.json): 36 WordPress-canonical publication snapshots and their exact GitHub paths.
+- [Public article index](articles/index.json): 42 WordPress-canonical publication snapshots and their exact GitHub paths.
 - [Publication and correction audit](AUDIT.md): sync history, limitations, and conditions requiring re-verification.
 - [Evidence-led SEO baseline (2026-11-09)](audits/seo-baseline-2026-11-09.md): measured Search Console/GA4 signals and redirect tests.
 - [Reusable scholarly article audit and publishing prompt](prompts/Sweet_Rationalism_Article_Audit_Publication_Prompt_2026-11-09.md): methods, source verification, canonical URLs, DOI discipline and synchronization.
@@ -32,3 +32,7 @@ Archived article text is **not** an independent scholarly endorsement or a guara
 - [Levin Lab official software catalogue](https://drmichaellevin.org/resources/software.html): primary entry point for lab-associated code such as [BioElectricNetwork](https://github.com/santamanicka/BioElectricNetwork) and [BETSE](https://gitlab.com/betse/betse). These independent sources are linked so biological and computational claims can be checked against relevant implementations. A link is not an endorsement by the lab.
 
 The [article audit prompt](prompts/Sweet_Rationalism_Article_Audit_Publication_Prompt_2026-11-09.md) requires typed internal/external link proposals, verified repository ownership, DOI badges and explicit reasons to add or withhold links. Public site pages are the reading canonicals; this repository provides auditability rather than a competing search landing page.
+
+## December 10, 2026 editorial and archive synchronization
+
+All 42 currently published article reading copies are archived at their established `articles/<slug>/article.html` paths. Each article links directly to its file-level Git history; detailed notes are in the article's `revision-notes/` directory when moved from the page. See [the publication synchronization record](audits/2026-12-10-web-edition-sync.md). Existing DOI deposits, release ZIPs and historical revisions are immutable and may predate the web reading edition.

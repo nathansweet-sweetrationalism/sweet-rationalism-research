@@ -2,52 +2,90 @@
   "schema_version": "1.0",
   "canonical_domain": "https://sweetrationalism.com",
   "scope": "public_indexable_articles_only",
-  "count": 39,
+  "count": 42,
   "articles": [
-    {
-      "id": 218726001,
-      "title": "When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests of His Defense of Michael Levin’s Biological Causal Platonism",
-      "slug": "joel-dietz-mathematical-audit-executable-tests-consolidated",
-      "canonical_url": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
-      "html_path": "articles/joel-dietz-mathematical-audit-executable-tests-consolidated/article.html",
-      "last_modified": "2026-12-08T12:03:50",
-      "doi": null
-    },
     {
       "id": 218725999,
       "title": "How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism",
       "slug": "intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
       "html_path": "articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/article.html",
-      "last_modified": "2026-12-08T12:03:40",
-      "doi": null
+      "last_modified": "2026-12-10T22:36:13",
+      "doi": null,
+      "git_blob_sha": "daccb171ad69eb1aeff4120432f247a363248e62",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/article.html",
+      "revision_notes": [
+        "articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/revision-notes/2026-12-10.md"
+      ]
     },
     {
-      "id": 2443,
-      "title": "David Deutsch and Brett Hall: What Would Count Against “Hard to Vary”?",
-      "slug": "the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge",
-      "canonical_url": "https://sweetrationalism.com/articles/philosophy/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/",
-      "html_path": "articles/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/article.html",
-      "last_modified": "2026-11-13T03:50:46",
-      "doi": null
+      "id": 218726001,
+      "title": "When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests of His Defense of Michael Levin’s Biological Causal Platonism",
+      "slug": "joel-dietz-mathematical-audit-executable-tests-consolidated",
+      "canonical_url": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
+      "html_path": "articles/joel-dietz-mathematical-audit-executable-tests-consolidated/article.html",
+      "last_modified": "2026-12-10T22:42:53",
+      "doi": null,
+      "git_blob_sha": "72555f2d83fcc36f56a1648d0afd832216336386",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/joel-dietz-mathematical-audit-executable-tests-consolidated/article.html",
+      "revision_notes": [
+        "articles/joel-dietz-mathematical-audit-executable-tests-consolidated/revision-notes/2026-12-10-extra.md"
+      ]
+    },
+    {
+      "id": 218725796,
+      "title": "Responding to Joel Dietz’s Misleading “77.6++%” Defense of Michael Levin’s Biological Causal Platonism and His Demonstrable Misrepresentations of My Actual Argument",
+      "slug": "joel-dietz-audit-nathan-sweet-bubble-sort-response",
+      "canonical_url": "https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/",
+      "html_path": "articles/joel-dietz-audit-nathan-sweet-bubble-sort-response/article.html",
+      "last_modified": "2026-12-10T22:36:18",
+      "doi": null,
+      "git_blob_sha": "e02f638cc5c4418276c67cf385c0c683933dfa2c",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/joel-dietz-audit-nathan-sweet-bubble-sort-response/article.html",
+      "revision_notes": []
+    },
+    {
+      "id": 2115,
+      "title": "Consciousness Naturalized: Testing a Substrate-Agnostic Theory of Consciousness",
+      "slug": "consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology",
+      "canonical_url": "https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/",
+      "html_path": "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/article.html",
+      "last_modified": "2026-12-10T22:42:56",
+      "doi": "10.5281/zenodo.24119682",
+      "git_blob_sha": "56cdd25764c20fc295a3f5ed25cfe28fed0b4d6d",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/article.html",
+      "revision_notes": [
+        "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/revision-notes/2026-12-10-extra.md",
+        "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 218725595,
-      "title": "Matthew David Segall: Scholarly Evidence, Criticism, Corrections, and Process Philosophy",
+      "title": "Process Philosopher Matthew David Segall: Evidence and Scholarly Criticism Index",
       "slug": "matthew-david-segall-scholarly-evidence-criticism-index",
       "canonical_url": "https://sweetrationalism.com/articles/theology/matthew-david-segall-scholarly-evidence-criticism-index/",
       "html_path": "articles/matthew-david-segall-scholarly-evidence-criticism-index/article.html",
-      "last_modified": "2026-11-09T13:49:06",
-      "doi": null
+      "last_modified": "2026-12-10T22:38:42",
+      "doi": null,
+      "git_blob_sha": "88cab8ef70802266c6030529fbda726b54a8f199",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-david-segall-scholarly-evidence-criticism-index/article.html",
+      "revision_notes": [
+        "articles/matthew-david-segall-scholarly-evidence-criticism-index/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 218725528,
-      "title": "The Chladni Plate Challenge to Michael Levin’s Biological Platonism",
+      "title": "Douglas Brash’s Chladni Plate Challenge to Michael Levin’s Biological Platonism",
       "slug": "michael-levin-biological-platonism-chladni-plate-challenge",
       "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/",
       "html_path": "articles/michael-levin-biological-platonism-chladni-plate-challenge/article.html",
-      "last_modified": "2026-11-09T13:46:58",
-      "doi": null
+      "last_modified": "2026-12-10T22:38:45",
+      "doi": null,
+      "git_blob_sha": "6d5fae0f4b2479f244e3a7b0ed52213405f21b78",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levin-biological-platonism-chladni-plate-challenge/article.html",
+      "revision_notes": [
+        "articles/michael-levin-biological-platonism-chladni-plate-challenge/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 218725495,
@@ -55,26 +93,35 @@
       "slug": "what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/",
       "html_path": "articles/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/article.html",
-      "last_modified": "2026-11-09T13:47:00",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:05",
+      "doi": null,
+      "git_blob_sha": "6d81b2e22ad01032fd2cbd26efd472810da6f11b",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/article.html",
+      "revision_notes": []
     },
     {
       "id": 218725183,
-      "title": "No Evidence, No Examples, No Named Errors, No Citations: How Michael Levin’s \"Gut Feeling\" Selective Dismissal of Criticism Shields His \"Physicalism Is False\" Claim From the Objection It Most Needs to Answer",
+      "title": "No Evidence, No Examples, No Named Errors, No Citations: How Michael Levin’s “Gut Feeling” Selective Dismissal of Criticism Shields His “Physicalism Is False” Claim From the Objection It Most Needs to Answer",
       "slug": "michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/",
       "html_path": "articles/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/article.html",
-      "last_modified": "2026-11-09T13:47:03",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:08",
+      "doi": null,
+      "git_blob_sha": "9b138010fc9ed63cc3efee9ad0d4105e4829fc55",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/article.html",
+      "revision_notes": []
     },
     {
       "id": 218725171,
-      "title": "Michael Levin’s Xenobots: Are They Real? Do They Prove That \"Physicalism Is False\"?",
+      "title": "Michael Levin’s Xenobots: Are They Real? Do They Prove That “Physicalism Is False”?",
       "slug": "michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims",
       "canonical_url": "https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/",
       "html_path": "articles/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/article.html",
-      "last_modified": "2026-11-09T13:47:05",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:10",
+      "doi": null,
+      "git_blob_sha": "d6a16d2f77e7d2c189b63e90f62d56e72423f55a",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/article.html",
+      "revision_notes": []
     },
     {
       "id": 218725052,
@@ -82,8 +129,11 @@
       "slug": "matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position",
       "canonical_url": "https://sweetrationalism.com/articles/metaphysics/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/",
       "html_path": "articles/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/article.html",
-      "last_modified": "2026-11-09T13:47:07",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:13",
+      "doi": null,
+      "git_blob_sha": "07397d8100bc1f0207dab3762eda6d4d3e330343",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/article.html",
+      "revision_notes": []
     },
     {
       "id": 218725030,
@@ -91,44 +141,69 @@
       "slug": "the-lion-eats-god-remembers-who-answers-for-the-prey",
       "canonical_url": "https://sweetrationalism.com/articles/theology/the-lion-eats-god-remembers-who-answers-for-the-prey/",
       "html_path": "articles/the-lion-eats-god-remembers-who-answers-for-the-prey/article.html",
-      "last_modified": "2026-11-09T13:47:10",
-      "doi": null
+      "last_modified": "2026-12-10T22:38:47",
+      "doi": null,
+      "git_blob_sha": "6e7bcfc8cbc0563cdc9303e0d7490ec61b0156f5",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/the-lion-eats-god-remembers-who-answers-for-the-prey/article.html",
+      "revision_notes": [
+        "articles/the-lion-eats-god-remembers-who-answers-for-the-prey/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 218725021,
-      "title": "Evolving God Out Of The Gaps: Naturalizing Whitehead's God",
+      "title": "Evolving God Out Of The Gaps: Naturalizing Whitehead’s God",
       "slug": "evolving-god-out-of-the-gaps-naturalizing-whiteheads-god",
       "canonical_url": "https://sweetrationalism.com/articles/methodology/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/",
       "html_path": "articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/article.html",
-      "last_modified": "2026-11-09T13:47:12",
-      "doi": null
+      "last_modified": "2026-12-10T22:38:51",
+      "doi": null,
+      "git_blob_sha": "b0aca83c924ec463d351288cc5729516926ae1e2",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/article.html",
+      "revision_notes": [
+        "articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 1187,
-      "title": "When Matthew Segall's “No Scientific Evidence For Consciousness” Becomes an Unintentional Shield",
+      "title": "When Matthew Segall’s “No Scientific Evidence For Consciousness” Becomes an Unintentional Shield",
       "slug": "when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall",
       "canonical_url": "https://sweetrationalism.com/articles/consciousness/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/",
       "html_path": "articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/article.html",
-      "last_modified": "2026-11-09T13:47:15",
-      "doi": null
+      "last_modified": "2026-12-10T22:39:59",
+      "doi": null,
+      "git_blob_sha": "9223808e9c66bd42f71860d8a7c4a7506c2bfc87",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/article.html",
+      "revision_notes": [
+        "articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 2130,
-      "title": "Why Michael Levin’s Bubble Sort “Revelation” Is Misunderstood Classical Algorithm Theory Meets a God-of-the-Gaps Argument",
+      "title": "Michael Levin’s Bubble Sort “Revelation”: Does Algorithmic Emergence Establish Platonic Ingress?",
       "slug": "why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument",
       "canonical_url": "https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/",
       "html_path": "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
-      "last_modified": "2026-12-08T11:58:15",
-      "doi": null
+      "last_modified": "2026-12-10T22:35:07",
+      "doi": null,
+      "git_blob_sha": "72f8c3fda381deef86fc1de7cd6170ed1819caba",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
+      "revision_notes": [
+        "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 218724937,
-      "title": "David Chalmers’s “Hard Problem of Consciousness” Has a Hard Problem of the Gaps: How His Own Methodology Dissolves Both",
+      "title": "David Chalmers’s Hard Problem of Consciousness: What Survives Its Decomposition?",
       "slug": "david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both",
       "canonical_url": "https://sweetrationalism.com/articles/consciousness/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/",
       "html_path": "articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/article.html",
-      "last_modified": "2026-11-09T13:47:31",
-      "doi": null
+      "last_modified": "2026-12-10T22:40:05",
+      "doi": null,
+      "git_blob_sha": "9ac859507aff0c0ea61be6c55e2b83e55ae46e02",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/article.html",
+      "revision_notes": [
+        "articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 3038,
@@ -136,17 +211,27 @@
       "slug": "michael-levin-science-or-pseudoscience-criticism-index",
       "canonical_url": "https://sweetrationalism.com/articles/biology/michael-levin-science-or-pseudoscience-criticism-index/",
       "html_path": "articles/michael-levin-science-or-pseudoscience-criticism-index/article.html",
-      "last_modified": "2026-12-08T11:58:22",
-      "doi": null
+      "last_modified": "2026-12-10T22:40:10",
+      "doi": null,
+      "git_blob_sha": "ec30a8313e299dd400beb620b41f1006dda62c4b",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levin-science-or-pseudoscience-criticism-index/article.html",
+      "revision_notes": [
+        "articles/michael-levin-science-or-pseudoscience-criticism-index/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 3001,
-      "title": "Religion With A Pipette: Is Michael Levin's 'Ingressing Minds' Pseudoscience? A Scholarly Analysis",
+      "title": "Religion With A Pipette: Is Michael Levin’s ‘Ingressing Minds’ Pseudoscience? A Scholarly Analysis",
       "slug": "religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis",
       "canonical_url": "https://sweetrationalism.com/articles/metaphysics/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/",
       "html_path": "articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/article.html",
-      "last_modified": "2026-11-09T13:47:37",
-      "doi": null
+      "last_modified": "2026-12-10T22:40:16",
+      "doi": null,
+      "git_blob_sha": "4522bc3943315b970bcbd435a3f7a463c86f64ba",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/article.html",
+      "revision_notes": [
+        "articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 2996,
@@ -154,8 +239,14 @@
       "slug": "what-is-provisional-boundary-and-scale-relative-realism",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/",
       "html_path": "articles/what-is-provisional-boundary-and-scale-relative-realism/article.html",
-      "last_modified": "2026-11-09T13:47:39",
-      "doi": null
+      "last_modified": "2026-12-10T22:42:59",
+      "doi": null,
+      "git_blob_sha": "993ec317533c7d03f6c81d3aecd3776be453f5e9",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-is-provisional-boundary-and-scale-relative-realism/article.html",
+      "revision_notes": [
+        "articles/what-is-provisional-boundary-and-scale-relative-realism/revision-notes/2026-12-10-extra.md",
+        "articles/what-is-provisional-boundary-and-scale-relative-realism/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 2979,
@@ -163,17 +254,25 @@
       "slug": "what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/",
       "html_path": "articles/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/article.html",
-      "last_modified": "2026-11-09T13:47:42",
-      "doi": null
+      "last_modified": "2026-12-10T22:40:23",
+      "doi": null,
+      "git_blob_sha": "c676cfe95690fbdee6c3ab0599b1973228ea7590",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/article.html",
+      "revision_notes": [
+        "articles/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 217313939,
-      "title": "Where the Necessity Case for Mathew Segall &amp; Whitehead’s Prehension Fails",
+      "title": "Where the Necessity Case for Matthew Segall & Whitehead’s Prehension Fails",
       "slug": "where-the-necessity-case-for-whiteheads",
       "canonical_url": "https://sweetrationalism.com/articles/metaphysics/where-the-necessity-case-for-whiteheads/",
       "html_path": "articles/where-the-necessity-case-for-whiteheads/article.html",
-      "last_modified": "2026-11-09T13:47:45",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:18",
+      "doi": null,
+      "git_blob_sha": "67607500d5833888de845776003f9af3f99854e8",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/where-the-necessity-case-for-whiteheads/article.html",
+      "revision_notes": []
     },
     {
       "id": 216896469,
@@ -181,8 +280,11 @@
       "slug": "logic-does-not-choose-relevance-does",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/logic-does-not-choose-relevance-does/",
       "html_path": "articles/logic-does-not-choose-relevance-does/article.html",
-      "last_modified": "2026-11-09T13:47:47",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:21",
+      "doi": null,
+      "git_blob_sha": "442996d1bb163da4fa15d0c8362095350ba0a248",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/logic-does-not-choose-relevance-does/article.html",
+      "revision_notes": []
     },
     {
       "id": 216584527,
@@ -190,8 +292,11 @@
       "slug": "what-warrants-the-scope-jump",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/what-warrants-the-scope-jump/",
       "html_path": "articles/what-warrants-the-scope-jump/article.html",
-      "last_modified": "2026-11-09T13:47:50",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:40",
+      "doi": null,
+      "git_blob_sha": "8d01e67f2e4bae08881e36d5c685df1747447333",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-warrants-the-scope-jump/article.html",
+      "revision_notes": []
     },
     {
       "id": 216463497,
@@ -199,8 +304,11 @@
       "slug": "i-just-realized-why-matthew-david",
       "canonical_url": "https://sweetrationalism.com/articles/metaphysics/i-just-realized-why-matthew-david/",
       "html_path": "articles/i-just-realized-why-matthew-david/article.html",
-      "last_modified": "2026-11-09T13:47:53",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:44",
+      "doi": null,
+      "git_blob_sha": "51efe52543729093f442562dc71314cf0823590a",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-just-realized-why-matthew-david/article.html",
+      "revision_notes": []
     },
     {
       "id": 216065189,
@@ -208,8 +316,11 @@
       "slug": "one-nature-does-not-entail-one-feeling",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/one-nature-does-not-entail-one-feeling/",
       "html_path": "articles/one-nature-does-not-entail-one-feeling/article.html",
-      "last_modified": "2026-11-09T13:47:56",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:47",
+      "doi": null,
+      "git_blob_sha": "2a179977a777588858f11de2e9f929ad2433b647",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/one-nature-does-not-entail-one-feeling/article.html",
+      "revision_notes": []
     },
     {
       "id": 215986921,
@@ -217,8 +328,13 @@
       "slug": "synthbiosis-the-machine-did-not-need-to-feel-to-matter",
       "canonical_url": "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/",
       "html_path": "articles/synthbiosis-the-machine-did-not-need-to-feel-to-matter/article.html",
-      "last_modified": "2026-11-09T13:48:07",
-      "doi": null
+      "last_modified": "2026-12-10T22:41:12",
+      "doi": null,
+      "git_blob_sha": "6328a121f3e4223f471b31a87ca05054cfff7278",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/synthbiosis-the-machine-did-not-need-to-feel-to-matter/article.html",
+      "revision_notes": [
+        "articles/synthbiosis-the-machine-did-not-need-to-feel-to-matter/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 215680353,
@@ -226,8 +342,13 @@
       "slug": "matthew-segalls-words-made-flesh",
       "canonical_url": "https://sweetrationalism.com/articles/ontology/matthew-segalls-words-made-flesh/",
       "html_path": "articles/matthew-segalls-words-made-flesh/article.html",
-      "last_modified": "2026-11-09T13:48:10",
-      "doi": null
+      "last_modified": "2026-12-10T22:41:16",
+      "doi": null,
+      "git_blob_sha": "91c397f1985b57d526f404cf3970a173703b2750",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segalls-words-made-flesh/article.html",
+      "revision_notes": [
+        "articles/matthew-segalls-words-made-flesh/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 215566501,
@@ -235,8 +356,11 @@
       "slug": "matthew-segall-issued-an-erratum",
       "canonical_url": "https://sweetrationalism.com/articles/metaphysics/matthew-segall-issued-an-erratum/",
       "html_path": "articles/matthew-segall-issued-an-erratum/article.html",
-      "last_modified": "2026-11-09T13:48:13",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:52",
+      "doi": null,
+      "git_blob_sha": "59df6c3a65b205e6d6cbf5fcf59dc6b0e9bade21",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segall-issued-an-erratum/article.html",
+      "revision_notes": []
     },
     {
       "id": 215059102,
@@ -244,8 +368,11 @@
       "slug": "can-anti-theism-survive-its-own-outsider",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/critical-thinking/can-anti-theism-survive-its-own-outsider/",
       "html_path": "articles/can-anti-theism-survive-its-own-outsider/article.html",
-      "last_modified": "2026-11-09T13:48:15",
-      "doi": null
+      "last_modified": "2026-12-10T22:47:55",
+      "doi": null,
+      "git_blob_sha": "f7ebb09435f0cce1f4dfeaa56ecde82a7e3bd6b4",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/can-anti-theism-survive-its-own-outsider/article.html",
+      "revision_notes": []
     },
     {
       "id": 214297886,
@@ -253,8 +380,13 @@
       "slug": "responding-to-mathew-segalls-audit",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/responding-to-mathew-segalls-audit/",
       "html_path": "articles/responding-to-mathew-segalls-audit/article.html",
-      "last_modified": "2026-11-09T13:48:18",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:19",
+      "doi": null,
+      "git_blob_sha": "f46b289f6737f0ab2ca7147acf59cc5def196571",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/responding-to-mathew-segalls-audit/article.html",
+      "revision_notes": [
+        "articles/responding-to-mathew-segalls-audit/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 214096235,
@@ -262,8 +394,11 @@
       "slug": "process-philosopher-matt-segall-admitted",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/process-philosopher-matt-segall-admitted/",
       "html_path": "articles/process-philosopher-matt-segall-admitted/article.html",
-      "last_modified": "2026-11-09T13:48:24",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:23",
+      "doi": null,
+      "git_blob_sha": "970be1a5fd0add071506132daef8c23974a42e1e",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/process-philosopher-matt-segall-admitted/article.html",
+      "revision_notes": []
     },
     {
       "id": 213793714,
@@ -271,8 +406,11 @@
       "slug": "i-asked-the-process-philosopher-matt",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/i-asked-the-process-philosopher-matt/",
       "html_path": "articles/i-asked-the-process-philosopher-matt/article.html",
-      "last_modified": "2026-11-09T13:48:20",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:26",
+      "doi": null,
+      "git_blob_sha": "67eef37870686f0f36d5da038c40f60f6a1db273",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-asked-the-process-philosopher-matt/article.html",
+      "revision_notes": []
     },
     {
       "id": 213619498,
@@ -280,8 +418,11 @@
       "slug": "process-philosopher-matthew-segall",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/",
       "html_path": "articles/process-philosopher-matthew-segall/article.html",
-      "last_modified": "2026-11-09T13:48:22",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:29",
+      "doi": null,
+      "git_blob_sha": "05444b4e02cd94a949387070a54129962118f8e7",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/process-philosopher-matthew-segall/article.html",
+      "revision_notes": []
     },
     {
       "id": 213351299,
@@ -289,8 +430,11 @@
       "slug": "matthew-segalls-experience-is-not",
       "canonical_url": "https://sweetrationalism.com/articles/epistemology/matthew-segalls-experience-is-not/",
       "html_path": "articles/matthew-segalls-experience-is-not/article.html",
-      "last_modified": "2026-11-09T13:48:27",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:32",
+      "doi": null,
+      "git_blob_sha": "8fd9edf743da74fa40a503e5cefd8cb39879e6e9",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segalls-experience-is-not/article.html",
+      "revision_notes": []
     },
     {
       "id": 213052713,
@@ -298,8 +442,11 @@
       "slug": "i-wanted-erik-svenssons-argument",
       "canonical_url": "https://sweetrationalism.com/articles/philosophy/i-wanted-erik-svenssons-argument/",
       "html_path": "articles/i-wanted-erik-svenssons-argument/article.html",
-      "last_modified": "2026-11-09T13:48:29",
-      "doi": null
+      "last_modified": "2026-12-10T22:49:35",
+      "doi": null,
+      "git_blob_sha": "bff3fbdf1c6763d06d0617cea5960bf769c0f853",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-wanted-erik-svenssons-argument/article.html",
+      "revision_notes": []
     },
     {
       "id": 212911058,
@@ -307,35 +454,81 @@
       "slug": "how-can-reality-tell-our-metaphysics",
       "canonical_url": "https://sweetrationalism.com/articles/methodology/how-can-reality-tell-our-metaphysics/",
       "html_path": "articles/how-can-reality-tell-our-metaphysics/article.html",
-      "last_modified": "2026-11-09T13:48:40",
-      "doi": null
+      "last_modified": "2026-12-10T22:50:05",
+      "doi": null,
+      "git_blob_sha": "2531490c58a832f82964318293b0602274f41f28",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/how-can-reality-tell-our-metaphysics/article.html",
+      "revision_notes": []
     },
     {
       "id": 2734,
-      "title": "Institutional Capture &amp; Diverse Intelligence: How Unfalsifiable Metaphysics Allowed the Discovery Institute to Degenerate Levin's Bioelectricity Research Program",
+      "title": "Institutional Capture & Diverse Intelligence: How Michael Levin’s Bioelectricity Research Can Acquire Unearned Metaphysical Authority",
       "slug": "institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program",
       "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/",
       "html_path": "articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/article.html",
-      "last_modified": "2026-11-09T13:48:42",
-      "doi": null
+      "last_modified": "2026-12-10T22:41:19",
+      "doi": null,
+      "git_blob_sha": "f3cd87a168d14c7c4e4b1857f65ddd02f528cdb8",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/article.html",
+      "revision_notes": [
+        "articles/institutional-capture-diverse-intelligence-how-unfalsifiable-metaphysics-allowed-the-discovery-institute-to-degenerate-a-vital-bioelectricity-research-program/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 2687,
-      "title": "David Chalmers' Own Later Work Dissolves the Hard Problem of Consciousness He Named: The Falsifiable, Peer-Reviewed, Constraint-Based Alternative He Pointed Toward",
+      "title": "David Chalmers’s Hard Problem of Consciousness: An Organizational Alternative and Its Unresolved Identity Hypothesis",
       "slug": "chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward",
       "canonical_url": "https://sweetrationalism.com/articles/consciousness/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/",
       "html_path": "articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/article.html",
-      "last_modified": "2026-11-09T13:48:45",
-      "doi": null
+      "last_modified": "2026-12-10T22:41:23",
+      "doi": null,
+      "git_blob_sha": "4ecd946a2d424cb87743e808c285b6efd452428b",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/article.html",
+      "revision_notes": [
+        "articles/chalmers-own-later-work-dissolves-the-hard-problem-he-named-the-falsifiable-peer-reviewed-alternative-he-pointed-toward/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 2642,
-      "title": "The Paper I Predicted: \"Mind Everywhere\" by Michael Levin & David B. Resnik",
+      "title": "The Paper I Predicted: “Mind Everywhere” by Michael Levin & David B. Resnik",
       "slug": "mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted",
       "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/",
       "html_path": "articles/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/article.html",
-      "last_modified": "2026-11-09T14:11:58",
-      "doi": null
+      "last_modified": "2026-12-10T22:50:10",
+      "doi": null,
+      "git_blob_sha": "1a8a33406bd3b997034b52700409f380172d0fec",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/article.html",
+      "revision_notes": [
+        "articles/mind-everywhere-by-michael-levin-david-b-resnik-the-paper-i-predicted/revision-notes/2026-12-10.md"
+      ]
+    },
+    {
+      "id": 2443,
+      "title": "David Deutsch and Brett Hall: What Would Count Against “Hard to Vary”?",
+      "slug": "the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge",
+      "canonical_url": "https://sweetrationalism.com/articles/philosophy/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/",
+      "html_path": "articles/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/article.html",
+      "last_modified": "2026-12-10T22:43:02",
+      "doi": null,
+      "git_blob_sha": "be719af90a9d46f5909a06e05123896a832250a0",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/article.html",
+      "revision_notes": [
+        "articles/the-structural-problems-in-david-deutschs-framework-and-brett-halls-defense-when-hard-to-vary-becomes-easy-to-dodge/revision-notes/2026-12-10-extra.md"
+      ]
+    },
+    {
+      "id": 2098,
+      "title": "Michael Levin’s Platonic Morphospace: The Ingression Challenge and Its Evidence",
+      "slug": "absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3",
+      "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/",
+      "html_path": "articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/article.html",
+      "last_modified": "2026-12-10T22:52:46",
+      "doi": "10.5281/zenodo.24097599",
+      "git_blob_sha": "729e63f9a8c466e1950ee6110424052ab9116987",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/article.html",
+      "revision_notes": [
+        "articles/absence-is-possibility-space-a-recursive-constraint-falsification-analysis-of-michael-levins-platonic-morphospace-hypothesis-platonic-space-discussion-3/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 892,
@@ -343,17 +536,26 @@
       "slug": "chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms",
       "canonical_url": "https://sweetrationalism.com/articles/biology/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/",
       "html_path": "articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/article.html",
-      "last_modified": "2026-11-09T14:12:00",
-      "doi": null
+      "last_modified": "2026-12-10T22:50:14",
+      "doi": null,
+      "git_blob_sha": "15741605264d458be8f8edc6585c7929861d6f5d",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/article.html",
+      "revision_notes": [
+        "articles/chladni-plate-constraint-framework-alternative-to-platonism-douglas-brash-bioelectric-morphogenesis-attractor-dynamics-vs-platonic-forms/revision-notes/2026-12-10.md"
+      ]
     },
     {
       "id": 827,
-      "title": "Biologist Michael Levin’s \"Response\" to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated",
+      "title": "Biologist Michael Levin’s “Response” to My Criticisms of Biological Platonism: Misrepresentation of My Arguments, Platonic Morphospace, and a Claim That Is Unfalsifiable As Stated",
       "slug": "nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace",
       "canonical_url": "https://sweetrationalism.com/articles/biology/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/",
       "html_path": "articles/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/article.html",
-      "last_modified": "2026-11-09T13:46:27",
-      "doi": null
+      "last_modified": "2026-12-10T22:50:18",
+      "doi": null,
+      "git_blob_sha": "3d0b11ec9b36e9ce0d95cd2a78f8578c5d8555c4",
+      "git_history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/nathan-sweet-michael-levin-misrepresentation-unfalsifiable-platonic-morphospace/article.html",
+      "revision_notes": []
     }
-  ]
+  ],
+  "last_sync_date_local": "2026-12-10"
 }
