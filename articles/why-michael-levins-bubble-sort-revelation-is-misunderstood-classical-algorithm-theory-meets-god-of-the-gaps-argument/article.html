@@ -1,3 +1,7 @@
+<!-- wp:paragraph -->
+<p><strong>Previous versions and revision notes:</strong> <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html">GitHub version history</a> · <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/revision-notes/2026-12-10.md">Detailed corrections and earlier wording</a>.</p>
+<!-- /wp:paragraph -->
+
 <!-- wp:paragraph {"className":"sr-publication-record"} -->
 <p class="sr-publication-record"><small>Research record: <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html">GitHub source and revision history</a> · <a href="https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/">canonical published edition</a> · <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">related: response to Joel Dietz’s 77.6% audit</a> (<a href="https://doi.org/10.5281/zenodo.24151128">DOI</a>)</small></p>
 <!-- /wp:paragraph -->
@@ -359,115 +363,115 @@ https://www.youtube.com/watch?v=IIeyuI4ijkc
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading" id="additional-analysis-november-1-2026-what-the-computational-audits-change">Additional analysis, November 1, 2026: What the computational audits change</h2>
+<h2 class="wp-block-heading" id="additional-analysis-november-1-2026-what-the-computational-audits-change">What the computational audits reveal about Joel Dietz’s argument</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>I have moved the extended computational comparison into <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/blob/v1.0.1/CROSS_AUDIT.md">Rerunning the Bubble-Sort Debate</a>. It links two separately run audits of Joel’s text and mine, with scripts, recorded outputs, claim ledgers and checksums. The <a href="https://doi.org/10.5281/zenodo.23866847">version 1.0.1 archive</a> fixes the release discussed here; the <a href="https://doi.org/10.5281/zenodo.23866304">all-versions DOI</a> follows later releases. <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits">GitHub</a> supplies the working repository and a place to report corrections.</p>
+<p>Additional analysis, November 1, 2026, with subsequent corrections and extensions.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>I commissioned these audits using Claude and Codex. Their agreement is useful evidence to examine, not independent scientific replication or a certificate of correctness. They can share source errors, assumptions and failure modes. A DOI archives a release; a checksum identifies bytes; a proof checks a formal statement. None certifies that a model represents the experiment, a citation supports the claim, or an interpretation follows. I am offering the audit results for critique and correction, not asking readers to treat computational systems as infallible oracles. I remain responsible for what I publish from them.</p>
+<p>I commissioned two computational audits of Joel’s argument and my own, using Claude and Codex. The scripts, source comparisons, recorded results and mathematical checks are available in <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/blob/v1.0.1/CROSS_AUDIT.md">Rerunning the Bubble-Sort Debate</a>, archived as <a href="https://doi.org/10.5281/zenodo.23866847">version 1.0.1</a> (<a href="https://doi.org/10.5281/zenodo.23866304">all versions</a>). The results confirm several of Joel’s findings, strengthen competing mechanistic accounts and expose defects in his verification procedure.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading" id="what-the-sorting-results-would-establish">What the sorting results would establish</h3>
+<h3 class="wp-block-heading" id="what-the-sorting-results-would-establish">What happens when we test the competing mechanisms?</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Both audit reports reproduce the stated deterministic values from my October 31 replay of Joel’s sequential model. Only the Claude audit reports the follow-up runs using the upstream threaded cell policies. That distinction matters: matching sequential ports does not establish swap-for-swap equivalence with operating-system threads. The new reports should be judged at the boundary actually tested.</p>
+<p>Joel was right that global sorting stability cannot account for the observed clustering. I withdrew that explanation on October 13. Both subsequent audits confirm why: long-range exchanges can reverse the ordering of equal-valued records. Rejecting stability does not eliminate other algorithmic mechanisms capable of producing clustering.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>My earlier computations identified evidence of type-dependent ordering within groups of equal-valued cells. The Claude audit tested this result using new inputs and the original threaded implementation published by Zhang, Goldstein and Levin. The result survived.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:table {"hasFixedLayout":false} -->
-<figure class="wp-block-table"><table><thead><tr><th>Reported finding</th><th>What follows if the check holds</th><th>What does not follow</th></tr></thead><tbody><tr><td>Equal-key records reverse in both the sequential model and the threaded runs.</td><td>The complete global-stability explanation remains withdrawn. This supports Joel’s local objection to it.</td><td>My original causal question has been answered, or clustering was denied.</td></tr><tr><td>New two-copy input batches show ordering bias against the within-block randomization reference. At ten copies, reported final aggregation is about 0.690 against a conditional reference mean of about 0.481.</td><td>The narrower account of type-dependent ordering and retained segregation gains support beyond the sequential replay.</td><td>The conditional reference is a complete causal model, tie handling is the unique mechanism, or a scrambled pattern would be actively restored.</td></tr><tr><td>The original-code peak control reaches about 0.604, against about 0.658 for the actual algotypes in the unique-key runs.</td><td>The relevant transient excess is over a comparable peak control, not simply over a fixed chance endpoint.</td><td>Every passive label must peak above chance, or the residual effect disappears.</td></tr><tr><td>The committed code permits passive frozen cells to be displaced; removing the Insertion freeze-reset branch substantially worsens the reported error.</td><td>A wall-based argument does not describe this implementation, while Joel’s specific Insertion-ablation criticism retains support.</td><td>The published immovable-defect condition never existed, or the mapping from each published figure to code has been recovered.</td></tr></tbody></table></figure>
+<figure class="wp-block-table"><table><thead><tr><th>Computational finding</th><th>Significance</th></tr></thead><tbody><tr><td>Equal-key records reverse during sorting</td><td>Confirms the failure of my original global-stability explanation.</td></tr><tr><td>Ordering bias persists on new inputs</td><td>Strengthens a competing account involving type-dependent ordering.</td></tr><tr><td>Final aggregation reaches about 0.690 with ten copies of each value, against a conditional reference mean of about 0.481</td><td>Substantial segregation relative to the specified within-block randomization reference.</td></tr><tr><td>Passive labels peak at about 0.604; actual algotypes peak at about 0.658</td><td>A matched peak control is the relevant comparison for the transient effect.</td></tr></tbody></table></figure>
 <!-- /wp:table -->
 
 <!-- wp:paragraph -->
-<p>The threaded runs were instrumented and stopped after a finite no-swap window. No swap for a second and a half is evidence of observed quiescence, not a proof that movement can never resume. The reported new-input results also remain conditional on the test’s reference distribution. The archive includes null simulations and passive-label controls; one passive-label comparison returned a small p-value. Those diagnostics need assessment together, including sampling uncertainty and the comparisons attempted. I would not turn a finite calibration exercise into a declaration that the test cannot mislead.</p>
+<p>The original researchers themselves proposed differences in algorithmic efficiency as a possible explanation for clustering. Joel’s account of kinematic phase separation develops that mechanistic possibility.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>Peer-reviewed context (added December 10, 2026).</strong> Comparing the algotype peak with a passive-label peak applies a known correction. Kriegeskorte and colleagues (<em>Nature Neuroscience</em>, 2009) showed that using the same noisy data both to select a value and to report it distorts descriptive statistics unless the statistic is independent of the selection. The maximum of a noisy curve is such a selected value, and a label that cannot affect movement gives the matched reference.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>These checks can strengthen a mechanism-level account of formation and retention. They also support parts of Joel’s empirical description. Explaining emergence takes the phenomenon seriously; it does not make it disappear. A mistaken proposed mechanism calls for correction, not an inference that the critic denies higher-level causation. My comparison expressly included higher-level causal organization. Neither its computational success nor its failure settles the independent Platonic contribution.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>Peer-reviewed context (added December 10, 2026).</strong> Physics has documented the same kind of mechanism. Weber, Weber and Frey (<em>Physical Review Letters</em>, 2016) showed that a mixture of equal-sized particles differing only in how much they move separates, with the less mobile species forming a cluster. Stenhammar and colleagues (<em>Physical Review Letters</em>, 2015) found segregation in mixtures of self-propelled and passive particles. These are particle systems in two or more dimensions, not one-dimensional arrays. They show that type-dependent movement is a sufficient kind of cause for demixing, not that it is the cause here.</p>
+<p><a href="https://doi.org/10.1103/PhysRevLett.116.058301">Weber, Weber and Frey (2016)</a> demonstrated segregation among equal-sized particles with different diffusivities. <a href="https://doi.org/10.1103/PhysRevLett.114.018301">Stenhammar and colleagues (2015)</a> investigated segregation among active and passive particles. These findings motivate investigating how differences in movement can produce collective organization in the sorting arrays. Which features of Levin’s results distinguish Platonic ingress from these kinds of organizational and dynamical explanations?</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading" id="what-i-correct-and-what-remains-provisional">What I correct, and what remains provisional</h3>
+<h3 class="wp-block-heading" id="matched-peak-comparison">A statistical problem with the clustering comparison</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>The source-date correction is concrete: I had used the date of a repository snapshot to qualify a file already present in August 2023. I correct that wording above. The identification of which implementation generated each figure remains unresolved. I also narrow the Reynolds example to what the cited Boids work demonstrates: coherent collective motion from local rules, without attributing an unsupported sensitivity result to it.</p>
+<p>For Joel’s balanced eighty-cell array, the expected number of matching neighboring pairs divided by eighty, under random labeling, is 39/80 = 0.4875. The maximum of a changing sequence is a different statistic. In the original-code runs with unique keys, passive labels reached an average peak of approximately 0.604; actual algotypes reached approximately 0.658. The difference is approximately 0.054. Comparing the observed peak directly with 0.4875 overstates the excess relative to the matched peak control.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>The chance benchmark also deserves a sharper statement. Stability is sufficient under the stated randomization, but not necessary: label-independent unstable sorts share the expectation. Departures from that reference are not a stability test by themselves. Equal-key order reversals provide the direct counterexample to my complete old account. The new threaded results, if they survive scrutiny, extend support for the narrower ordering and retention account; they do not rehabilitate global stability.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>My thermodynamic and organizational-closure proposals remain candidate rivals. The sorting tests do not establish them as superior explanations of biological morphogenesis. They would need matched models and evidence of their own. Likewise, the archive’s discussion of Joel’s fish analysis concerns which predictor and comparison earned a reported result; it does not refute the laboratory biology or turn the sorting experiment into a referendum on every part of Levin’s programme. The extended analysis belongs in the linked companion rather than being smuggled into a percentage here.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The audits themselves need corrections where they overreach. For example, an unrestricted claim that every long-range inverted-pair swap lowers the inversion count by an odd number fails with duplicates: \([2,2,1]\to[1,2,2]\) removes two inversions. The odd-number result needs the distinct-key qualification. This counterexample was checked separately in Python and Node.js. Auditing an audit is ordinary quality control, not disloyalty to the machine that wrote it.</p>
+<p><a href="https://doi.org/10.1038/nn.2303">Kriegeskorte and colleagues (2009)</a> examine the related statistical problem of selection on noisy observations. The measured clustering is real; its magnitude and causes require the appropriate comparison.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading" id="four-citation-errors-readers-can-check-directly">Four citation errors readers can check directly</h3>
+<h3 class="wp-block-heading" id="frozen-cell-argument">The frozen-cell argument</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Some findings do not depend on accepting the simulations. In the pinned November 1 public repository text, four reference-list DOIs identify different papers from the works named. The intended works exist; the identifiers and, in places, the surrounding bibliographic details need correcting.</p>
+<p>Joel’s wall-based argument assumes that frozen cells cannot move. The committed implementation permits passive frozen cells to be displaced, so that argument does not describe this implementation. His narrower criticism of the Insertion freeze-reset branch fares better: deleting the branch substantially worsens the reported error in the original threaded code. This identifies a particular computational mechanism worth investigating. The paper examined movable and immovable defects; the code used for each published figure has not been identified.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="fourteen-verified-benchmarks">What happened to the fourteen verified benchmarks?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>All fourteen benchmark records in the <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/sorting-morphogenesis/validate_kymograph_and_paper.py#L264">pinned validator</a> assign <code>"status": "VERIFIED"</code> as fixed text. The program computes simulation values and numerical discrepancies, but those discrepancies do not determine the verification status.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>One delayed-gratification benchmark in the <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv#L10">committed results</a> reports a target of 0.37, a simulation value of 0.496 and a relative discrepancy of 34.11%. It receives the same status as the closer matches.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>What would happen if the simulation were wrong by 900%? An isolated test of the original record-building expression supplied a simulation value ten times its target. It calculated the 900% discrepancy and still returned VERIFIED. The arithmetic worked. The verification verdict did not respond to it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The fourteen labels therefore cannot establish the claim that all fourteen empirical benchmarks replicated. The appropriate tolerance and comparability of the numerical results require their own justification.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="four-citation-errors-readers-can-check-directly">Four incorrect references and two mismatched links</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The pinned November 1 version contains four reference-list DOIs identifying unrelated publications:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:table {"hasFixedLayout":false} -->
-<figure class="wp-block-table"><table><thead><tr><th>Reference as presented</th><th>What its supplied DOI identifies</th><th>DOI for the intended work</th></tr></thead><tbody><tr><td>Claverie and Wainwright’s reef-fish morphospace study</td><td><a href="https://doi.org/10.1111/evo.12502">A study of dominance during salinity shifts in a copepod</a></td><td><a href="https://doi.org/10.1371/journal.pone.0112732">10.1371/journal.pone.0112732</a></td></tr><tr><td>Friedman and colleagues’ marine-fish body-shape study</td><td><a href="https://doi.org/10.1093/sysbio/syz029">Phylogenomic inference of fungal relationships</a></td><td><a href="https://doi.org/10.1098/rspb.2020.1053">10.1098/rspb.2020.1053</a>, published in 2020</td></tr><tr><td>Pietak and Levin’s BETSE paper</td><td><a href="https://doi.org/10.3389/fphys.2016.00178">Kv1.3, mitochondrial ultrastructure and glucose signaling</a></td><td><a href="https://doi.org/10.3389/fbioe.2016.00055">10.3389/fbioe.2016.00055</a></td></tr><tr><td>Pinet and colleagues’ craniofacial-correction paper</td><td><a href="https://doi.org/10.1242/dev.175950">DND1 and germ-cell reprogramming</a></td><td><a href="https://doi.org/10.1242/dev.175893">10.1242/dev.175893</a></td></tr></tbody></table></figure>
+<figure class="wp-block-table"><table><thead><tr><th>Intended research</th><th>What Joel’s DOI identifies</th><th>Correct DOI</th></tr></thead><tbody><tr><td>Claverie and Wainwright’s reef-fish morphospace study</td><td><a href="https://doi.org/10.1111/evo.12502">Copepod dominance during salinity shifts</a></td><td><a href="https://doi.org/10.1371/journal.pone.0112732">10.1371/journal.pone.0112732</a></td></tr><tr><td>Friedman and colleagues’ marine-fish study</td><td><a href="https://doi.org/10.1093/sysbio/syz029">Fungal phylogenomics</a></td><td><a href="https://doi.org/10.1098/rspb.2020.1053">10.1098/rspb.2020.1053</a></td></tr><tr><td>Pietak and Levin’s BETSE paper</td><td><a href="https://doi.org/10.3389/fphys.2016.00178">Kv1.3, mitochondrial ultrastructure and glucose signaling</a></td><td><a href="https://doi.org/10.3389/fbioe.2016.00055">10.3389/fbioe.2016.00055</a></td></tr><tr><td>Pinet and colleagues’ craniofacial-correction study</td><td><a href="https://doi.org/10.1242/dev.175950">DND1 and germ-cell reprogramming</a></td><td><a href="https://doi.org/10.1242/dev.175893">10.1242/dev.175893</a></td></tr></tbody></table></figure>
 <!-- /wp:table -->
 
 <!-- wp:paragraph -->
-<p>One of these is a paper coauthored by Levin himself. The BETSE reference names Pietak and Levin but gives the journal, volume and DOI of Kovach and colleagues’ paper. <a href="https://doi.org/10.3389/fbioe.2016.00055">Pietak and Levin’s actual paper</a> appeared in Frontiers in Bioengineering and Biotechnology, volume 4, article 55, in 2016. Precision matters here: the sorting-paper DOI and the Ingressing Minds DOIs in Joel’s pinned text do identify those works. The error is not that every Levin citation is wrong.</p>
+<p>The <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/blob/v1.0.1/CROSS_AUDIT.md">archived audit</a> also identifies mismatched inline links for Vandenberg (2012) and Pezzulo and Levin (2015), despite their correct identifiers in the reference list. Joel’s <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">claims companion</a> announces a “bigger mistake than the dualists.” Before awarding the critics a place below the dualists, perhaps check that the fish reference is about fish. The mushrooms are innocent.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>There is also an in-text link error in <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md#L182">Claim 6</a>: the label “Pezzulo &amp; Levin 2015” links to <a href="https://doi.org/10.1098/rsif.2015.0772">a different paper on bursting noise in gene expression</a>. The intended work is <a href="https://doi.org/10.1039/c5ib00221d">Re-membering the body</a>. Joel’s reference list gives that DOI correctly, so this is a mismatched inline link, not a missing or nonexistent source.</p>
+<p>Joel, who presented <a href="https://thoughtforms.life/platonic-space-joel-dietz/">Radical Platonism and Radical Empiricism</a> at Levin’s symposium, places my submissions under <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#so-have-we-abandoned-dualism-yes-but-not-the-way-you-think">“AI-generated prose”</a> and describes them as “containing every possible argument one could make against his positions”. Before diagnosing the training data behind my criticism, perhaps check the DOI for the man who hosted your symposium. The Platonic realm can wait; the bibliography is on Earth.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading" id="what-remains-of-the-score">What remains of the 77.6++%?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The computational results confirm several findings while exposing defects in the verification procedure, source trail and evidential accounting. In the fish analysis, the audit identifies a p-value attributed to the wrong predictor, a reversed comparison and failed hypotheses that deserve consideration in the assigned score.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>These are source mismatches, not proof that the intended studies are false. They do show why generated references must be checked against the actual authors, title, methods and findings. A plausible citation string is not a source. A correctly resolved DOI is only the beginning of checking whether the paper supports the sentence.</p>
+<p>My <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/">mathematical companion article</a> examines these problems in detail, including inversion counts and numerical acceptance criteria. Joel can successfully challenge my earlier explanation without establishing his preferred ontology. What did the audit establish about the proposed Platonic cause that could not also have been established in its absence? His own scoring assigns nonphysical ingress zero earned support.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>The <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/sorting-morphogenesis/validate_kymograph_and_paper.py#L264">pinned benchmark validator</a> contains a more consequential defect. All fourteen benchmark records assign <code>"status": "VERIFIED"</code> as fixed text. The script calculates simulation values and percentage discrepancies, but no numerical acceptance test determines that status. The verdict is written into each record before agreement has been assessed.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>This matters in the <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/sorting-morphogenesis/figures/zhang_2025_validation_benchmarks.csv#L10">committed results</a>: the bubble delayed-gratification benchmark reports a target of 0.37, a simulation value of 0.496 and a relative discrepancy of 34.11%, yet receives the same <code>VERIFIED</code> label as the closer matches. That discrepancy does not automatically establish failure. An appropriate comparison would need justified acceptance criteria, uncertainty estimates and comparable conditions. The defect is that this label implements none of those judgments.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>An isolated execution of the first benchmark’s original record-building expression makes the problem explicit: supplying a simulation mean ten times its target produces a calculated error of 900% and still returns <code>VERIFIED</code>. This tests the assignment of the verdict, rather than rerunning the complete simulation. The numerical results remain available for inspection, but the verification label cannot register their failure to agree. An adversarial validator should at least give failure somewhere to go.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>This finding concerns the fourteen-row validator. Other tests and proofs require assessment on their own terms. Compiling a Lean statement establishes that statement under its assumptions; it does not certify every scientific interpretation placed beside it. The fixed labels establish a defect in the claimed verification, while leaving who introduced it, what they understood and why it survived review unresolved.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Joel’s <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_CLAIMS.md">claims companion</a> announces a “bigger mistake than the dualists.” Before awarding the critics a place below the dualists, perhaps check that the fish reference is about fish. The mushrooms are innocent. The substantive issue survives the flourish: two conditions can test consequences of my withdrawn account without becoming two separate numerical predictions I published, and a successful objection to that account cannot stand in for an answer to my corrected argument. Joel’s useful corrections deserve acknowledgment; his rhetoric needs the same scrutiny as mine.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The contrast with his treatment of my submissions is instructive. Joel, who presented <a href="https://thoughtforms.life/platonic-space-joel-dietz/">Radical Platonism and Radical Empiricism</a> at Levin’s symposium, places them under <a href="https://github.com/fractastical/morpholib/blob/35d30f4cfd5397ee1ed769f96494e018603e293d/docs/SUBSTACK_LEVIN_LATENT_SPACE_ARTICLE.md#so-have-we-abandoned-dualism-yes-but-not-the-way-you-think">“AI-generated prose”</a> and describes them as “containing every possible argument one could make against his positions”. Before diagnosing the training data behind my criticism, perhaps check the DOI for the man who hosted your symposium. The Platonic realm can wait; the bibliography is on Earth.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>That irony establishes no explanation of how his errors arose, and it does not discredit using AI. It illustrates why a diagnosis of the critic cannot replace checking the criticism. His references, my references and the audits all face the same obligation: follow the source and establish what it supports.</p>
+<p>The full experimental qualifications, earlier wording and correction record are preserved in <a href="https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/blob/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/revision-notes/2026-12-10.md">the revision history</a>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -1787,202 +1791,3 @@ https://www.youtube.com/watch?v=yIvT2Gf1_A0
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading" id="revision-note-december-10-2026">Revision note, December 10, 2026</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>This revision adds peer-reviewed context. No number, result, conclusion or existing source was changed. Each addition is marked &#8220;Peer-reviewed context (added December 10, 2026)&#8221; in the text.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>&#8220;A rising score does not yet establish a detour&#8221;: Mannila (1985) and Estivill-Castro &amp; Wood (1992), the standard sources treating inversions as a global and runs-based counts as a local measure of disorder; and Mischel, Shoda &amp; Rodriguez (1989), on how delay of gratification is defined in the research that named it.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>The 0.4875 baseline paragraph: one added sentence citing Wald &amp; Wolfowitz (1940) as the source of the runs-count identity, with a check of the authors&#8217; aggregation code.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>&#8220;What the sorting results would establish&#8221;: Kriegeskorte et al. (2009), on selection bias, supporting the passive-label peak control; Weber, Weber &amp; Frey (2016) and Stenhammar et al. (2015), on demixing driven by differences in movement.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>References: a new subsection listing all seven papers with DOIs.</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p>Why: to tie the audit&#8217;s distinction between measures, its chance baseline and its controls to established peer-reviewed literature. None of these papers discusses Zhang, Goldstein and Levin. They support the methods and the interpretation, not the specific results, which still rest on the audit runs.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>It also clarifies wording and adds one primary source, without changing any number, result or conclusion. In “Free compute needs a specified bill,” it adds Levin’s August 2025 and January 2026 symposium comments, in which he describes free compute and uses the sorting-algorithm clustering as his example. It records where my question to Levin began (my October 30, 2025 symposium comment and his November 18 reply about the sorting result); states that my objection has always concerned whether the Platonic inference is shown to be necessary, not whether his empirical programme is testable, and clarifies the October 13 note to match; separates the withdrawn stability mechanism from that objection; clarifies that “physical” in my symposium comments meant physical realization, consistent with my September 29 revision of Thermodynamic Monism; marks the February-derived sections and renames “What Bubble Sort Stability Explains”; and fixes typos and a duplicated sentence fragment.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The GitHub research record and any Zenodo versions archived before December 10, 2026 predate these additions.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading" id="revision-note-november-12-2026">Revision note, November 12, 2026</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>This revision adds a link to <a href="https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/">my response to Joel Dietz’s 77.6++% audit</a> (archived at <a href="https://doi.org/10.5281/zenodo.24151128">10.5281/zenodo.24151128</a>), which checks his headline score, his benchmark validator and his account of my position against the sources. No claim, source or number in this article was changed.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading" id="revision-note-november-1-2026">Revision note, November 1, 2026</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>This revision links the <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits/blob/v1.0.1/CROSS_AUDIT.md">cross-audit article</a>, the <a href="https://doi.org/10.5281/zenodo.23866847">v1.0.1 archive</a> and the <a href="https://github.com/nathansweet-sweetrationalism/levin-sorting-audits">repository for reruns and corrections</a>. The reported results are offered for scrutiny and revision. Two separately run AI audits are not independent scientific replication, and a formal or automated check establishes only what its assumptions and implementation warrant.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>Added the reported upstream-threaded tests, distinguished them from the earlier sequential replay, and explained what their ordering, retention and peak-control results would support if they hold. A finite no-swap window is not proof of permanent stability or active restoration.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Corrected the code-date qualification: the relevant Insertion file was already committed in August 2023. Distinguished movable passive cells in the pinned source from an immovable-defect condition, while retaining uncertainty about the code used for each published figure.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Clarified that the chance benchmark applies to label-independent output permutations, including unstable sorts. The complete stability explanation remains withdrawn; the narrower mechanism remains open to testing.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Documented four DOI mismatches and fourteen preassigned <code>VERIFIED</code> labels that do not depend on numerical agreement. Distinguished calculated simulation results from an unconditional verification verdict. These findings require corrections to the source trail and validation claims; they establish neither invalid biology nor deliberate deception.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Narrowed the Boids claim, kept thermodynamic and organizational-closure alternatives provisional, and corrected an overbroad odd-decrement claim in the audit discussion: duplicate keys permit even inversion reductions in long-range swaps.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Added an analysis of AI-based criticism, source-grounded computational workflows and the scope of the cited studies, with direct quotations from Levin and Dietz. Explained how correction develops my methodology and why I began documenting the exchanges publicly. Neither suspected AI authorship nor agreement among auditors settles validity; attribution errors can be assessed without inferring intent.</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p>These revisions leave the main causal objection independent of any preferred mechanism’s success. They specify what would require further correction rather than treating the archive, its software or its conclusions as infallible.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading" id="revision-note-october-31-2026">Revision note, October 31, 2026</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>This revision adds the analysis above and corrects earlier passages where it changes the argument:</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>The complete stability explanation remains withdrawn. I now retain a narrower, checked role for tie handling in persistence, and correct the old inference from strict comparisons to global stability.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>I accept the conditional basis of Joel’s chance endpoint benchmark and the exploratory evidence for two-copy ordering bias. His reconstructed benchmark is distinguished from a numerical prediction I actually stated, and the October 13 correction is distinguished from his later October 25 invitation.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>I identify related attribution problems in the working draft Joel sent me and link the fuller Levin exchange. The reductionism comparison is separated from the narrower objection to the “36,000 words” framing; I do not allege a false count, a single-email claim, or deliberate deception.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>The new argument separates the sorting task from implemented dynamics, shared computation from measured physical cost, and a temporary score decline from independently demonstrated obstacle-sensitive behavior. The public-code defect check is scoped to the inspected version.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>The headline and introduction acknowledge the real finding; the implementation section no longer implies an established compiler explanation. The intelligent-design comparison no longer attributes an unconditional necessity argument to Levin. The conclusion distinguishes failure to establish a Platonic source from proof that none exists.</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p>These changes strengthen the challenge to additional causal credit while granting legitimate novelty and higher-level explanation. They do not establish a final ontology.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading" id="revision-note">Revision note, October 13, 2026</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>My late September and early October audit of earlier articles exposed errors and explanatory overreach that required these corrections:</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li>Distinguished algotype clustering from duplicate-key stability and withdrew my claim that stability explained the findings.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Acknowledged the modified architecture and potentially novel results; familiar emergence principles do not explain particular clustering curves.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Corrected Landauer accounting and unsupported compiler, hardware, and thermodynamic explanations.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Corrected my characterization of Levin’s explanations (he does define clustering) and noted the abandonment conditions his later paper gives for his research programme. My objection concerns the untested inference to a Platonic cause, not the programme’s testability.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Revised quotations, references, personal accusations, and the discussion of intelligent design.</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p>The broader reassessment motivating these corrections is explained in <em><a href="https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/">What Is Thermodynamic Monism? Auditing My Own Framework</a></em> (<strong>September 29, 2026</strong>) and <em><a href="https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/">What Is Provisional, Boundary- and Scale-Relative Realism?</a></em> (<strong>October 1, 2026</strong>).</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The audit required applying my own evidential standards consistently: physical constraints and familiar mechanisms cannot receive credit for an explanation I had not demonstrated. My remaining criticism concerns whether the evidence distinguishes an independent Platonic causal contribution.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>The original text of my February article and fuller correction notice are preserved here.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Revision notes — December 10, 2026</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong>1. Previous wording:</strong> The Thermodynamic Reality Still Applies<br><strong>Revised wording:</strong> What Thermodynamic Accounting Can Establish<br><strong>Reason:</strong> Clarifies the target without asserting a universal per-operation energy cost.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>2. Previous wording:</strong> Here’s what actually constrains and shapes algorithmic behavior, without establishing an independent Platonic supplier:<br><strong>Revised wording:</strong> Which properties of the implemented dynamics and physical realization contribute to the observed behavior, and what would distinguish their contributions from an additional Platonic cause?<br><strong>Reason:</strong> Separates candidate explanations from demonstrated mechanism.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>3. Previous wording:</strong> Implementation details: The programming language, compiler optimization level, processor architecture, memory hierarchy, and operating system scheduler all affect observable behavior. None of these are “mysterious.” All are documented.<br><strong>Revised wording:</strong> Implementation details: execution timing and concurrent state-transition order can depend on the runtime and scheduler. Their contribution to the measured clustering must be tested in the actual implementation. The possibility of such effects is not evidence that any one of them produced the result.<br><strong>Reason:</strong> Removes untested compiler and hardware explanations; retains the implementation question.</p>
-<!-- /wp:paragraph -->
-
-
-<!-- wp:heading -->
-<h2 class="wp-block-heading">Revision notes — December 10, 2026 (continued)</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p><strong>1. Previous wording:</strong> Why Michael Levin’s Bubble Sort “Revelation” Is Misunderstood Classical Algorithm Theory Meets a God-of-the-Gaps Argument<br><strong>Revised wording:</strong> Michael Levin’s Bubble Sort “Revelation”: Does Algorithmic Emergence Establish Platonic Ingress?<br><strong>Reason:</strong> Removes the implication that the withdrawn stability explanation settled the issue; retains the question of Platonic causal inference.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>2. Previous wording:</strong> Treating surprise as proof of an independent source is a category error wrapped in breathless mysticism and sold as profundity, and<br><strong>Revised wording:</strong> Treating surprise as evidence sufficient to identify an independent source confuses an unanticipated result with evidence for a particular causal mechanism, and<br><strong>Reason:</strong> Preserves the inferential criticism without attributing a rhetorical intention.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>3. Previous wording:</strong> The Commentariat Sees Through It<br><strong>Revised wording:</strong> Public Commentary and Its Evidential Limits<br><strong>Reason:</strong> Comments raise questions but do not independently establish explanations.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>4. Previous wording:</strong> _yoast_wpseo_title: Michael Levin's Bubble Sort 'Revelation' Misunderstood<br><strong>Revised wording:</strong> _yoast_wpseo_title: Michael Levin’s Bubble Sort: Does It Establish Platonic Ingress?<br><strong>Reason:</strong> Propagates the corrected evidential scope to public search and sharing metadata.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong>5. Previous wording:</strong> _yoast_wpseo_metadesc: Michael Levin's bubble sort result is classical algorithm theory, not a revelation, and the Discovery Institute saw a God-of-the-gaps opening in it.<br><strong>Revised wording:</strong> _yoast_wpseo_metadesc: The clustering is real. What distinguishes an independent Platonic contribution from the implemented sorting dynamics? A corrected, computationally grounded analysis.<br><strong>Reason:</strong> Propagates the corrected evidential scope to public search and sharing metadata.</p>
-<!-- /wp:paragraph -->
