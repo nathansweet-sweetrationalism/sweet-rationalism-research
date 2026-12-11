@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 218724937,
-  "title": "David Chalmers\u2019s \u201cHard Problem of Consciousness\u201d Has a Hard Problem of the Gaps: How His Own Methodology Dissolves Both",
+  "title": "David Chalmers’s “Hard Problem of Consciousness” Has a Hard Problem of the Gaps: How His Own Methodology Dissolves Both",
   "slug": "david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/consciousness/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/article.html",
   "original_publication_date": "2026-10-07T10:20:27",
-  "last_wordpress_modified": "2026-11-09T15:47:54",
+  "last_wordpress_modified": "2026-12-10T22:40:05",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,20 @@
     "Philosophy of Science",
     "Physicalism",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "David Chalmers’s Hard Problem of Consciousness: What Survives Its Decomposition?",
+    "canonical_url": "https://sweetrationalism.com/articles/consciousness/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/",
+    "modified_local": "2026-12-10T22:40:05",
+    "git_blob_sha": "9ac859507aff0c0ea61be6c55e2b83e55ae46e02",
+    "html_path": "articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/article.html",
+    "revision_note_paths": [
+      "articles/david-chalmerss-hard-problem-of-consciousness-has-a-hard-problem-of-the-gaps-how-his-own-methodology-dissolves-both/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/article.html",
   "original_publication_date": "2026-10-17T16:43:06",
-  "last_wordpress_modified": "2026-11-09T15:47:49",
+  "last_wordpress_modified": "2026-12-10T22:38:51",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -25,5 +25,20 @@
     "Physicalism",
     "Process philosophy",
     "Theodicy"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Evolving God Out Of The Gaps: Naturalizing Whitehead’s God",
+    "canonical_url": "https://sweetrationalism.com/articles/methodology/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/",
+    "modified_local": "2026-12-10T22:38:51",
+    "git_blob_sha": "b0aca83c924ec463d351288cc5729516926ae1e2",
+    "html_path": "articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/article.html",
+    "revision_note_paths": [
+      "articles/evolving-god-out-of-the-gaps-naturalizing-whiteheads-god/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

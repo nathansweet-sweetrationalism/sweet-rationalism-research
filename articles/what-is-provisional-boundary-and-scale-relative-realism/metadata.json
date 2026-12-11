@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/what-is-provisional-boundary-and-scale-relative-realism/article.html",
   "original_publication_date": "2026-10-01T21:14:29",
-  "last_wordpress_modified": "2026-11-11T03:51:58",
+  "last_wordpress_modified": "2026-12-10T22:42:59",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -25,6 +25,21 @@
     "Scientific Realism",
     "Thermodynamic Monism"
   ],
-  "last_archive_sync_date": "2026-11-11",
-  "last_audit_note": "2026-11-11: distinguished withdrawn universal explanatory priority from retained target-specific explanatory economy; dated revision note added."
+  "last_archive_sync_date": "2026-12-10",
+  "last_audit_note": "2026-11-11: distinguished withdrawn universal explanatory priority from retained target-specific explanatory economy; dated revision note added.",
+  "current_web_edition": {
+    "title": "What Is Provisional, Boundary- and Scale-Relative Realism?",
+    "canonical_url": "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/",
+    "modified_local": "2026-12-10T22:42:59",
+    "git_blob_sha": "993ec317533c7d03f6c81d3aecd3776be453f5e9",
+    "html_path": "articles/what-is-provisional-boundary-and-scale-relative-realism/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-is-provisional-boundary-and-scale-relative-realism/article.html",
+    "revision_note_paths": [
+      "articles/what-is-provisional-boundary-and-scale-relative-realism/revision-notes/2026-12-10-extra.md",
+      "articles/what-is-provisional-boundary-and-scale-relative-realism/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

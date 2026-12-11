@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 217313939,
-  "title": "Where the Necessity Case for Matthew Segall & Whitehead\u2019s Prehension Fails",
+  "title": "Where the Necessity Case for Matthew Segall & Whitehead’s Prehension Fails",
   "slug": "where-the-necessity-case-for-whiteheads",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/metaphysics/where-the-necessity-case-for-whiteheads/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/where-the-necessity-case-for-whiteheads/article.html",
   "original_publication_date": "2026-09-25T18:00:12",
-  "last_wordpress_modified": "2026-11-09T15:54:18",
+  "last_wordpress_modified": "2026-12-10T22:47:18",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Where the Necessity Case for Matthew Segall & Whitehead’s Prehension Fails",
+    "canonical_url": "https://sweetrationalism.com/articles/metaphysics/where-the-necessity-case-for-whiteheads/",
+    "modified_local": "2026-12-10T22:47:18",
+    "git_blob_sha": "67607500d5833888de845776003f9af3f99854e8",
+    "html_path": "articles/where-the-necessity-case-for-whiteheads/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/where-the-necessity-case-for-whiteheads/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

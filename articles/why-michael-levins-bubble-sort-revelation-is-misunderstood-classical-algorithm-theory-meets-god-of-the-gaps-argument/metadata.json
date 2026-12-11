@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
   "original_publication_date": "2026-10-13T07:57:29",
-  "last_wordpress_modified": "2026-12-08T11:58:15",
+  "last_wordpress_modified": "2026-12-10T22:35:07",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -34,5 +34,20 @@
     "scope": "Additive links to two published follow-up articles; no older DOI deposit edited",
     "exact_snapshot": "article.html",
     "prior_repository_head": "a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf"
-  }
+  },
+  "current_web_edition": {
+    "title": "Michael Levin’s Bubble Sort “Revelation”: Does Algorithmic Emergence Establish Platonic Ingress?",
+    "canonical_url": "https://sweetrationalism.com/articles/physics/computer-science/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/",
+    "modified_local": "2026-12-10T22:35:07",
+    "git_blob_sha": "72f8c3fda381deef86fc1de7cd6170ed1819caba",
+    "html_path": "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/article.html",
+    "revision_note_paths": [
+      "articles/why-michael-levins-bubble-sort-revelation-is-misunderstood-classical-algorithm-theory-meets-god-of-the-gaps-argument/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/article.html",
   "original_publication_date": "2026-10-03T23:10:39",
-  "last_wordpress_modified": "2026-11-09T15:44:46",
+  "last_wordpress_modified": "2026-12-10T22:40:16",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,20 @@
     "Philosophy of Religion",
     "Philosophy of Science",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Religion With A Pipette: Is Michael Levin’s ‘Ingressing Minds’ Pseudoscience? A Scholarly Analysis",
+    "canonical_url": "https://sweetrationalism.com/articles/metaphysics/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/",
+    "modified_local": "2026-12-10T22:40:16",
+    "git_blob_sha": "4522bc3943315b970bcbd435a3f7a463c86f64ba",
+    "html_path": "articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/article.html",
+    "revision_note_paths": [
+      "articles/religion-with-a-pipette-is-michael-levins-ingressing-minds-pseudoscience-a-scholarly-analysis/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

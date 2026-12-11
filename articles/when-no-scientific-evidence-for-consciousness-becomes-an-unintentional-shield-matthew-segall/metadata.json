@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 1187,
-  "title": "When Matthew Segall's \u201cNo Scientific Evidence For Consciousness\u201d Becomes an Unintentional Shield",
+  "title": "When Matthew Segall's “No Scientific Evidence For Consciousness” Becomes an Unintentional Shield",
   "slug": "when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/consciousness/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/article.html",
   "original_publication_date": "2026-10-14T15:25:00",
-  "last_wordpress_modified": "2026-11-09T15:54:17",
+  "last_wordpress_modified": "2026-12-10T22:39:59",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,20 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "When Matthew Segall’s “No Scientific Evidence For Consciousness” Becomes an Unintentional Shield",
+    "canonical_url": "https://sweetrationalism.com/articles/consciousness/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/",
+    "modified_local": "2026-12-10T22:39:59",
+    "git_blob_sha": "9223808e9c66bd42f71860d8a7c4a7506c2bfc87",
+    "html_path": "articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/article.html",
+    "revision_note_paths": [
+      "articles/when-no-scientific-evidence-for-consciousness-becomes-an-unintentional-shield-matthew-segall/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

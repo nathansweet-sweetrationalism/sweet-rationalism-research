@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 216896469,
-  "title": "Logic Does Not Choose Relevance. Does Feeling? Not Alone. My Response to Matthew David Segall\u2019s \u201cWhitehead\u2019s Adventure in Rationality\u201d",
+  "title": "Logic Does Not Choose Relevance. Does Feeling? Not Alone. My Response to Matthew David Segall’s “Whitehead’s Adventure in Rationality”",
   "slug": "logic-does-not-choose-relevance-does",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/epistemology/logic-does-not-choose-relevance-does/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/logic-does-not-choose-relevance-does/article.html",
   "original_publication_date": "2026-09-22T13:25:04",
-  "last_wordpress_modified": "2026-11-09T15:45:30",
+  "last_wordpress_modified": "2026-12-10T22:47:21",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Logic Does Not Choose Relevance. Does Feeling? Not Alone. My Response to Matthew David Segall’s “Whitehead’s Adventure in Rationality”",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/logic-does-not-choose-relevance-does/",
+    "modified_local": "2026-12-10T22:47:21",
+    "git_blob_sha": "442996d1bb163da4fa15d0c8362095350ba0a248",
+    "html_path": "articles/logic-does-not-choose-relevance-does/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/logic-does-not-choose-relevance-does/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }
