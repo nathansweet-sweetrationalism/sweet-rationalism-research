@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 218725183,
-  "title": "No Evidence, No Examples, No Named Errors, No Citations: How Michael Levin\u2019s \"Gut Feeling\" Selective Dismissal of Criticism Shields His \"Physicalism Is False\" Claim From the Objection It Most Needs to Answer",
+  "title": "No Evidence, No Examples, No Named Errors, No Citations: How Michael Levin’s \"Gut Feeling\" Selective Dismissal of Criticism Shields His \"Physicalism Is False\" Claim From the Objection It Most Needs to Answer",
   "slug": "michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/article.html",
   "original_publication_date": "2026-11-03T18:00:09",
-  "last_wordpress_modified": "2026-11-09T15:45:57",
+  "last_wordpress_modified": "2026-12-10T22:47:08",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,18 @@
     "Philosophy of Science",
     "Physicalism",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "No Evidence, No Examples, No Named Errors, No Citations: How Michael Levin’s “Gut Feeling” Selective Dismissal of Criticism Shields His “Physicalism Is False” Claim From the Objection It Most Needs to Answer",
+    "canonical_url": "https://sweetrationalism.com/articles/ontology/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/",
+    "modified_local": "2026-12-10T22:47:08",
+    "git_blob_sha": "9b138010fc9ed63cc3efee9ad0d4105e4829fc55",
+    "html_path": "articles/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levin-nathan-sweet-gut-feeling-dismissal-shield-physicalism-is-false-claim/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

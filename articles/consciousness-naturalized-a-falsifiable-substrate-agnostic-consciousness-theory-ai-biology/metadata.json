@@ -46,5 +46,22 @@
     "Physicalism",
     "Scientific Realism",
     "Thermodynamic Monism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Consciousness Naturalized: Testing a Substrate-Agnostic Theory of Consciousness",
+    "canonical_url": "https://sweetrationalism.com/articles/consciousness/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/",
+    "modified_local": "2026-12-10T22:42:56",
+    "git_blob_sha": "56cdd25764c20fc295a3f5ed25cfe28fed0b4d6d",
+    "html_path": "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/article.html",
+    "revision_note_paths": [
+      "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/revision-notes/2026-12-10-extra.md",
+      "articles/consciousness-naturalized-a-falsifiable-substrate-agnostic-consciousness-theory-ai-biology/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_wordpress_modified": "2026-12-10T22:42:56",
+  "last_archive_sync_date": "2026-12-10"
 }

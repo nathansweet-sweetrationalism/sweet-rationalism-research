@@ -67,5 +67,19 @@
     "scope": "Additive links to two published follow-up articles; no older DOI deposit edited",
     "exact_snapshot": "article.html",
     "prior_repository_head": "a232c4ee4e67e4abd4f727ae5d434d04fd16b8bf"
-  }
+  },
+  "current_web_edition": {
+    "title": "Responding to Joel Dietz’s Misleading “77.6++%” Defense of Michael Levin’s Biological Causal Platonism and His Demonstrable Misrepresentations of My Actual Argument",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/joel-dietz-audit-nathan-sweet-bubble-sort-response/",
+    "modified_local": "2026-12-10T22:36:18",
+    "git_blob_sha": "e02f638cc5c4418276c67cf385c0c683933dfa2c",
+    "html_path": "articles/joel-dietz-audit-nathan-sweet-bubble-sort-response/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/joel-dietz-audit-nathan-sweet-bubble-sort-response/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_wordpress_modified": "2026-12-10T22:36:18",
+  "last_archive_sync_date": "2026-12-10"
 }

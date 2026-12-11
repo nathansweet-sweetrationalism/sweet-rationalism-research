@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/michael-levin-biological-platonism-chladni-plate-challenge/article.html",
   "original_publication_date": "2026-11-09T00:01:00",
-  "last_wordpress_modified": "2026-11-11T03:37:13",
+  "last_wordpress_modified": "2026-12-10T22:38:45",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -26,6 +26,20 @@
     "Michael Levin",
     "Planarian regeneration"
   ],
-  "last_archive_sync_date": "2026-11-11",
-  "last_audit_note": "2026-11-11: clarified the burden of an added Platonic cause without implying Brash owes a completed universal model; mirrored current canonical HTML after reconciling preexisting GitHub drift."
+  "last_archive_sync_date": "2026-12-10",
+  "last_audit_note": "2026-11-11: clarified the burden of an added Platonic cause without implying Brash owes a completed universal model; mirrored current canonical HTML after reconciling preexisting GitHub drift.",
+  "current_web_edition": {
+    "title": "Douglas Brash’s Chladni Plate Challenge to Michael Levin’s Biological Platonism",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/bioelectricity-morphogenesis/michael-levin-biological-platonism-chladni-plate-challenge/",
+    "modified_local": "2026-12-10T22:38:45",
+    "git_blob_sha": "6d5fae0f4b2479f244e3a7b0ed52213405f21b78",
+    "html_path": "articles/michael-levin-biological-platonism-chladni-plate-challenge/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levin-biological-platonism-chladni-plate-challenge/article.html",
+    "revision_note_paths": [
+      "articles/michael-levin-biological-platonism-chladni-plate-challenge/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

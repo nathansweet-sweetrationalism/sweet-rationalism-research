@@ -39,5 +39,21 @@
   "administrative_sync": {
     "date": "2026-12-08",
     "scope": "citation and navigation metadata only; no version increment; original DOI archive preserved"
-  }
+  },
+  "current_web_edition": {
+    "title": "When Joel Dietz’s Mathematics Contradicts the Audit: Six Executable Tests of His Defense of Michael Levin’s Biological Causal Platonism",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/joel-dietz-mathematical-audit-executable-tests-consolidated/",
+    "modified_local": "2026-12-10T22:42:53",
+    "git_blob_sha": "72555f2d83fcc36f56a1648d0afd832216336386",
+    "html_path": "articles/joel-dietz-mathematical-audit-executable-tests-consolidated/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/joel-dietz-mathematical-audit-executable-tests-consolidated/article.html",
+    "revision_note_paths": [
+      "articles/joel-dietz-mathematical-audit-executable-tests-consolidated/revision-notes/2026-12-10-extra.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_wordpress_modified": "2026-12-10T22:42:53",
+  "last_archive_sync_date": "2026-12-10"
 }

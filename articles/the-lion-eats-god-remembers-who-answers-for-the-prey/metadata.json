@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/the-lion-eats-god-remembers-who-answers-for-the-prey/article.html",
   "original_publication_date": "2026-10-19T10:21:04",
-  "last_wordpress_modified": "2026-11-09T15:54:15",
+  "last_wordpress_modified": "2026-12-10T22:38:47",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,20 @@
     "Process philosophy",
     "Scholarly criticism",
     "Theodicy"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "The Lion Eats. God Remembers. Who Answers for the Prey?",
+    "canonical_url": "https://sweetrationalism.com/articles/theology/the-lion-eats-god-remembers-who-answers-for-the-prey/",
+    "modified_local": "2026-12-10T22:38:47",
+    "git_blob_sha": "6e7bcfc8cbc0563cdc9303e0d7490ec61b0156f5",
+    "html_path": "articles/the-lion-eats-god-remembers-who-answers-for-the-prey/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/the-lion-eats-god-remembers-who-answers-for-the-prey/article.html",
+    "revision_note_paths": [
+      "articles/the-lion-eats-god-remembers-who-answers-for-the-prey/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

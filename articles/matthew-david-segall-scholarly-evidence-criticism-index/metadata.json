@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/matthew-david-segall-scholarly-evidence-criticism-index/article.html",
   "original_publication_date": "2026-11-09T13:44:24",
-  "last_wordpress_modified": "2026-11-09T15:54:11",
+  "last_wordpress_modified": "2026-12-10T22:38:42",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -45,5 +45,20 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Process Philosopher Matthew David Segall: Evidence and Scholarly Criticism Index",
+    "canonical_url": "https://sweetrationalism.com/articles/theology/matthew-david-segall-scholarly-evidence-criticism-index/",
+    "modified_local": "2026-12-10T22:38:42",
+    "git_blob_sha": "88cab8ef70802266c6030529fbda726b54a8f199",
+    "html_path": "articles/matthew-david-segall-scholarly-evidence-criticism-index/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-david-segall-scholarly-evidence-criticism-index/article.html",
+    "revision_note_paths": [
+      "articles/matthew-david-segall-scholarly-evidence-criticism-index/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

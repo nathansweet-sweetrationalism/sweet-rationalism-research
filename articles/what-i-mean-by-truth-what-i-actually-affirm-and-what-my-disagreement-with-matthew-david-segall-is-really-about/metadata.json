@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/article.html",
   "original_publication_date": "2026-11-08T11:49:44",
-  "last_wordpress_modified": "2026-11-09T15:54:14",
+  "last_wordpress_modified": "2026-12-10T22:47:05",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,18 @@
     "Process philosophy",
     "Scholarly criticism",
     "Scientific Realism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "What Is Truth? What I Actually Affirm, and What My Disagreement with Matthew David Segall Is Really About",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/",
+    "modified_local": "2026-12-10T22:47:05",
+    "git_blob_sha": "6d81b2e22ad01032fd2cbd26efd472810da6f11b",
+    "html_path": "articles/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/what-i-mean-by-truth-what-i-actually-affirm-and-what-my-disagreement-with-matthew-david-segall-is-really-about/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

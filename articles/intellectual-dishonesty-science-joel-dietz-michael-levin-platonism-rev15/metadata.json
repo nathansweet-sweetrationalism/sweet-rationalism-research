@@ -39,5 +39,21 @@
   "administrative_sync": {
     "date": "2026-12-08",
     "scope": "citation and navigation metadata only; no version increment; original DOI archive preserved"
-  }
+  },
+  "current_web_edition": {
+    "title": "How to Identify Intellectual Dishonesty in Science: Joel Dietz’s Audit of Michael Levin’s Platonism",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/",
+    "modified_local": "2026-12-10T22:36:13",
+    "git_blob_sha": "daccb171ad69eb1aeff4120432f247a363248e62",
+    "html_path": "articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/article.html",
+    "revision_note_paths": [
+      "articles/intellectual-dishonesty-science-joel-dietz-michael-levin-platonism-rev15/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_wordpress_modified": "2026-12-10T22:36:13",
+  "last_archive_sync_date": "2026-12-10"
 }

@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 218725171,
-  "title": "Michael Levin\u2019s Xenobots: Are They Real? Do They Prove That \"Physicalism Is False\"?",
+  "title": "Michael Levin’s Xenobots: Are They Real? Do They Prove That \"Physicalism Is False\"?",
   "slug": "michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/article.html",
   "original_publication_date": "2026-10-24T11:30:00",
-  "last_wordpress_modified": "2026-11-09T15:45:55",
+  "last_wordpress_modified": "2026-12-10T22:47:10",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -25,5 +25,18 @@
     "Physicalism",
     "Scholarly criticism",
     "xenobots"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Michael Levin’s Xenobots: Are They Real? Do They Prove That “Physicalism Is False”?",
+    "canonical_url": "https://sweetrationalism.com/articles/biology/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/",
+    "modified_local": "2026-12-10T22:47:10",
+    "git_blob_sha": "d6a16d2f77e7d2c189b63e90f62d56e72423f55a",
+    "html_path": "articles/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/michael-levins-xenobots-are-they-real-do-they-prove-physicalism-false-as-he-claims/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 218725052,
-  "title": "Matthew Segall on Whitehead: What Does Segall\u2019s God Interpretation Actually Add?",
+  "title": "Matthew Segall on Whitehead: What Does Segall’s God Interpretation Actually Add?",
   "slug": "matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/metaphysics/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/article.html",
   "original_publication_date": "2026-10-22T20:08:08",
-  "last_wordpress_modified": "2026-11-09T15:45:41",
+  "last_wordpress_modified": "2026-12-10T22:47:13",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,18 @@
     "Process philosophy",
     "Scholarly criticism",
     "Theodicy"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Matthew Segall on Whitehead: What Does Segall’s God Interpretation Actually Add?",
+    "canonical_url": "https://sweetrationalism.com/articles/metaphysics/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/",
+    "modified_local": "2026-12-10T22:47:13",
+    "git_blob_sha": "07397d8100bc1f0207dab3762eda6d4d3e330343",
+    "html_path": "articles/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-david-segall-on-whitehead-how-alleged-errors-transform-into-clarifying-his-position/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }
