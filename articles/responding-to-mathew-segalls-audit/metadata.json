@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/responding-to-mathew-segalls-audit/article.html",
   "original_publication_date": "2026-09-05T15:19:10",
-  "last_wordpress_modified": "2026-11-11T03:54:17",
+  "last_wordpress_modified": "2026-12-10T22:49:19",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,6 +24,20 @@
     "Process philosophy",
     "Scholarly criticism"
   ],
-  "last_archive_sync_date": "2026-11-11",
-  "last_audit_note": "2026-11-11: dated revision note clarifies historical Landauer shorthand in preserved dialogue without altering quoted exchange or demanding a fixed cost for each distinction."
+  "last_archive_sync_date": "2026-12-10",
+  "last_audit_note": "2026-11-11: dated revision note clarifies historical Landauer shorthand in preserved dialogue without altering quoted exchange or demanding a fixed cost for each distinction.",
+  "current_web_edition": {
+    "title": "Responding to Matthew Segall’s “Audit”: An Audit of the Audit of the Audits (LOL, ok, maybe this is getting a bit off the rails now🤣)",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/responding-to-mathew-segalls-audit/",
+    "modified_local": "2026-12-10T22:49:19",
+    "git_blob_sha": "f46b289f6737f0ab2ca7147acf59cc5def196571",
+    "html_path": "articles/responding-to-mathew-segalls-audit/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/responding-to-mathew-segalls-audit/article.html",
+    "revision_note_paths": [
+      "articles/responding-to-mathew-segalls-audit/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  }
 }

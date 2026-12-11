@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/i-just-realized-why-matthew-david/article.html",
   "original_publication_date": "2026-09-19T16:13:10",
-  "last_wordpress_modified": "2026-11-09T15:45:37",
+  "last_wordpress_modified": "2026-12-10T22:47:44",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Why Matthew David Segall Kept Answering Me Without Answering My Actual Argument",
+    "canonical_url": "https://sweetrationalism.com/articles/metaphysics/i-just-realized-why-matthew-david/",
+    "modified_local": "2026-12-10T22:47:44",
+    "git_blob_sha": "51efe52543729093f442562dc71314cf0823590a",
+    "html_path": "articles/i-just-realized-why-matthew-david/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-just-realized-why-matthew-david/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

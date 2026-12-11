@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/matthew-segall-issued-an-erratum/article.html",
   "original_publication_date": "2026-09-14T01:39:20",
-  "last_wordpress_modified": "2026-11-09T15:44:55",
+  "last_wordpress_modified": "2026-12-10T22:47:52",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Matthew Segall Granted My Request for Erratum. The Straw Man Came Back Wearing a Presupposition.",
+    "canonical_url": "https://sweetrationalism.com/articles/metaphysics/matthew-segall-issued-an-erratum/",
+    "modified_local": "2026-12-10T22:47:52",
+    "git_blob_sha": "59df6c3a65b205e6d6cbf5fcf59dc6b0e9bade21",
+    "html_path": "articles/matthew-segall-issued-an-erratum/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segall-issued-an-erratum/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

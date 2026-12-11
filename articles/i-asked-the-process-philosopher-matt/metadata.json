@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/i-asked-the-process-philosopher-matt/article.html",
   "original_publication_date": "2026-09-02T02:00:47",
-  "last_wordpress_modified": "2026-11-09T15:44:54",
+  "last_wordpress_modified": "2026-12-10T22:49:26",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -21,5 +21,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "I Asked The Process Philosopher Matt Segall to Correct the Public Record. He Started Another Debate With Me Instead. The Public Record Remains Uncorrected.",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/i-asked-the-process-philosopher-matt/",
+    "modified_local": "2026-12-10T22:49:26",
+    "git_blob_sha": "67eef37870686f0f36d5da038c40f60f6a1db273",
+    "html_path": "articles/i-asked-the-process-philosopher-matt/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/i-asked-the-process-philosopher-matt/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

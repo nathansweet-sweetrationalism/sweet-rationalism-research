@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/can-anti-theism-survive-its-own-outsider/article.html",
   "original_publication_date": "2026-09-10T15:55:47",
-  "last_wordpress_modified": "2026-11-09T15:44:59",
+  "last_wordpress_modified": "2026-12-10T22:47:55",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Philosophy of Science",
     "Scholarly criticism",
     "Theodicy"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Can Anti-Theism Survive Its Own Outsider Test?",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/critical-thinking/can-anti-theism-survive-its-own-outsider/",
+    "modified_local": "2026-12-10T22:47:55",
+    "git_blob_sha": "f7ebb09435f0cce1f4dfeaa56ecde82a7e3bd6b4",
+    "html_path": "articles/can-anti-theism-survive-its-own-outsider/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/can-anti-theism-survive-its-own-outsider/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

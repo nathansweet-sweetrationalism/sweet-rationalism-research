@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/process-philosopher-matt-segall-admitted/article.html",
   "original_publication_date": "2026-09-04T02:02:34",
-  "last_wordpress_modified": "2026-11-09T15:45:10",
+  "last_wordpress_modified": "2026-12-10T22:49:23",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Process Philosopher Matt Segall Admitted Misrepresenting My Argument To His Readers. He Updated His Page, Not His Readers",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/process-philosopher-matt-segall-admitted/",
+    "modified_local": "2026-12-10T22:49:23",
+    "git_blob_sha": "970be1a5fd0add071506132daef8c23974a42e1e",
+    "html_path": "articles/process-philosopher-matt-segall-admitted/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/process-philosopher-matt-segall-admitted/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

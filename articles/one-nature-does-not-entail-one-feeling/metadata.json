@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/one-nature-does-not-entail-one-feeling/article.html",
   "original_publication_date": "2026-09-16T22:54:57",
-  "last_wordpress_modified": "2026-11-09T15:45:19",
+  "last_wordpress_modified": "2026-12-10T22:47:47",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,18 @@
     "Philosophy of Science",
     "Physicalism",
     "Process philosophy"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "One Nature Does Not Entail One Feeling",
+    "canonical_url": "https://sweetrationalism.com/articles/ontology/one-nature-does-not-entail-one-feeling/",
+    "modified_local": "2026-12-10T22:47:47",
+    "git_blob_sha": "2a179977a777588858f11de2e9f929ad2433b647",
+    "html_path": "articles/one-nature-does-not-entail-one-feeling/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/one-nature-does-not-entail-one-feeling/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

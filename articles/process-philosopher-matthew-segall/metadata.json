@@ -8,7 +8,7 @@
   "canonical_authority": "WordPress",
   "github_source_path": "articles/process-philosopher-matthew-segall/article.html",
   "original_publication_date": "2026-09-01T00:49:49",
-  "last_wordpress_modified": "2026-11-09T15:44:52",
+  "last_wordpress_modified": "2026-12-10T22:49:29",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -22,5 +22,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Process Philosopher Matthew Segall Admitted He Attributed a Position to Me That I Did Not Hold. Why Is the Argument Still Standing?",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/process-philosopher-matthew-segall/",
+    "modified_local": "2026-12-10T22:49:29",
+    "git_blob_sha": "05444b4e02cd94a949387070a54129962118f8e7",
+    "html_path": "articles/process-philosopher-matthew-segall/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/process-philosopher-matthew-segall/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

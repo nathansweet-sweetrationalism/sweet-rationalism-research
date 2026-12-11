@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 213351299,
-  "title": "Matthew Segall\u2019s \u2018Experience Is Not a Predicate\u2019: I Never Made the Argument He Rebutted. My Question Remains Unanswered.",
+  "title": "Matthew Segall’s ‘Experience Is Not a Predicate’: I Never Made the Argument He Rebutted. My Question Remains Unanswered.",
   "slug": "matthew-segalls-experience-is-not",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/epistemology/matthew-segalls-experience-is-not/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/matthew-segalls-experience-is-not/article.html",
   "original_publication_date": "2026-08-30T02:49:16",
-  "last_wordpress_modified": "2026-11-09T15:44:35",
+  "last_wordpress_modified": "2026-12-10T22:49:32",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -23,5 +23,18 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Matthew Segall’s ‘Experience Is Not a Predicate’: I Never Made the Argument He Rebutted. My Question Remains Unanswered.",
+    "canonical_url": "https://sweetrationalism.com/articles/epistemology/matthew-segalls-experience-is-not/",
+    "modified_local": "2026-12-10T22:49:32",
+    "git_blob_sha": "8fd9edf743da74fa40a503e5cefd8cb39879e6e9",
+    "html_path": "articles/matthew-segalls-experience-is-not/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segalls-experience-is-not/article.html",
+    "revision_note_paths": [],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }

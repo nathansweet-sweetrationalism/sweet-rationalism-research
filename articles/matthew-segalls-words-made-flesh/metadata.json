@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "post_id": 215680353,
-  "title": "Matthew Segall\u2019s Words Made Flesh Again, but the Evidence Never Said That?",
+  "title": "Matthew Segall’s Words Made Flesh Again, but the Evidence Never Said That?",
   "slug": "matthew-segalls-words-made-flesh",
   "status": "published_and_indexable",
   "canonical_url": "https://sweetrationalism.com/articles/ontology/matthew-segalls-words-made-flesh/",
   "canonical_authority": "WordPress",
   "github_source_path": "articles/matthew-segalls-words-made-flesh/article.html",
   "original_publication_date": "2026-09-14T16:55:19",
-  "last_wordpress_modified": "2026-11-09T15:45:15",
+  "last_wordpress_modified": "2026-12-10T22:41:16",
   "archive_baseline_date": "2026-11-09",
   "article_specific_doi": null,
   "doi_status": "no_article_specific_deposit_verified",
@@ -24,5 +24,20 @@
     "Philosophy of Science",
     "Process philosophy",
     "Scholarly criticism"
-  ]
+  ],
+  "current_web_edition": {
+    "title": "Matthew Segall’s Words Made Flesh Again, but the Evidence Never Said That?",
+    "canonical_url": "https://sweetrationalism.com/articles/ontology/matthew-segalls-words-made-flesh/",
+    "modified_local": "2026-12-10T22:41:16",
+    "git_blob_sha": "91c397f1985b57d526f404cf3970a173703b2750",
+    "html_path": "articles/matthew-segalls-words-made-flesh/article.html",
+    "history_url": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/commits/main/articles/matthew-segalls-words-made-flesh/article.html",
+    "revision_note_paths": [
+      "articles/matthew-segalls-words-made-flesh/revision-notes/2026-12-10.md"
+    ],
+    "verified_exact_wordpress_body": true,
+    "verified_date_local": "2026-12-10",
+    "historical_release_unchanged": true
+  },
+  "last_archive_sync_date": "2026-12-10"
 }
