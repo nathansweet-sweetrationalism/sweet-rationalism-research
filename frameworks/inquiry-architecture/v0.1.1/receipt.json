@@ -1,0 +1,40 @@
+{
+  "version": "0.1.1",
+  "date": "2026-12-11",
+  "execution": "Reference fixtures executed in isolated JS tool runtime against revised graph.",
+  "passed": 20,
+  "tests": [
+    "graph counts and references",
+    "duplicate ID rejected",
+    "literal quote",
+    "modal deletion detected",
+    "invalid span rejected",
+    "900 percent error fails",
+    "exact result passes",
+    "zero baseline relative undefined",
+    "nonfinite rejected",
+    "modus ponens",
+    "affirming consequent countermodel",
+    "excluded middle",
+    "invalid AST rejected",
+    "incomplete bridge",
+    "complete bridge record",
+    "alternative support survives",
+    "dependent support flagged",
+    "cycle rejected",
+    "unknown withdrawal rejected",
+    "unrecognized claim routes to review"
+  ],
+  "additional_checks": {
+    "domain_shards_verified": 3,
+    "svg_regenerated": true,
+    "jsonld_regenerated": true,
+    "all_taxonomy_ids_preserved": true
+  },
+  "previous_release": "52f68c5d0ee131e16482997eb292225d53fb7700",
+  "limitations": [
+    "Node CLI and independent cross-model efficacy untested.",
+    "Public image byte checksum not yet verified.",
+    "SVG semantic redraw, not pixel-identical artwork."
+  ]
+}

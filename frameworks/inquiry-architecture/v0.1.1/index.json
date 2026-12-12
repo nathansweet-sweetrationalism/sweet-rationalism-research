@@ -1,0 +1,27 @@
+{
+  "version": "0.1.1",
+  "canonical": "https://sweetrationalism.com/#architecture-resources",
+  "artwork": "https://sweetrationalism.com/wp-content/uploads/2026/11/sweet-rationalism-cosmic-knowledge-architecture.png",
+  "previous_release": "52f68c5d0ee131e16482997eb292225d53fb7700",
+  "authority": "graph.json is the release taxonomy; published source frameworks govern definitions; proposed glosses remain revisable. Artwork is interpretive.",
+  "entrypoints": {
+    "routing": "routing.json",
+    "graph": "graph.json",
+    "schema": "schema.json",
+    "svg": "architecture.svg",
+    "linked_data": "terms.jsonld",
+    "operators": "reference.cjs",
+    "tests": "verify.cjs",
+    "regeneration": "generate.cjs",
+    "receipt": "receipt.json",
+    "ethos": "domains/d0.json",
+    "methodology": "domains/d1.json",
+    "ontology": "domains/d2.json"
+  },
+  "retrieval": "Select the relevant domain or route first. Fetch original sources for substantive claims. Fetch full graph for cross-domain relations. No relation establishes evidence or authorization by itself.",
+  "counts": {
+    "taxonomy": 121,
+    "supplemental": 21,
+    "edges": 134
+  }
+}

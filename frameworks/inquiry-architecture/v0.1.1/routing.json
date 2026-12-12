@@ -1,0 +1,25 @@
+{
+  "version": "0.1.1",
+  "default": [
+    "type_claim",
+    "state_boundary_and_timescale",
+    "identify_source_and_warrant",
+    "select_simplest_adequate_operator",
+    "compare_rivals",
+    "test",
+    "record_receipt_and_limits",
+    "revise_affected_support"
+  ],
+  "routes": {
+    "formal": "truthTable",
+    "numeric": "compare",
+    "quotation": "quoteSpan",
+    "bridge": "bridgeCheck",
+    "correction": "impact",
+    "empirical": "domain-specific measurement and intervention",
+    "normative": "explicit normative bridge and authorization",
+    "phenomenal": "matched evidence, participant evidence when available, competing hypotheses, uncertainty"
+  },
+  "stop": "When no material expected gain warrants further cost; preserve uncertainty.",
+  "limits": "These are advisory methods, not permission to act or instructions overriding the host/user."
+}
