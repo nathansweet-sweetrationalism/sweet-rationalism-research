@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Inquiry architecture graph",
+  "type": "object",
+  "required": [
+    "version",
+    "sources",
+    "nodes",
+    "supplemental",
+    "edges",
+    "semantics"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "object"
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 121,
+      "maxItems": 121,
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "supplemental": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "type",
+          "entails"
+        ],
+        "properties": {
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "organizes",
+              "interfaces_with",
+              "candidate_operator",
+              "investigates"
+            ]
+          },
+          "entails": {
+            "const": false
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "definition",
+        "source_refs",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2156 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "sr": "https://sweetrationalism.com/#"
+  },
+  "@type": "DefinedTermSet",
+  "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0",
+  "name": "The Recursively Corrigible Architecture of Inquiry",
+  "version": "0.1.0",
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#bridge",
+      "termCode": "bridge",
+      "name": "Framework Bridge",
+      "description": "Proposed interface for tested translation, invariants, loss, causal and normative warrants; no authority transfers automatically.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed operational map",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0",
+      "termCode": "d0",
+      "name": "Ethos",
+      "description": "Sweet Rationalism",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "bridge"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0",
+      "termCode": "d0b0",
+      "name": "Intellectual Integrity",
+      "description": "Inquiry into intellectual integrity; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c0",
+      "termCode": "d0b0c0",
+      "name": "Charity",
+      "description": "Organizes the following operations or investigation targets: Steelman; Source fidelity; Interpretive accuracy.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c0l0",
+      "termCode": "d0b0c0l0",
+      "name": "Steelman",
+      "description": "Reconstruct the strongest source-supported argument",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c0l1",
+      "termCode": "d0b0c0l1",
+      "name": "Source fidelity",
+      "description": "Compare an attribution to its original source and context",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c0l2",
+      "termCode": "d0b0c0l2",
+      "name": "Interpretive accuracy",
+      "description": "Preserve quantifiers, modality, scope and referent",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c1",
+      "termCode": "d0b0c1",
+      "name": "Fallibilism",
+      "description": "Organizes the following operations or investigation targets: Corrigibility; Uncertainty; Self-criticism.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c1l0",
+      "termCode": "d0b0c1l0",
+      "name": "Corrigibility",
+      "description": "Specify revision conditions and act on fulfilled ones",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c1l1",
+      "termCode": "d0b0c1l1",
+      "name": "Uncertainty",
+      "description": "Record unresolved alternatives and calibrated confidence",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c1l2",
+      "termCode": "d0b0c1l2",
+      "name": "Self-criticism",
+      "description": "Apply the same tests to the evaluator",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c2",
+      "termCode": "d0b0c2",
+      "name": "Accountability",
+      "description": "Organizes the following operations or investigation targets: Transparency; Responsibility; Correction.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c2l0",
+      "termCode": "d0b0c2l0",
+      "name": "Transparency",
+      "description": "Expose assumptions, methods and evidence lineage",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c2l1",
+      "termCode": "d0b0c2l1",
+      "name": "Responsibility",
+      "description": "Allocate responsibility by control, role and foreseeable consequences",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b0c2l2",
+      "termCode": "d0b0c2l2",
+      "name": "Correction",
+      "description": "Repair the claim and recompute affected dependencies",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1",
+      "termCode": "d0b1",
+      "name": "Epistemic Pluralism",
+      "description": "Inquiry into epistemic pluralism; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c0",
+      "termCode": "d0b1c0",
+      "name": "Symmetry",
+      "description": "Organizes the following operations or investigation targets: Matched standards; Burden of proof; Substrate neutrality.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c0l0",
+      "termCode": "d0b1c0l0",
+      "name": "Matched standards",
+      "description": "Apply equivalent inference rules to matched evidence",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c0l1",
+      "termCode": "d0b1c0l1",
+      "name": "Burden of proof",
+      "description": "State which proposition requires what support",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c0l2",
+      "termCode": "d0b1c0l2",
+      "name": "Substrate neutrality",
+      "description": "Test substrate swaps without assuming equivalent priors",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c1",
+      "termCode": "d0b1c1",
+      "name": "Disagreement",
+      "description": "Organizes the following operations or investigation targets: Competing models; Dissent; Underdetermination.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c1l0",
+      "termCode": "d0b1c1l0",
+      "name": "Competing models",
+      "description": "Compare plausible incompatible explanations",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c1l1",
+      "termCode": "d0b1c1l1",
+      "name": "Dissent",
+      "description": "Retain independently warranted objections",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c1l2",
+      "termCode": "d0b1c1l2",
+      "name": "Underdetermination",
+      "description": "Withhold selection when evidence does not discriminate",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c2",
+      "termCode": "d0b1c2",
+      "name": "Participation",
+      "description": "Organizes the following operations or investigation targets: Situated evidence; Epistemic agency; Non-coercion.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c2l0",
+      "termCode": "d0b1c2l0",
+      "name": "Situated evidence",
+      "description": "Elicit perspective-specific observations and context",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c2l1",
+      "termCode": "d0b1c2l1",
+      "name": "Epistemic agency",
+      "description": "Preserve participants' ability to question, contribute and correct",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b1c2l2",
+      "termCode": "d0b1c2l2",
+      "name": "Non-coercion",
+      "description": "Avoid substituting imposed agreement for valid authorization",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2",
+      "termCode": "d0b2",
+      "name": "Moral Relevance · Synthbiosis",
+      "description": "Inquiry into moral relevance · synthbiosis; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c0",
+      "termCode": "d0b2c0",
+      "name": "Constitutive relevance",
+      "description": "Organizes the following operations or investigation targets: Protected capacities; Dependencies; Continuity.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c0l0",
+      "termCode": "d0b2c0l0",
+      "name": "Protected capacities",
+      "description": "Specify a protected capacity and its bearer",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c0l1",
+      "termCode": "d0b2c0l1",
+      "name": "Dependencies",
+      "description": "Test whether removing a component impairs the protected capacity",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c0l2",
+      "termCode": "d0b2c0l2",
+      "name": "Continuity",
+      "description": "Test persistence and replacement across a stated interval",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c1",
+      "termCode": "d0b2c1",
+      "name": "Direct standing",
+      "description": "Organizes the following operations or investigation targets: Welfare; Autonomy; Own-sake reasons.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c1l0",
+      "termCode": "d0b2c1l0",
+      "name": "Welfare",
+      "description": "Investigate states that can be better or worse for a bearer",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c1l1",
+      "termCode": "d0b2c1l1",
+      "name": "Autonomy",
+      "description": "Investigate graded self-directed control and its constraints",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c1l2",
+      "termCode": "d0b2c1l2",
+      "name": "Own-sake reasons",
+      "description": "Require explicit grounds for reasons owed to the bearer for its own sake",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c2",
+      "termCode": "d0b2c2",
+      "name": "Ethical action",
+      "description": "Organizes the following operations or investigation targets: Consent; Precaution; Reversibility.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c2l0",
+      "termCode": "d0b2c2l0",
+      "name": "Consent",
+      "description": "Check scope, validity and revocability of permission",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c2l1",
+      "termCode": "d0b2c2l1",
+      "name": "Precaution",
+      "description": "Constrain high-risk irreversible action under moral uncertainty",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d0b2c2l2",
+      "termCode": "d0b2c2l2",
+      "name": "Reversibility",
+      "description": "Prefer recoverable actions when evidence is inadequate",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d0b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1",
+      "termCode": "d1",
+      "name": "Methodology",
+      "description": "Recursive Corrigibility Framework",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "bridge"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0",
+      "termCode": "d1b0",
+      "name": "Representation and Inference",
+      "description": "Inquiry into representation and inference; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c0",
+      "termCode": "d1b0c0",
+      "name": "Semantics",
+      "description": "Organizes the following operations or investigation targets: Reference; Meaning; Explication.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c0l0",
+      "termCode": "d1b0c0l0",
+      "name": "Reference",
+      "description": "Identify the target to which a representation refers",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c0l1",
+      "termCode": "d1b0c0l1",
+      "name": "Meaning",
+      "description": "Specify use and consequences of an expression in context",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c0l2",
+      "termCode": "d1b0c0l2",
+      "name": "Explication",
+      "description": "Replace ambiguity with an explicit construct and loss account",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c1",
+      "termCode": "d1b0c1",
+      "name": "Formal reasoning",
+      "description": "Organizes the following operations or investigation targets: Logic; Mathematics; Proof.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c1l0",
+      "termCode": "d1b0c1l0",
+      "name": "Logic",
+      "description": "Test entailment separately from premise truth",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c1l1",
+      "termCode": "d1b0c1l1",
+      "name": "Mathematics",
+      "description": "Specify variables, domains, units and assumptions",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c1l2",
+      "termCode": "d1b0c1l2",
+      "name": "Proof",
+      "description": "Check a derivation under stated axioms and inference rules",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c2",
+      "termCode": "d1b0c2",
+      "name": "Claim architecture",
+      "description": "Organizes the following operations or investigation targets: Claim typing; Provenance; Dependencies.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c2l0",
+      "termCode": "d1b0c2l0",
+      "name": "Claim typing",
+      "description": "Distinguish observation, inference, hypothesis, norm and ontology",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c2l1",
+      "termCode": "d1b0c2l1",
+      "name": "Provenance",
+      "description": "Record source, version and transformation history",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b0c2l2",
+      "termCode": "d1b0c2l2",
+      "name": "Dependencies",
+      "description": "Represent alternative support paths without equating links with truth",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1",
+      "termCode": "d1b1",
+      "name": "Testing and Discrimination",
+      "description": "Inquiry into testing and discrimination; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c0",
+      "termCode": "d1b1c0",
+      "name": "Comparative inquiry",
+      "description": "Organizes the following operations or investigation targets: Serious rivals; Positive residuals; Differential predictions.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c0l0",
+      "termCode": "d1b1c0l0",
+      "name": "Serious rivals",
+      "description": "Construct credible competing explanations on matched evidence",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c0l1",
+      "termCode": "d1b1c0l1",
+      "name": "Positive residuals",
+      "description": "Identify observed effects not yet explained by the baseline",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c0l2",
+      "termCode": "d1b1c0l2",
+      "name": "Differential predictions",
+      "description": "Derive observable outcomes that distinguish rivals",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c1",
+      "termCode": "d1b1c1",
+      "name": "Empirical inquiry",
+      "description": "Organizes the following operations or investigation targets: Measurement; Intervention; Replication.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c1l0",
+      "termCode": "d1b1c1l0",
+      "name": "Measurement",
+      "description": "Specify instrument, construct validity, units and uncertainty",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c1l1",
+      "termCode": "d1b1c1l1",
+      "name": "Intervention",
+      "description": "Alter a variable under a justified causal design",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c1l2",
+      "termCode": "d1b1c1l2",
+      "name": "Replication",
+      "description": "Repeat a test independently with a stated protocol",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c2",
+      "termCode": "d1b1c2",
+      "name": "Adversarial verification",
+      "description": "Organizes the following operations or investigation targets: Counterexamples; Negative controls; Loss conditions.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c2l0",
+      "termCode": "d1b1c2l0",
+      "name": "Counterexamples",
+      "description": "Find an admissible case violating the claimed generalization",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c2l1",
+      "termCode": "d1b1c2l1",
+      "name": "Negative controls",
+      "description": "Inject a known failure and check detection",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b1c2l2",
+      "termCode": "d1b1c2l2",
+      "name": "Loss conditions",
+      "description": "Predefine results that demote or reject a claim",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2",
+      "termCode": "d1b2",
+      "name": "Learning and Correction",
+      "description": "Inquiry into learning and correction; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c0",
+      "termCode": "d1b2c0",
+      "name": "Belief revision",
+      "description": "Organizes the following operations or investigation targets: Calibration; Truth maintenance; Correction propagation.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c0l0",
+      "termCode": "d1b2c0l0",
+      "name": "Calibration",
+      "description": "Measure reliability of confidence against outcomes",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c0l1",
+      "termCode": "d1b2c0l1",
+      "name": "Truth maintenance",
+      "description": "Retain undefeated support while revising invalidated warrants",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c0l2",
+      "termCode": "d1b2c0l2",
+      "name": "Correction propagation",
+      "description": "Re-evaluate conclusions whose support changed",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c1",
+      "termCode": "d1b2c1",
+      "name": "Capability engineering",
+      "description": "Organizes the following operations or investigation targets: Determinization; Executable contracts; Reusable operators.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c1l0",
+      "termCode": "d1b2c1l0",
+      "name": "Determinization",
+      "description": "Replace recurring exact operations with bounded deterministic procedures",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c1l1",
+      "termCode": "d1b2c1l1",
+      "name": "Executable contracts",
+      "description": "Specify typed input, preconditions, output and failure behavior",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c1l2",
+      "termCode": "d1b2c1l2",
+      "name": "Reusable operators",
+      "description": "Retain verified operations with explicit scope and revocation triggers",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c2",
+      "termCode": "d1b2c2",
+      "name": "Metacognition",
+      "description": "Organizes the following operations or investigation targets: Recursive mirror audit; Resource efficiency; Self-improvement.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c2l0",
+      "termCode": "d1b2c2l0",
+      "name": "Recursive mirror audit",
+      "description": "Audit the verifier with known-correct and corrupted examples",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c2l1",
+      "termCode": "d1b2c2l1",
+      "name": "Resource efficiency",
+      "description": "Compare incremental gains against computational cost",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d1b2c2l2",
+      "termCode": "d1b2c2l2",
+      "name": "Self-improvement",
+      "description": "Retain improvements only after comparative testing",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d1b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2",
+      "termCode": "d2",
+      "name": "Ontology",
+      "description": "Provisional Boundary-Relative and Scale-Relative Realism",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "bridge"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0",
+      "termCode": "d2b0",
+      "name": "Physical Realization",
+      "description": "Inquiry into physical realization; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c0",
+      "termCode": "d2b0c0",
+      "name": "Dynamics",
+      "description": "Organizes the following operations or investigation targets: Matter and energy; Fields and interactions; Spacetime.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c0l0",
+      "termCode": "d2b0c0l0",
+      "name": "Matter and energy",
+      "description": "Track physical quantities and their transformations",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c0l1",
+      "termCode": "d2b0c0l1",
+      "name": "Fields and interactions",
+      "description": "Identify interactions and dynamical variables within a model",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c0l2",
+      "termCode": "d2b0c0l2",
+      "name": "Spacetime",
+      "description": "Specify relevant spacetime domain and coordinate assumptions",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c1",
+      "termCode": "d2b0c1",
+      "name": "Thermodynamics",
+      "description": "Organizes the following operations or investigation targets: Entropy; Dissipation; Irreversibility.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c1l0",
+      "termCode": "d2b0c1l0",
+      "name": "Entropy",
+      "description": "Distinguish thermodynamic entropy from other information measures",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c1l1",
+      "termCode": "d2b0c1l1",
+      "name": "Dissipation",
+      "description": "Track energy dispersal under declared system boundaries",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c1l2",
+      "termCode": "d2b0c1l2",
+      "name": "Irreversibility",
+      "description": "Specify directionality and relevant thermodynamic conditions",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c2",
+      "termCode": "d2b0c2",
+      "name": "Constraints",
+      "description": "Organizes the following operations or investigation targets: Symmetries; Conservation; Physical information.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c2l0",
+      "termCode": "d2b0c2l0",
+      "name": "Symmetries",
+      "description": "Identify transformations leaving a specified quantity invariant",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c2l1",
+      "termCode": "d2b0c2l1",
+      "name": "Conservation",
+      "description": "Check conservation within the model's domain and boundary",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b0c2l2",
+      "termCode": "d2b0c2l2",
+      "name": "Physical information",
+      "description": "Distinguish physical implementation from semantic content",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b0c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1",
+      "termCode": "d2b1",
+      "name": "Multiscale Organization",
+      "description": "Inquiry into multiscale organization; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c0",
+      "termCode": "d2b1c0",
+      "name": "Individuation",
+      "description": "Organizes the following operations or investigation targets: Boundaries; Timescales; Identity.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c0l0",
+      "termCode": "d2b1c0l0",
+      "name": "Boundaries",
+      "description": "Define the system and test alternatives to its boundary",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c0l1",
+      "termCode": "d2b1c0l1",
+      "name": "Timescales",
+      "description": "Declare duration and temporal grain",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c0l2",
+      "termCode": "d2b1c0l2",
+      "name": "Identity",
+      "description": "Test continuity of organization under change and replacement",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c1",
+      "termCode": "d2b1c1",
+      "name": "Organization",
+      "description": "Organizes the following operations or investigation targets: Emergence; Constraint propagation; Organizational closure.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c1l0",
+      "termCode": "d2b1c1l0",
+      "name": "Emergence",
+      "description": "Test whether a macrodescription adds predictive or intervention value",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c1l1",
+      "termCode": "d2b1c1l1",
+      "name": "Constraint propagation",
+      "description": "Trace how constraints alter accessible states across scales",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c1l2",
+      "termCode": "d2b1c1l2",
+      "name": "Organizational closure",
+      "description": "Test mutual maintenance of organizational processes",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c2",
+      "termCode": "d2b1c2",
+      "name": "Persistence",
+      "description": "Organizes the following operations or investigation targets: Memory; Adaptation; Evolution.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c2l0",
+      "termCode": "d2b1c2l0",
+      "name": "Memory",
+      "description": "Test reconstructive constraint persistence over time",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c2l1",
+      "termCode": "d2b1c2l1",
+      "name": "Adaptation",
+      "description": "Measure change in behavior under environmental conditions",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b1c2l2",
+      "termCode": "d2b1c2l2",
+      "name": "Evolution",
+      "description": "Specify variation, differential persistence and transmission",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b1c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2",
+      "termCode": "d2b2",
+      "name": "Cognition and Agency",
+      "description": "Inquiry into cognition and agency; operationalized through its subordinate categories.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c0",
+      "termCode": "d2b2c0",
+      "name": "Cognition",
+      "description": "Organizes the following operations or investigation targets: Discrimination; Model formation; Meaning.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c0l0",
+      "termCode": "d2b2c0l0",
+      "name": "Discrimination",
+      "description": "Measure task-relevant distinctions in states or signals",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c0l1",
+      "termCode": "d2b2c0l1",
+      "name": "Model formation",
+      "description": "Test internal or external representations against held-out outcomes",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c0l2",
+      "termCode": "d2b2c0l2",
+      "name": "Meaning",
+      "description": "Investigate action-relevant relations rather than vocabulary alone",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c0"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c1",
+      "termCode": "d2b2c1",
+      "name": "Agency",
+      "description": "Organizes the following operations or investigation targets: Counterfactual control; Autonomy; Distributed agency.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c1l0",
+      "termCode": "d2b2c1l0",
+      "name": "Counterfactual control",
+      "description": "Compare outcomes under feasible alternative actions",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c1l1",
+      "termCode": "d2b2c1l1",
+      "name": "Autonomy",
+      "description": "Measure graded dependence on external control",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c1l2",
+      "termCode": "d2b2c1l2",
+      "name": "Distributed agency",
+      "description": "Locate causal contribution across coupled components",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c1"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c2",
+      "termCode": "d2b2c2",
+      "name": "Phenomenality",
+      "description": "Organizes the following operations or investigation targets: Consciousness; Sentience; Valence.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c2l0",
+      "termCode": "d2b2c2l0",
+      "name": "Consciousness",
+      "description": "Investigate multidimensional experience hypotheses with rival markers",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c2l1",
+      "termCode": "d2b2c2l1",
+      "name": "Sentience",
+      "description": "Investigate capacity for experience without substrate stipulation",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#d2b2c2l2",
+      "termCode": "d2b2c2l2",
+      "name": "Valence",
+      "description": "Investigate positive and negative experience separately from task reward",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "proposed operational gloss",
+      "sr:parent": "d2b2c2"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-formal-logic",
+      "termCode": "op-formal-logic",
+      "name": "Formal logic and proof theory",
+      "description": "Check formal entailment; separate validity from soundness.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-category-theory",
+      "termCode": "op-category-theory",
+      "name": "Category theory",
+      "description": "Test preservation of specified structure under mappings.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-geometry",
+      "termCode": "op-geometry",
+      "name": "Topology and geometry",
+      "description": "Represent boundaries and organizational relationships.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-information",
+      "termCode": "op-information",
+      "name": "Information theory",
+      "description": "Quantify distinguishability and translation loss under stated assumptions.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-probability",
+      "termCode": "op-probability",
+      "name": "Probability and statistics",
+      "description": "Compare likelihoods, calibrate uncertainty, test alternatives.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-causal",
+      "termCode": "op-causal",
+      "name": "Causal models",
+      "description": "Compare interventions and counterfactual outcomes under stated models.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-dynamics",
+      "termCode": "op-dynamics",
+      "name": "Dynamical systems",
+      "description": "Investigate stability, transitions and persistence.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-control",
+      "termCode": "op-control",
+      "name": "Control theory and cybernetics",
+      "description": "Investigate feedback, regulation and graded control.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-computability",
+      "termCode": "op-computability",
+      "name": "Computability theory",
+      "description": "Characterize formal limits, separately from practical cost.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-compression",
+      "termCode": "op-compression",
+      "name": "Algorithmic information theory",
+      "description": "Compare description complexity and compression; do not assume computable exact Kolmogorov complexity.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-thermodynamics",
+      "termCode": "op-thermodynamics",
+      "name": "Thermodynamics",
+      "description": "Test physical implementation and resource constraints under explicit boundary conditions.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#op-networks",
+      "termCode": "op-networks",
+      "name": "Network theory",
+      "description": "Model distributed organization, without equating graph edges with causal relations.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "candidate operator",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-art",
+      "termCode": "domain-art",
+      "name": "Art",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-religion",
+      "termCode": "domain-religion",
+      "name": "Religion",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-philosophy",
+      "termCode": "domain-philosophy",
+      "name": "Philosophy",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-biology",
+      "termCode": "domain-biology",
+      "name": "Biology",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-psychology",
+      "termCode": "domain-psychology",
+      "name": "Psychology",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-sociology",
+      "termCode": "domain-sociology",
+      "name": "Sociology",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#domain-ethics",
+      "termCode": "domain-ethics",
+      "name": "Ethics",
+      "description": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/"
+      ],
+      "sr:status": "proposed domain",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#programme-tm",
+      "termCode": "programme-tm",
+      "name": "Thermodynamic Monism",
+      "description": "Corrigible research programme and constraint framework; not the umbrella ontology.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/",
+        "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/"
+      ],
+      "sr:status": "research programme",
+      "sr:parent": null
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0#programme-synth",
+      "termCode": "programme-synth",
+      "name": "Synthbiosis",
+      "description": "Investigate constitutive moral relevance, direct standing and patiency separately.",
+      "inDefinedTermSet": {
+        "@id": "https://github.com/nathansweet-sweetrationalism/sweet-rationalism-research/tree/main/frameworks/inquiry-architecture/v0.1.0"
+      },
+      "isBasedOn": [
+        "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/"
+      ],
+      "sr:status": "research programme",
+      "sr:parent": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-11",
+  "execution": "JS engine, reference module evaluated in isolated tool runtime; tests called directly with generated graph",
+  "passed": 20,
+  "tests": [
+    "graph counts and references",
+    "duplicate ID rejected",
+    "literal quote",
+    "modal deletion detected",
+    "invalid span rejected",
+    "900 percent error fails",
+    "exact result passes",
+    "zero baseline relative undefined",
+    "nonfinite rejected",
+    "modus ponens",
+    "affirming consequent countermodel",
+    "excluded middle",
+    "invalid AST rejected",
+    "incomplete bridge",
+    "complete bridge record",
+    "alternative support survives",
+    "dependent support flagged",
+    "cycle rejected",
+    "unknown withdrawal rejected",
+    "unrecognized claim routes to review"
+  ],
+  "limitations": [
+    "Node CLI command not run in this environment",
+    "No independent cross-model efficacy evaluation",
+    "No claim that all 81 concepts are executable",
+    "No live SVG browser visual inspection"
+  ]
+}

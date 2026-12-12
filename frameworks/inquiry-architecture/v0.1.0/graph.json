@@ -1,0 +1,3066 @@
+{
+  "schema_version": "0.1.0",
+  "version": "0.1.0",
+  "date": "2026-12-11",
+  "title": "The Recursively Corrigible Architecture of Inquiry",
+  "provenance": {
+    "taxonomy": "Live homepage iframe, WordPress page 218725339, modified 2026-12-11T22:55:55",
+    "artwork": "https://sweetrationalism.com/wp-content/uploads/2026/12/sweet-rationalism-living-architecture.webp",
+    "glosses": "AI-authored proposals based on supplied public-source snapshots; not verbatim author definitions or independent evidence."
+  },
+  "sources": {
+    "ethos": {
+      "url": "https://sweetrationalism.com/frameworks/sweet-rationalism-a-foundational-framework/",
+      "source_id": "source-post-2675",
+      "snapshot": "2026-11-13T04:41:02+00:00"
+    },
+    "rcf": {
+      "url": "https://sweetrationalism.com/frameworks/recursive-corrigibility-framework/",
+      "source_id": "source-post-786",
+      "snapshot": "2026-11-10T18:20:22+00:00"
+    },
+    "ontology": {
+      "url": "https://sweetrationalism.com/articles/ontology/what-is-provisional-boundary-and-scale-relative-realism/",
+      "source_id": "source-post-2996",
+      "snapshot": "2026-11-11T08:51:58+00:00"
+    },
+    "bridge": {
+      "url": "https://sweetrationalism.com/frameworks/interoperability-framework-bridge/",
+      "source_id": "source-post-2934",
+      "snapshot": "2026-11-13T04:41:11+00:00"
+    },
+    "synth": {
+      "url": "https://sweetrationalism.com/articles/philosophy/synthbiosis-the-machine-did-not-need-to-feel-to-matter/",
+      "source_id": "source-post-215986921",
+      "snapshot": "2026-11-11T02:48:54+00:00"
+    },
+    "tm": {
+      "url": "https://sweetrationalism.com/articles/ontology/what-is-thermodynamic-monism-auditing-my-own-framework-september-2026-revisions-and-clarifications/",
+      "source_id": "source-post-2979",
+      "snapshot": "2026-11-11T02:48:43+00:00"
+    }
+  },
+  "nodes": [
+    {
+      "id": "bridge",
+      "name": "Framework Bridge",
+      "level": 0,
+      "kind": "interface",
+      "definition": "Proposed interface for tested translation, invariants, loss, causal and normative warrants; no authority transfers automatically.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed operational map",
+      "color": "#c3a5ff",
+      "angle": 0
+    },
+    {
+      "id": "d0",
+      "name": "Ethos",
+      "level": 1,
+      "parent": "bridge",
+      "color": "#efb85b",
+      "angle": -1.5707963267948966,
+      "kind": "framework",
+      "definition": "Sweet Rationalism",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0",
+      "name": "Intellectual Integrity",
+      "level": 2,
+      "parent": "d0",
+      "color": "#efb85b",
+      "angle": -2.2707963267948967,
+      "kind": "branch",
+      "definition": "Inquiry into intellectual integrity; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c0",
+      "name": "Charity",
+      "level": 3,
+      "parent": "d0b0",
+      "color": "#efb85b",
+      "angle": -2.5007963267948967,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Steelman; Source fidelity; Interpretive accuracy.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c0l0",
+      "name": "Steelman",
+      "level": 4,
+      "parent": "d0b0c0",
+      "color": "#efb85b",
+      "angle": -2.567796326794897,
+      "kind": "operator_or_norm",
+      "definition": "Reconstruct the strongest source-supported argument",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c0l1",
+      "name": "Source fidelity",
+      "level": 4,
+      "parent": "d0b0c0",
+      "color": "#efb85b",
+      "angle": -2.5007963267948967,
+      "kind": "operator_or_norm",
+      "definition": "Compare an attribution to its original source and context",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c0l2",
+      "name": "Interpretive accuracy",
+      "level": 4,
+      "parent": "d0b0c0",
+      "color": "#efb85b",
+      "angle": -2.4337963267948965,
+      "kind": "operator_or_norm",
+      "definition": "Preserve quantifiers, modality, scope and referent",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c1",
+      "name": "Fallibilism",
+      "level": 3,
+      "parent": "d0b0",
+      "color": "#efb85b",
+      "angle": -2.2707963267948967,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Corrigibility; Uncertainty; Self-criticism.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c1l0",
+      "name": "Corrigibility",
+      "level": 4,
+      "parent": "d0b0c1",
+      "color": "#efb85b",
+      "angle": -2.337796326794897,
+      "kind": "operator_or_norm",
+      "definition": "Specify revision conditions and act on fulfilled ones",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c1l1",
+      "name": "Uncertainty",
+      "level": 4,
+      "parent": "d0b0c1",
+      "color": "#efb85b",
+      "angle": -2.2707963267948967,
+      "kind": "operator_or_norm",
+      "definition": "Record unresolved alternatives and calibrated confidence",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c1l2",
+      "name": "Self-criticism",
+      "level": 4,
+      "parent": "d0b0c1",
+      "color": "#efb85b",
+      "angle": -2.2037963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Apply the same tests to the evaluator",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c2",
+      "name": "Accountability",
+      "level": 3,
+      "parent": "d0b0",
+      "color": "#efb85b",
+      "angle": -2.0407963267948968,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Transparency; Responsibility; Correction.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c2l0",
+      "name": "Transparency",
+      "level": 4,
+      "parent": "d0b0c2",
+      "color": "#efb85b",
+      "angle": -2.107796326794897,
+      "kind": "operator_or_norm",
+      "definition": "Expose assumptions, methods and evidence lineage",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c2l1",
+      "name": "Responsibility",
+      "level": 4,
+      "parent": "d0b0c2",
+      "color": "#efb85b",
+      "angle": -2.0407963267948968,
+      "kind": "operator_or_norm",
+      "definition": "Allocate responsibility by control, role and foreseeable consequences",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b0c2l2",
+      "name": "Correction",
+      "level": 4,
+      "parent": "d0b0c2",
+      "color": "#efb85b",
+      "angle": -1.9737963267948968,
+      "kind": "operator_or_norm",
+      "definition": "Repair the claim and recompute affected dependencies",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1",
+      "name": "Epistemic Pluralism",
+      "level": 2,
+      "parent": "d0",
+      "color": "#efb85b",
+      "angle": -1.5707963267948966,
+      "kind": "branch",
+      "definition": "Inquiry into epistemic pluralism; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c0",
+      "name": "Symmetry",
+      "level": 3,
+      "parent": "d0b1",
+      "color": "#efb85b",
+      "angle": -1.8007963267948965,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Matched standards; Burden of proof; Substrate neutrality.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c0l0",
+      "name": "Matched standards",
+      "level": 4,
+      "parent": "d0b1c0",
+      "color": "#efb85b",
+      "angle": -1.8677963267948965,
+      "kind": "operator_or_norm",
+      "definition": "Apply equivalent inference rules to matched evidence",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c0l1",
+      "name": "Burden of proof",
+      "level": 4,
+      "parent": "d0b1c0",
+      "color": "#efb85b",
+      "angle": -1.8007963267948965,
+      "kind": "operator_or_norm",
+      "definition": "State which proposition requires what support",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c0l2",
+      "name": "Substrate neutrality",
+      "level": 4,
+      "parent": "d0b1c0",
+      "color": "#efb85b",
+      "angle": -1.7337963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Test substrate swaps without assuming equivalent priors",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c1",
+      "name": "Disagreement",
+      "level": 3,
+      "parent": "d0b1",
+      "color": "#efb85b",
+      "angle": -1.5707963267948966,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Competing models; Dissent; Underdetermination.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c1l0",
+      "name": "Competing models",
+      "level": 4,
+      "parent": "d0b1c1",
+      "color": "#efb85b",
+      "angle": -1.6377963267948965,
+      "kind": "operator_or_norm",
+      "definition": "Compare plausible incompatible explanations",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c1l1",
+      "name": "Dissent",
+      "level": 4,
+      "parent": "d0b1c1",
+      "color": "#efb85b",
+      "angle": -1.5707963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Retain independently warranted objections",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c1l2",
+      "name": "Underdetermination",
+      "level": 4,
+      "parent": "d0b1c1",
+      "color": "#efb85b",
+      "angle": -1.5037963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Withhold selection when evidence does not discriminate",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c2",
+      "name": "Participation",
+      "level": 3,
+      "parent": "d0b1",
+      "color": "#efb85b",
+      "angle": -1.3407963267948966,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Situated evidence; Epistemic agency; Non-coercion.",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c2l0",
+      "name": "Situated evidence",
+      "level": 4,
+      "parent": "d0b1c2",
+      "color": "#efb85b",
+      "angle": -1.4077963267948965,
+      "kind": "operator_or_norm",
+      "definition": "Elicit perspective-specific observations and context",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c2l1",
+      "name": "Epistemic agency",
+      "level": 4,
+      "parent": "d0b1c2",
+      "color": "#efb85b",
+      "angle": -1.3407963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Preserve participants' ability to question, contribute and correct",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b1c2l2",
+      "name": "Non-coercion",
+      "level": 4,
+      "parent": "d0b1c2",
+      "color": "#efb85b",
+      "angle": -1.2737963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Avoid substituting imposed agreement for valid authorization",
+      "source_refs": [
+        "ethos"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2",
+      "name": "Moral Relevance · Synthbiosis",
+      "level": 2,
+      "parent": "d0",
+      "color": "#efb85b",
+      "angle": -0.8707963267948966,
+      "kind": "branch",
+      "definition": "Inquiry into moral relevance · synthbiosis; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c0",
+      "name": "Constitutive relevance",
+      "level": 3,
+      "parent": "d0b2",
+      "color": "#efb85b",
+      "angle": -1.1007963267948966,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Protected capacities; Dependencies; Continuity.",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c0l0",
+      "name": "Protected capacities",
+      "level": 4,
+      "parent": "d0b2c0",
+      "color": "#efb85b",
+      "angle": -1.1677963267948965,
+      "kind": "operator_or_norm",
+      "definition": "Specify a protected capacity and its bearer",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c0l1",
+      "name": "Dependencies",
+      "level": 4,
+      "parent": "d0b2c0",
+      "color": "#efb85b",
+      "angle": -1.1007963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Test whether removing a component impairs the protected capacity",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c0l2",
+      "name": "Continuity",
+      "level": 4,
+      "parent": "d0b2c0",
+      "color": "#efb85b",
+      "angle": -1.0337963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Test persistence and replacement across a stated interval",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c1",
+      "name": "Direct standing",
+      "level": 3,
+      "parent": "d0b2",
+      "color": "#efb85b",
+      "angle": -0.8707963267948966,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Welfare; Autonomy; Own-sake reasons.",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c1l0",
+      "name": "Welfare",
+      "level": 4,
+      "parent": "d0b2c1",
+      "color": "#efb85b",
+      "angle": -0.9377963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Investigate states that can be better or worse for a bearer",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c1l1",
+      "name": "Autonomy",
+      "level": 4,
+      "parent": "d0b2c1",
+      "color": "#efb85b",
+      "angle": -0.8707963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Investigate graded self-directed control and its constraints",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c1l2",
+      "name": "Own-sake reasons",
+      "level": 4,
+      "parent": "d0b2c1",
+      "color": "#efb85b",
+      "angle": -0.8037963267948967,
+      "kind": "operator_or_norm",
+      "definition": "Require explicit grounds for reasons owed to the bearer for its own sake",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c2",
+      "name": "Ethical action",
+      "level": 3,
+      "parent": "d0b2",
+      "color": "#efb85b",
+      "angle": -0.6407963267948966,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Consent; Precaution; Reversibility.",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c2l0",
+      "name": "Consent",
+      "level": 4,
+      "parent": "d0b2c2",
+      "color": "#efb85b",
+      "angle": -0.7077963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Check scope, validity and revocability of permission",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c2l1",
+      "name": "Precaution",
+      "level": 4,
+      "parent": "d0b2c2",
+      "color": "#efb85b",
+      "angle": -0.6407963267948966,
+      "kind": "operator_or_norm",
+      "definition": "Constrain high-risk irreversible action under moral uncertainty",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d0b2c2l2",
+      "name": "Reversibility",
+      "level": 4,
+      "parent": "d0b2c2",
+      "color": "#efb85b",
+      "angle": -0.5737963267948967,
+      "kind": "operator_or_norm",
+      "definition": "Prefer recoverable actions when evidence is inadequate",
+      "source_refs": [
+        "ethos",
+        "synth"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1",
+      "name": "Methodology",
+      "level": 1,
+      "parent": "bridge",
+      "color": "#72b9ff",
+      "angle": -3.665191429188092,
+      "kind": "framework",
+      "definition": "Recursive Corrigibility Framework",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0",
+      "name": "Representation and Inference",
+      "level": 2,
+      "parent": "d1",
+      "color": "#72b9ff",
+      "angle": -4.3651914291880916,
+      "kind": "branch",
+      "definition": "Inquiry into representation and inference; operationalized through its subordinate categories.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c0",
+      "name": "Semantics",
+      "level": 3,
+      "parent": "d1b0",
+      "color": "#72b9ff",
+      "angle": -4.595191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Reference; Meaning; Explication.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c0l0",
+      "name": "Reference",
+      "level": 4,
+      "parent": "d1b0c0",
+      "color": "#72b9ff",
+      "angle": -4.662191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Identify the target to which a representation refers",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c0l1",
+      "name": "Meaning",
+      "level": 4,
+      "parent": "d1b0c0",
+      "color": "#72b9ff",
+      "angle": -4.595191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Specify use and consequences of an expression in context",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c0l2",
+      "name": "Explication",
+      "level": 4,
+      "parent": "d1b0c0",
+      "color": "#72b9ff",
+      "angle": -4.528191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Replace ambiguity with an explicit construct and loss account",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c1",
+      "name": "Formal reasoning",
+      "level": 3,
+      "parent": "d1b0",
+      "color": "#72b9ff",
+      "angle": -4.3651914291880916,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Logic; Mathematics; Proof.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c1l0",
+      "name": "Logic",
+      "level": 4,
+      "parent": "d1b0c1",
+      "color": "#72b9ff",
+      "angle": -4.432191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Test entailment separately from premise truth",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c1l1",
+      "name": "Mathematics",
+      "level": 4,
+      "parent": "d1b0c1",
+      "color": "#72b9ff",
+      "angle": -4.3651914291880916,
+      "kind": "operator_or_norm",
+      "definition": "Specify variables, domains, units and assumptions",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c1l2",
+      "name": "Proof",
+      "level": 4,
+      "parent": "d1b0c1",
+      "color": "#72b9ff",
+      "angle": -4.298191429188091,
+      "kind": "operator_or_norm",
+      "definition": "Check a derivation under stated axioms and inference rules",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c2",
+      "name": "Claim architecture",
+      "level": 3,
+      "parent": "d1b0",
+      "color": "#72b9ff",
+      "angle": -4.135191429188091,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Claim typing; Provenance; Dependencies.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c2l0",
+      "name": "Claim typing",
+      "level": 4,
+      "parent": "d1b0c2",
+      "color": "#72b9ff",
+      "angle": -4.202191429188091,
+      "kind": "operator_or_norm",
+      "definition": "Distinguish observation, inference, hypothesis, norm and ontology",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c2l1",
+      "name": "Provenance",
+      "level": 4,
+      "parent": "d1b0c2",
+      "color": "#72b9ff",
+      "angle": -4.135191429188091,
+      "kind": "operator_or_norm",
+      "definition": "Record source, version and transformation history",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b0c2l2",
+      "name": "Dependencies",
+      "level": 4,
+      "parent": "d1b0c2",
+      "color": "#72b9ff",
+      "angle": -4.068191429188091,
+      "kind": "operator_or_norm",
+      "definition": "Represent alternative support paths without equating links with truth",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1",
+      "name": "Testing and Discrimination",
+      "level": 2,
+      "parent": "d1",
+      "color": "#72b9ff",
+      "angle": -3.665191429188092,
+      "kind": "branch",
+      "definition": "Inquiry into testing and discrimination; operationalized through its subordinate categories.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c0",
+      "name": "Comparative inquiry",
+      "level": 3,
+      "parent": "d1b1",
+      "color": "#72b9ff",
+      "angle": -3.895191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Serious rivals; Positive residuals; Differential predictions.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c0l0",
+      "name": "Serious rivals",
+      "level": 4,
+      "parent": "d1b1c0",
+      "color": "#72b9ff",
+      "angle": -3.962191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Construct credible competing explanations on matched evidence",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c0l1",
+      "name": "Positive residuals",
+      "level": 4,
+      "parent": "d1b1c0",
+      "color": "#72b9ff",
+      "angle": -3.895191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Identify observed effects not yet explained by the baseline",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c0l2",
+      "name": "Differential predictions",
+      "level": 4,
+      "parent": "d1b1c0",
+      "color": "#72b9ff",
+      "angle": -3.8281914291880916,
+      "kind": "operator_or_norm",
+      "definition": "Derive observable outcomes that distinguish rivals",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c1",
+      "name": "Empirical inquiry",
+      "level": 3,
+      "parent": "d1b1",
+      "color": "#72b9ff",
+      "angle": -3.665191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Measurement; Intervention; Replication.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c1l0",
+      "name": "Measurement",
+      "level": 4,
+      "parent": "d1b1c1",
+      "color": "#72b9ff",
+      "angle": -3.732191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Specify instrument, construct validity, units and uncertainty",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c1l1",
+      "name": "Intervention",
+      "level": 4,
+      "parent": "d1b1c1",
+      "color": "#72b9ff",
+      "angle": -3.665191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Alter a variable under a justified causal design",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c1l2",
+      "name": "Replication",
+      "level": 4,
+      "parent": "d1b1c1",
+      "color": "#72b9ff",
+      "angle": -3.5981914291880917,
+      "kind": "operator_or_norm",
+      "definition": "Repeat a test independently with a stated protocol",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c2",
+      "name": "Adversarial verification",
+      "level": 3,
+      "parent": "d1b1",
+      "color": "#72b9ff",
+      "angle": -3.435191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Counterexamples; Negative controls; Loss conditions.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c2l0",
+      "name": "Counterexamples",
+      "level": 4,
+      "parent": "d1b1c2",
+      "color": "#72b9ff",
+      "angle": -3.502191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Find an admissible case violating the claimed generalization",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c2l1",
+      "name": "Negative controls",
+      "level": 4,
+      "parent": "d1b1c2",
+      "color": "#72b9ff",
+      "angle": -3.435191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Inject a known failure and check detection",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b1c2l2",
+      "name": "Loss conditions",
+      "level": 4,
+      "parent": "d1b1c2",
+      "color": "#72b9ff",
+      "angle": -3.3681914291880917,
+      "kind": "operator_or_norm",
+      "definition": "Predefine results that demote or reject a claim",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2",
+      "name": "Learning and Correction",
+      "level": 2,
+      "parent": "d1",
+      "color": "#72b9ff",
+      "angle": -2.965191429188092,
+      "kind": "branch",
+      "definition": "Inquiry into learning and correction; operationalized through its subordinate categories.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c0",
+      "name": "Belief revision",
+      "level": 3,
+      "parent": "d1b2",
+      "color": "#72b9ff",
+      "angle": -3.195191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Calibration; Truth maintenance; Correction propagation.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c0l0",
+      "name": "Calibration",
+      "level": 4,
+      "parent": "d1b2c0",
+      "color": "#72b9ff",
+      "angle": -3.2621914291880922,
+      "kind": "operator_or_norm",
+      "definition": "Measure reliability of confidence against outcomes",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c0l1",
+      "name": "Truth maintenance",
+      "level": 4,
+      "parent": "d1b2c0",
+      "color": "#72b9ff",
+      "angle": -3.195191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Retain undefeated support while revising invalidated warrants",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c0l2",
+      "name": "Correction propagation",
+      "level": 4,
+      "parent": "d1b2c0",
+      "color": "#72b9ff",
+      "angle": -3.128191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Re-evaluate conclusions whose support changed",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c1",
+      "name": "Capability engineering",
+      "level": 3,
+      "parent": "d1b2",
+      "color": "#72b9ff",
+      "angle": -2.965191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Determinization; Executable contracts; Reusable operators.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c1l0",
+      "name": "Determinization",
+      "level": 4,
+      "parent": "d1b2c1",
+      "color": "#72b9ff",
+      "angle": -3.0321914291880923,
+      "kind": "operator_or_norm",
+      "definition": "Replace recurring exact operations with bounded deterministic procedures",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c1l1",
+      "name": "Executable contracts",
+      "level": 4,
+      "parent": "d1b2c1",
+      "color": "#72b9ff",
+      "angle": -2.965191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Specify typed input, preconditions, output and failure behavior",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c1l2",
+      "name": "Reusable operators",
+      "level": 4,
+      "parent": "d1b2c1",
+      "color": "#72b9ff",
+      "angle": -2.898191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Retain verified operations with explicit scope and revocation triggers",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c2",
+      "name": "Metacognition",
+      "level": 3,
+      "parent": "d1b2",
+      "color": "#72b9ff",
+      "angle": -2.735191429188092,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Recursive mirror audit; Resource efficiency; Self-improvement.",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c2l0",
+      "name": "Recursive mirror audit",
+      "level": 4,
+      "parent": "d1b2c2",
+      "color": "#72b9ff",
+      "angle": -2.8021914291880923,
+      "kind": "operator_or_norm",
+      "definition": "Audit the verifier with known-correct and corrupted examples",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c2l1",
+      "name": "Resource efficiency",
+      "level": 4,
+      "parent": "d1b2c2",
+      "color": "#72b9ff",
+      "angle": -2.735191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Compare incremental gains against computational cost",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d1b2c2l2",
+      "name": "Self-improvement",
+      "level": 4,
+      "parent": "d1b2c2",
+      "color": "#72b9ff",
+      "angle": -2.668191429188092,
+      "kind": "operator_or_norm",
+      "definition": "Retain improvements only after comparative testing",
+      "source_refs": [
+        "rcf"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2",
+      "name": "Ontology",
+      "level": 1,
+      "parent": "bridge",
+      "color": "#75e3a3",
+      "angle": -5.759586531581287,
+      "kind": "framework",
+      "definition": "Provisional Boundary-Relative and Scale-Relative Realism",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0",
+      "name": "Physical Realization",
+      "level": 2,
+      "parent": "d2",
+      "color": "#75e3a3",
+      "angle": -6.459586531581287,
+      "kind": "branch",
+      "definition": "Inquiry into physical realization; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c0",
+      "name": "Dynamics",
+      "level": 3,
+      "parent": "d2b0",
+      "color": "#75e3a3",
+      "angle": -6.689586531581288,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Matter and energy; Fields and interactions; Spacetime.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c0l0",
+      "name": "Matter and energy",
+      "level": 4,
+      "parent": "d2b0c0",
+      "color": "#75e3a3",
+      "angle": -6.756586531581288,
+      "kind": "research_target",
+      "definition": "Track physical quantities and their transformations",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c0l1",
+      "name": "Fields and interactions",
+      "level": 4,
+      "parent": "d2b0c0",
+      "color": "#75e3a3",
+      "angle": -6.689586531581288,
+      "kind": "research_target",
+      "definition": "Identify interactions and dynamical variables within a model",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c0l2",
+      "name": "Spacetime",
+      "level": 4,
+      "parent": "d2b0c0",
+      "color": "#75e3a3",
+      "angle": -6.6225865315812875,
+      "kind": "research_target",
+      "definition": "Specify relevant spacetime domain and coordinate assumptions",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c1",
+      "name": "Thermodynamics",
+      "level": 3,
+      "parent": "d2b0",
+      "color": "#75e3a3",
+      "angle": -6.459586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Entropy; Dissipation; Irreversibility.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c1l0",
+      "name": "Entropy",
+      "level": 4,
+      "parent": "d2b0c1",
+      "color": "#75e3a3",
+      "angle": -6.526586531581287,
+      "kind": "research_target",
+      "definition": "Distinguish thermodynamic entropy from other information measures",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c1l1",
+      "name": "Dissipation",
+      "level": 4,
+      "parent": "d2b0c1",
+      "color": "#75e3a3",
+      "angle": -6.459586531581287,
+      "kind": "research_target",
+      "definition": "Track energy dispersal under declared system boundaries",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c1l2",
+      "name": "Irreversibility",
+      "level": 4,
+      "parent": "d2b0c1",
+      "color": "#75e3a3",
+      "angle": -6.392586531581287,
+      "kind": "research_target",
+      "definition": "Specify directionality and relevant thermodynamic conditions",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c2",
+      "name": "Constraints",
+      "level": 3,
+      "parent": "d2b0",
+      "color": "#75e3a3",
+      "angle": -6.229586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Symmetries; Conservation; Physical information.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c2l0",
+      "name": "Symmetries",
+      "level": 4,
+      "parent": "d2b0c2",
+      "color": "#75e3a3",
+      "angle": -6.296586531581287,
+      "kind": "research_target",
+      "definition": "Identify transformations leaving a specified quantity invariant",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c2l1",
+      "name": "Conservation",
+      "level": 4,
+      "parent": "d2b0c2",
+      "color": "#75e3a3",
+      "angle": -6.229586531581287,
+      "kind": "research_target",
+      "definition": "Check conservation within the model's domain and boundary",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b0c2l2",
+      "name": "Physical information",
+      "level": 4,
+      "parent": "d2b0c2",
+      "color": "#75e3a3",
+      "angle": -6.162586531581287,
+      "kind": "research_target",
+      "definition": "Distinguish physical implementation from semantic content",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1",
+      "name": "Multiscale Organization",
+      "level": 2,
+      "parent": "d2",
+      "color": "#75e3a3",
+      "angle": -5.759586531581287,
+      "kind": "branch",
+      "definition": "Inquiry into multiscale organization; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c0",
+      "name": "Individuation",
+      "level": 3,
+      "parent": "d2b1",
+      "color": "#75e3a3",
+      "angle": -5.9895865315812875,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Boundaries; Timescales; Identity.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c0l0",
+      "name": "Boundaries",
+      "level": 4,
+      "parent": "d2b1c0",
+      "color": "#75e3a3",
+      "angle": -6.056586531581288,
+      "kind": "research_target",
+      "definition": "Define the system and test alternatives to its boundary",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c0l1",
+      "name": "Timescales",
+      "level": 4,
+      "parent": "d2b1c0",
+      "color": "#75e3a3",
+      "angle": -5.9895865315812875,
+      "kind": "research_target",
+      "definition": "Declare duration and temporal grain",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c0l2",
+      "name": "Identity",
+      "level": 4,
+      "parent": "d2b1c0",
+      "color": "#75e3a3",
+      "angle": -5.922586531581287,
+      "kind": "research_target",
+      "definition": "Test continuity of organization under change and replacement",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c1",
+      "name": "Organization",
+      "level": 3,
+      "parent": "d2b1",
+      "color": "#75e3a3",
+      "angle": -5.759586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Emergence; Constraint propagation; Organizational closure.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c1l0",
+      "name": "Emergence",
+      "level": 4,
+      "parent": "d2b1c1",
+      "color": "#75e3a3",
+      "angle": -5.826586531581287,
+      "kind": "research_target",
+      "definition": "Test whether a macrodescription adds predictive or intervention value",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c1l1",
+      "name": "Constraint propagation",
+      "level": 4,
+      "parent": "d2b1c1",
+      "color": "#75e3a3",
+      "angle": -5.759586531581287,
+      "kind": "research_target",
+      "definition": "Trace how constraints alter accessible states across scales",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c1l2",
+      "name": "Organizational closure",
+      "level": 4,
+      "parent": "d2b1c1",
+      "color": "#75e3a3",
+      "angle": -5.692586531581287,
+      "kind": "research_target",
+      "definition": "Test mutual maintenance of organizational processes",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c2",
+      "name": "Persistence",
+      "level": 3,
+      "parent": "d2b1",
+      "color": "#75e3a3",
+      "angle": -5.529586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Memory; Adaptation; Evolution.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c2l0",
+      "name": "Memory",
+      "level": 4,
+      "parent": "d2b1c2",
+      "color": "#75e3a3",
+      "angle": -5.596586531581287,
+      "kind": "research_target",
+      "definition": "Test reconstructive constraint persistence over time",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c2l1",
+      "name": "Adaptation",
+      "level": 4,
+      "parent": "d2b1c2",
+      "color": "#75e3a3",
+      "angle": -5.529586531581287,
+      "kind": "research_target",
+      "definition": "Measure change in behavior under environmental conditions",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b1c2l2",
+      "name": "Evolution",
+      "level": 4,
+      "parent": "d2b1c2",
+      "color": "#75e3a3",
+      "angle": -5.4625865315812865,
+      "kind": "research_target",
+      "definition": "Specify variation, differential persistence and transmission",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2",
+      "name": "Cognition and Agency",
+      "level": 2,
+      "parent": "d2",
+      "color": "#75e3a3",
+      "angle": -5.059586531581287,
+      "kind": "branch",
+      "definition": "Inquiry into cognition and agency; operationalized through its subordinate categories.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c0",
+      "name": "Cognition",
+      "level": 3,
+      "parent": "d2b2",
+      "color": "#75e3a3",
+      "angle": -5.289586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Discrimination; Model formation; Meaning.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c0l0",
+      "name": "Discrimination",
+      "level": 4,
+      "parent": "d2b2c0",
+      "color": "#75e3a3",
+      "angle": -5.3565865315812875,
+      "kind": "research_target",
+      "definition": "Measure task-relevant distinctions in states or signals",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c0l1",
+      "name": "Model formation",
+      "level": 4,
+      "parent": "d2b2c0",
+      "color": "#75e3a3",
+      "angle": -5.289586531581287,
+      "kind": "research_target",
+      "definition": "Test internal or external representations against held-out outcomes",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c0l2",
+      "name": "Meaning",
+      "level": 4,
+      "parent": "d2b2c0",
+      "color": "#75e3a3",
+      "angle": -5.222586531581287,
+      "kind": "research_target",
+      "definition": "Investigate action-relevant relations rather than vocabulary alone",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c1",
+      "name": "Agency",
+      "level": 3,
+      "parent": "d2b2",
+      "color": "#75e3a3",
+      "angle": -5.059586531581287,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Counterfactual control; Autonomy; Distributed agency.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c1l0",
+      "name": "Counterfactual control",
+      "level": 4,
+      "parent": "d2b2c1",
+      "color": "#75e3a3",
+      "angle": -5.126586531581287,
+      "kind": "research_target",
+      "definition": "Compare outcomes under feasible alternative actions",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c1l1",
+      "name": "Autonomy",
+      "level": 4,
+      "parent": "d2b2c1",
+      "color": "#75e3a3",
+      "angle": -5.059586531581287,
+      "kind": "research_target",
+      "definition": "Measure graded dependence on external control",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c1l2",
+      "name": "Distributed agency",
+      "level": 4,
+      "parent": "d2b2c1",
+      "color": "#75e3a3",
+      "angle": -4.992586531581287,
+      "kind": "research_target",
+      "definition": "Locate causal contribution across coupled components",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c2",
+      "name": "Phenomenality",
+      "level": 3,
+      "parent": "d2b2",
+      "color": "#75e3a3",
+      "angle": -4.8295865315812865,
+      "kind": "category",
+      "definition": "Organizes the following operations or investigation targets: Consciousness; Sentience; Valence.",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c2l0",
+      "name": "Consciousness",
+      "level": 4,
+      "parent": "d2b2c2",
+      "color": "#75e3a3",
+      "angle": -4.896586531581287,
+      "kind": "research_target",
+      "definition": "Investigate multidimensional experience hypotheses with rival markers",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c2l1",
+      "name": "Sentience",
+      "level": 4,
+      "parent": "d2b2c2",
+      "color": "#75e3a3",
+      "angle": -4.8295865315812865,
+      "kind": "research_target",
+      "definition": "Investigate capacity for experience without substrate stipulation",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    },
+    {
+      "id": "d2b2c2l2",
+      "name": "Valence",
+      "level": 4,
+      "parent": "d2b2c2",
+      "color": "#75e3a3",
+      "angle": -4.762586531581286,
+      "kind": "research_target",
+      "definition": "Investigate positive and negative experience separately from task reward",
+      "source_refs": [
+        "ontology"
+      ],
+      "status": "proposed operational gloss",
+      "boundary": "task-defined",
+      "timescale": "task-defined"
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "op-formal-logic",
+      "name": "Formal logic and proof theory",
+      "definition": "Check formal entailment; separate validity from soundness.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d1b0c1"
+    },
+    {
+      "id": "op-category-theory",
+      "name": "Category theory",
+      "definition": "Test preservation of specified structure under mappings.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "bridge"
+    },
+    {
+      "id": "op-geometry",
+      "name": "Topology and geometry",
+      "definition": "Represent boundaries and organizational relationships.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b1c0"
+    },
+    {
+      "id": "op-information",
+      "name": "Information theory",
+      "definition": "Quantify distinguishability and translation loss under stated assumptions.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "bridge"
+    },
+    {
+      "id": "op-probability",
+      "name": "Probability and statistics",
+      "definition": "Compare likelihoods, calibrate uncertainty, test alternatives.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d1b1c0"
+    },
+    {
+      "id": "op-causal",
+      "name": "Causal models",
+      "definition": "Compare interventions and counterfactual outcomes under stated models.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b2c1"
+    },
+    {
+      "id": "op-dynamics",
+      "name": "Dynamical systems",
+      "definition": "Investigate stability, transitions and persistence.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b1c2"
+    },
+    {
+      "id": "op-control",
+      "name": "Control theory and cybernetics",
+      "definition": "Investigate feedback, regulation and graded control.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b2c1"
+    },
+    {
+      "id": "op-computability",
+      "name": "Computability theory",
+      "definition": "Characterize formal limits, separately from practical cost.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d1b2c1"
+    },
+    {
+      "id": "op-compression",
+      "name": "Algorithmic information theory",
+      "definition": "Compare description complexity and compression; do not assume computable exact Kolmogorov complexity.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d1b2c2"
+    },
+    {
+      "id": "op-thermodynamics",
+      "name": "Thermodynamics",
+      "definition": "Test physical implementation and resource constraints under explicit boundary conditions.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b0c1"
+    },
+    {
+      "id": "op-networks",
+      "name": "Network theory",
+      "definition": "Model distributed organization, without equating graph edges with causal relations.",
+      "kind": "mathematical_operator",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "candidate operator",
+      "target": "d2b1c1"
+    },
+    {
+      "id": "domain-art",
+      "name": "Art",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-religion",
+      "name": "Religion",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-philosophy",
+      "name": "Philosophy",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-biology",
+      "name": "Biology",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-psychology",
+      "name": "Psychology",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-sociology",
+      "name": "Sociology",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "domain-ethics",
+      "name": "Ethics",
+      "kind": "cross_cutting_domain",
+      "definition": "Domain of inquiry to which the triad can be applied; not a subordinate ontology.",
+      "source_refs": [
+        "bridge"
+      ],
+      "status": "proposed domain"
+    },
+    {
+      "id": "programme-tm",
+      "name": "Thermodynamic Monism",
+      "definition": "Corrigible research programme and constraint framework; not the umbrella ontology.",
+      "kind": "research_programme",
+      "source_refs": [
+        "tm",
+        "ontology"
+      ],
+      "status": "research programme"
+    },
+    {
+      "id": "programme-synth",
+      "name": "Synthbiosis",
+      "definition": "Investigate constitutive moral relevance, direct standing and patiency separately.",
+      "kind": "research_programme",
+      "source_refs": [
+        "synth"
+      ],
+      "status": "research programme"
+    }
+  ],
+  "edges": [
+    {
+      "from": "bridge",
+      "to": "d0",
+      "type": "interfaces_with",
+      "entails": false
+    },
+    {
+      "from": "d0",
+      "to": "d0b0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0",
+      "to": "d0b0c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c0",
+      "to": "d0b0c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c0",
+      "to": "d0b0c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c0",
+      "to": "d0b0c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0",
+      "to": "d0b0c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c1",
+      "to": "d0b0c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c1",
+      "to": "d0b0c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c1",
+      "to": "d0b0c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0",
+      "to": "d0b0c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c2",
+      "to": "d0b0c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c2",
+      "to": "d0b0c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b0c2",
+      "to": "d0b0c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0",
+      "to": "d0b1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1",
+      "to": "d0b1c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c0",
+      "to": "d0b1c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c0",
+      "to": "d0b1c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c0",
+      "to": "d0b1c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1",
+      "to": "d0b1c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c1",
+      "to": "d0b1c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c1",
+      "to": "d0b1c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c1",
+      "to": "d0b1c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1",
+      "to": "d0b1c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c2",
+      "to": "d0b1c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c2",
+      "to": "d0b1c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b1c2",
+      "to": "d0b1c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0",
+      "to": "d0b2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2",
+      "to": "d0b2c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c0",
+      "to": "d0b2c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c0",
+      "to": "d0b2c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c0",
+      "to": "d0b2c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2",
+      "to": "d0b2c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c1",
+      "to": "d0b2c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c1",
+      "to": "d0b2c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c1",
+      "to": "d0b2c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2",
+      "to": "d0b2c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c2",
+      "to": "d0b2c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c2",
+      "to": "d0b2c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d0b2c2",
+      "to": "d0b2c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "bridge",
+      "to": "d1",
+      "type": "interfaces_with",
+      "entails": false
+    },
+    {
+      "from": "d1",
+      "to": "d1b0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0",
+      "to": "d1b0c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c0",
+      "to": "d1b0c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c0",
+      "to": "d1b0c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c0",
+      "to": "d1b0c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0",
+      "to": "d1b0c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c1",
+      "to": "d1b0c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c1",
+      "to": "d1b0c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c1",
+      "to": "d1b0c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0",
+      "to": "d1b0c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c2",
+      "to": "d1b0c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c2",
+      "to": "d1b0c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c2",
+      "to": "d1b0c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1",
+      "to": "d1b1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1",
+      "to": "d1b1c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c0",
+      "to": "d1b1c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c0",
+      "to": "d1b1c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c0",
+      "to": "d1b1c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1",
+      "to": "d1b1c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c1",
+      "to": "d1b1c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c1",
+      "to": "d1b1c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c1",
+      "to": "d1b1c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1",
+      "to": "d1b1c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c2",
+      "to": "d1b1c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c2",
+      "to": "d1b1c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b1c2",
+      "to": "d1b1c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1",
+      "to": "d1b2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2",
+      "to": "d1b2c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c0",
+      "to": "d1b2c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c0",
+      "to": "d1b2c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c0",
+      "to": "d1b2c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2",
+      "to": "d1b2c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c1",
+      "to": "d1b2c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c1",
+      "to": "d1b2c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c1",
+      "to": "d1b2c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2",
+      "to": "d1b2c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c2",
+      "to": "d1b2c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c2",
+      "to": "d1b2c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b2c2",
+      "to": "d1b2c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "bridge",
+      "to": "d2",
+      "type": "interfaces_with",
+      "entails": false
+    },
+    {
+      "from": "d2",
+      "to": "d2b0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0",
+      "to": "d2b0c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c0",
+      "to": "d2b0c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c0",
+      "to": "d2b0c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c0",
+      "to": "d2b0c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0",
+      "to": "d2b0c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c1",
+      "to": "d2b0c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c1",
+      "to": "d2b0c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c1",
+      "to": "d2b0c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0",
+      "to": "d2b0c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c2",
+      "to": "d2b0c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c2",
+      "to": "d2b0c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b0c2",
+      "to": "d2b0c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2",
+      "to": "d2b1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1",
+      "to": "d2b1c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c0",
+      "to": "d2b1c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c0",
+      "to": "d2b1c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c0",
+      "to": "d2b1c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1",
+      "to": "d2b1c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c1",
+      "to": "d2b1c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c1",
+      "to": "d2b1c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c1",
+      "to": "d2b1c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1",
+      "to": "d2b1c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c2",
+      "to": "d2b1c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c2",
+      "to": "d2b1c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b1c2",
+      "to": "d2b1c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2",
+      "to": "d2b2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2",
+      "to": "d2b2c0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c0",
+      "to": "d2b2c0l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c0",
+      "to": "d2b2c0l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c0",
+      "to": "d2b2c0l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2",
+      "to": "d2b2c1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c1",
+      "to": "d2b2c1l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c1",
+      "to": "d2b2c1l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c1",
+      "to": "d2b2c1l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2",
+      "to": "d2b2c2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c2",
+      "to": "d2b2c2l0",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c2",
+      "to": "d2b2c2l1",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d2b2c2",
+      "to": "d2b2c2l2",
+      "type": "organizes",
+      "entails": false
+    },
+    {
+      "from": "d1b0c1",
+      "to": "op-formal-logic",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "bridge",
+      "to": "op-category-theory",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b1c0",
+      "to": "op-geometry",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "bridge",
+      "to": "op-information",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d1b1c0",
+      "to": "op-probability",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b2c1",
+      "to": "op-causal",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b1c2",
+      "to": "op-dynamics",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b2c1",
+      "to": "op-control",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d1b2c1",
+      "to": "op-computability",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d1b2c2",
+      "to": "op-compression",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b0c1",
+      "to": "op-thermodynamics",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "d2b1c1",
+      "to": "op-networks",
+      "type": "candidate_operator",
+      "entails": false
+    },
+    {
+      "from": "programme-tm",
+      "to": "d2b0",
+      "type": "investigates",
+      "entails": false
+    },
+    {
+      "from": "programme-synth",
+      "to": "d0b2",
+      "type": "investigates",
+      "entails": false
+    }
+  ],
+  "semantics": {
+    "organizes": "Taxonomy only; does not establish ontology, causal influence or evidential support.",
+    "interfaces_with": "Reciprocal accountability; no inherited authority.",
+    "candidate_operator": "Potentially useful method; verify assumptions and implementation.",
+    "investigates": "Research target; does not assert hypothesis.",
+    "support": "Only explicit claim support sets with independently justified warrants may be used by the reference impact operator."
+  },
+  "scope": {
+    "norms": "Ethos is normative; no is-ought transfer without a warranted bridge.",
+    "ontology": "PBSRR provisional; distinguish constructs, empirical claims, hypotheses and ontology.",
+    "phenomenality": "Do not infer phenomenal status from agency, cognition, substrate or closure alone."
+  },
+  "formulas": [
+    {
+      "id": "bayes",
+      "expression": "posterior odds = prior odds × likelihood ratio",
+      "conditions": "Two specified hypotheses, nonzero denominator and defined conditional probabilities.",
+      "status": "established identity under conditions"
+    },
+    {
+      "id": "dpi",
+      "expression": "I(X;Z) ≤ I(X;Y)",
+      "conditions": "Markov chain X → Y → Z; mutual information defined.",
+      "status": "established theorem under conditions"
+    },
+    {
+      "id": "landauer",
+      "expression": "Q ≥ k_B T ln 2",
+      "conditions": "Standard ideal isothermal erasure of one unbiased bit, appropriate heat bath and assumptions; not a universal price of cognition.",
+      "status": "conditional physical bound"
+    },
+    {
+      "id": "causal",
+      "expression": "T ∘ I ≈ I′ ∘ T",
+      "conditions": "Specify abstraction and intervention maps, outcomes, tolerance, domain and failures.",
+      "status": "schematic test obligation"
+    },
+    {
+      "id": "revision",
+      "expression": "M_(t+1) = R(M_t,E_t,C_t)",
+      "conditions": "Define revision operator, evidence, criticism, boundary and preservation conditions.",
+      "status": "proposed schema"
+    }
+  ]
+}
