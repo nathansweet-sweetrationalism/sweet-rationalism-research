@@ -30,5 +30,13 @@
     "No independent cross-model efficacy evaluation",
     "No claim that all 81 concepts are executable",
     "No live SVG browser visual inspection"
-  ]
+  ],
+  "readback": {
+    "pinned_commit": "22a24a97fe6ee29f465d800f3cc08b6ce8f9793e",
+    "verified_files": 9,
+    "reference_tests_replayed": 20,
+    "svg_node_labels": 121,
+    "jsonld_terms": 142,
+    "byte_exact_regeneration": true
+  }
 }

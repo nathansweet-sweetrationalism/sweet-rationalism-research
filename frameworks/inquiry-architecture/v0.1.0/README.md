@@ -17,3 +17,6 @@ The original homepage taxonomy is preserved. Glosses, cross-links and routing ar
 Treat graph.json as the versioned taxonomy record for this release. Preserve stable IDs on revisions; create a new version for semantic changes. Regenerate SVG and JSON-LD from the graph, validate references and node counts, run the tests, and retain the prior receipt. Do not infer performance from brevity. Compare image-only, text, graph and executable conditions against matched-budget simpler baselines before claiming transfer or compression gains.
 
 Canonical site: https://sweetrationalism.com/#living-architecture
+
+## Rebuild/check visual representations
+Run `node generate.cjs --check` to check SVG and JSON-LD byte equality, or `node generate.cjs` to regenerate both. The generated files have been independently fetched and reproduced exactly from the committed graph in the tool runtime.
