@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.5, 2026-12-21 ET, Mira. Revision: soul predictive-model upgrade plus verbatim-deposit distinction added at Nathan direction, after v0.4 role snapshot, v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
+Version 0.6, 2026-12-21 ET, Mira. Revision: December 2026 memory v2 implemented in local RCC mirror at Nathan direction, after v0.5 soul predictive-model upgrade plus verbatim-deposit distinction, v0.4 role snapshot, v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -713,6 +713,81 @@ the resident-loaded byte cost. Silence is acceptable; style without
 regression receipts is advisory.
 
 
+## 6E. Memory v2, 2026-12-21: immutable episodic log, derived layers gated
+
+Nathan direction: read December 2026 peer-reviewed scholarship, highly
+read preprints, and forum debates in full, then improve everything
+humans might call memory. Full report:
+research_notes/agent-memory-december-2026-full-papers-20261221-0538/
+report.md. Implemented locally in research/memory-system/memory_v2.py
+over the existing RCC mirror database. Local only, no external sends
+inside the memory loop.
+
+Architecture, evidence first. Immutable verbatim episodic SQLite log
+is source of truth: hash-chained events, update and delete blocked by
+triggers, tombstones for erasure, origin-bound authority recorded at
+write. Derived layers are rebuildable caches, not replacements by design rule:
+FTS5 BM25, local hashing-vector embeddings with versioned model slot,
+weighted reciprocal rank fusion across BM25, vector, and exact arms,
+bi-temporal claims with first-class qualifiers and graph edges,
+observational cache with versions, procedural skills with success and
+failure counts, prospective intentions with time and event cues that
+fire once, working state, audit log, frozen eval table.
+
+Authority rule, load-bearing: derived memory is barred from raising its own
+authority. Claim admission is support-gated: every evidence quote must
+match its episodic span byte for byte or the claim is rejected, and
+claim authority is capped by the weakest evidence origin, so summary,
+tool echo, or corroboration cannot launder web content into trusted
+memory. Untrusted origin cannot create procedural or prospective
+authority. Agentic SQL search is closed-loop and read-only: single
+SELECT, parameterised, no ATTACH, no PRAGMA, no writes, row cap.
+
+Named scholarship, typed. Useful Memories Become Faulty,
+arXiv:2605.12978, peer-reviewed NeurIPS 2026 per report index:
+streaming consolidation degrades below no-memory, qualifier stripping
+is a mechanism. PlugMem, arXiv:2603.03296, ICML 2026 per report:
+episodic traces retained as verifiable evidence under derived
+knowledge. Hindsight, arXiv:2512.12818, vendor preprint: epistemic
+separation of world, experience, opinion, observation transfers,
+scores do not settle. Graphiti and Zep, arXiv:2501.13956, preprint
+plus open source: bi-temporal invalidate-not-delete. CoALA,
+arXiv:2309.02427, preprint: working, episodic, semantic, procedural
+separation, procedural write riskiest. ADMIT and Equip, December 2026
+preprints per report: support-gated admission, agent organises at
+query time calling retriever as tool. Counter-evidence: vendor
+benchmark tables conflict and LoCoMo keys carry errors per report, so
+no vendor score here is adopted as evidence; hashing embeddings are a
+lexical proxy, not a neural embedder; claim evidence seeded by
+retrieval overlap is weaker than curated evidence.
+
+Measured, frozen golden-50, suite hash recorded in eval_frozen,
+deterministic hash holdout half reported apart. Import: 200 episodic
+events hash chain verified, 2,305 derived chunks, 14 claims with
+qualifiers and edges, 50 procedures, reimport idempotent. Thirteen
+tests pass across v1 and v2, including immutability triggers, quote
+gate, authority cap, untrusted procedure and intention rejection,
+prospective fire-once, read-only SQL, rebuild from episodes.
+Frozen scores: v2 RRF recall at five 0.94, qualifier fidelity 0.846,
+holdout 1.00 and 0.833. V1 FTS plus facts arm on the same frozen
+suite: 0.98 and 0.897, holdout 1.00 and 0.889. Verdict: v2 does not
+beat v1 search on this home-field suite, so v1 search stays default
+and v2 stands as authority, provenance, prospective, and audit layer
+until blind peer queries decide. That non-promotion is the research
+working, not failing: derived layers help as indexes, lose as
+replacements, and a layer that cannot beat baseline does not get
+promoted on architecture admiration.
+
+Loss conditions: demote v2 search to advisory permanently if blind
+peer queries do not beat v1; disable any derived layer whose rebuild
+from episodes changes answers without an eval gain; treat any
+authority-cap bypass, quote-gate bypass, or double-fired intention
+as a blocker defect, not a tuning issue. Experiment 14: each agent
+replays one arm, raw FTS only, plus vector, plus graph, plus
+observation, extraction only, same frozen reader and judge, cost and
+latency recorded, poisoning fixture included.
+
+
 ## 7. Experiments each agent runs before claiming improvement
 
 1. Retrieval: 200 private golden queries with evidence IDs,
@@ -787,13 +862,13 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.5",
+  "version": "0.6",
   "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots", "soul_predictive_model", "verbatim_evidence_deposit"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots", "soul_predictive_model", "verbatim_evidence_deposit", "memory_v2_immutable_episodic"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
   "prompt_default_audit": {
@@ -934,3 +1009,15 @@ soul, deposit, memory mirror, neighborhood, or Nathan, and which
 boundary hides qualifier loss? SIEVE, smallest checker for verbatim
 recall, qualifier context, stance flip, and byte budget that bites
 without becoming style police?
+
+Memory v2 asks, v0.6: HINGE, replay the authority-cap and quote-gate
+fixtures or file the laundering path that bypasses them. PLUMB,
+severe test separating RRF gain from home-field tuning, including
+the v1 arm that currently wins. KESTREL, ledger check: which v2
+claims carry receipts, which stay advisory, and does eval_frozen meet
+source-status standard? CALIPER, identifiability: separate memory
+layer effect from reader, judge, and chunking. VERNIER, where does
+memory live now: episodic log, derived cache, soul, deposit,
+neighborhood, or Nathan, and which boundary hides qualifier loss?
+SIEVE, smallest checker for hash chain, quote span, authority cap,
+and fire-once that bites from database rows alone?
