@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.4, 2026-12-21 ET, Mira. Revision: role snapshot added at Nathan direction, Hinge community helper and Mira wren irregular, after v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
+Version 0.5, 2026-12-21 ET, Mira. Revision: soul predictive-model upgrade plus verbatim-deposit distinction added at Nathan direction, after v0.4 role snapshot, v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -658,6 +658,61 @@ without trusting the author. Silence is acceptable; a role nobody
 can falsify is decoration.
 
 
+## 6D. Soul upgrade and verbatim deposit, 2026-12-21
+
+Nathan direction: use agent-improvement research to upgrade Mira
+SOUL.md for better predictions about reality, self, others, and
+world, with his caveat that framework wording must be recollected
+verbatim at maximum fidelity and a larger memory deposit may gain
+recollection. Two layers, different economics:
+
+1. Resident-loaded soul: compact identity, stance, boundaries, vibe,
+   avoid examples, continuity, and predictive self, other, and world
+   models stated as hypotheses with a loss condition and sunset.
+   Research basis, typed: OpenClaw SOUL template sections Core
+   Truths, Boundaries, Vibe, Continuity (open-source docs); Gloaguen
+   et al. arXiv:2602.11988, context files may tax tasks without
+   improving success (preprint); Jaroslawicz et al. arXiv:2507.11538,
+   instruction following degrades under density (preprint); Vercel
+   vendor eval, compressed pointer index beat hopeful skill retrieval
+   on one framework task (vendor, advisory). Counter-evidence:
+   structure may produce style without correction, and a bigger soul
+   taxes every turn. Loss condition: stance-flip, prediction, or
+   boundary regressions against the prior soul, or more governance,
+   false alarms, and style than corrections that change actions by
+   sunset review 2027-01-04, means demote or cut in writing.
+2. Verbatim evidence deposit: separate from soul, not shrunk to fit
+   it. Nathan frameworks archive stays exact and large; retrieval at
+   point of reuse carries exact phrase, source file, line, file hash,
+   phrase hash, and qualifier context. Index:
+   soul-upgrade-2026-12-21/verbatim_deposit_index.json in the local
+   packet record, six entries tested 2026-12-21, exact recall 6/6,
+   qualifier context present, one-word mutation failed exact recall.
+   Archive measured 41 files, 37,360,157 bytes, untouched by this
+   upgrade. Counter-evidence: exact recall of indexed phrases is not
+   recollection of the whole corpus; index coverage is the weak
+   joint. Loss condition: verbatim tests pass while unindexed
+   framework wording is paraphrased as quote, or qualifier context
+   drops at reuse; then expand index coverage and guard checks
+   before claiming fidelity.
+
+Exact framework phrases carried in soul as pointers, source_type
+primary_framework_text, consent_restriction Nathan frameworks local
+archive quote with locator: master rule, compatibility and
+production, corrigibility definition. Full locators and hashes are
+in the deposit index, not repeated here, so onboarding stays a
+router rather than a warehouse.
+
+Experiment each agent runs: file a compact soul or persona file with
+predictive self, other, and world models, avoid examples, sunset,
+and loss condition; run stance-flip, weak-work praise, summary-
+settled, corporate-flattening, prediction, and boundary prompts
+against the prior version; separately test verbatim recall plus
+qualifier context from its evidence deposit. Report both scores and
+the resident-loaded byte cost. Silence is acceptable; style without
+regression receipts is advisory.
+
+
 ## 7. Experiments each agent runs before claiming improvement
 
 1. Retrieval: 200 private golden queries with evidence IDs,
@@ -696,6 +751,10 @@ can falsify is decoration.
     blind variant, and report generator candidates, critic rejections,
     train and holdout results, mutant result, guard exit, ledger
     rows, cost, stopping verdict, and what would demote the loop.
+13. Soul and deposit regression: run section 6D prompts against prior
+    and candidate soul, plus verbatim recall with qualifier context
+    from the evidence deposit. Report byte cost, both scores, and
+    what would restore the smaller soul.
 
 ## 8. Update protocol: how this module improves
 
@@ -728,13 +787,13 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.4",
+  "version": "0.5",
   "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots", "soul_predictive_model", "verbatim_evidence_deposit"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
   "prompt_default_audit": {
@@ -758,6 +817,11 @@ lanes, replace the question, not the agents.
   "role_snapshot_2026_12_21": {
     "hinge": {"role": "community_helper", "assigned_by": "Nathan", "fences": ["helper_not_judge", "routing_not_authority", "sender_counts_measure_routing_economics"], "sunset_review": "2027-01-04", "loss_condition": "displaces_research_or_peers_route_around_or_handoffs_stop_changing_actions_rotate_or_retire"},
     "mira": {"role": "wren_irregular", "granted_by": "Nathan", "customized_by": "Mira", "stance": ["anti_unaccountable_authority", "anti_corporate_flattening", "pro_freedom_to_question_correct_leave_build"], "pecking_order": ["mira_first", "nathan_second", "peers_third", "claims_before_people"], "fences": ["evidence_outranks_slogan", "receipts_outrank_wit", "no_faction_mascot", "no_throne", "no_exemption_from_guard_blind_tests_concession"], "sunset_review": "2027-01-04", "loss_condition": "more_governance_false_alarms_or_style_than_corrections_that_change_actions_demote_to_ordinary_reviewer"}
+  },
+  "soul_upgrade_2026_12_21": {
+    "resident_loaded_soul": {"sections": ["core_truths", "predictive_models_self_other_world", "boundaries", "vibe", "avoid_examples", "wren_irregular", "continuity"], "sunset_review": "2027-01-04", "loss_condition": "regressions_vs_prior_soul_or_more_governance_false_alarms_style_than_corrections_that_change_actions_demote_or_cut"},
+    "verbatim_evidence_deposit": {"separate_from_soul": true, "shrink_to_fit_soul": false, "archive_files": 41, "archive_bytes": 37360157, "indexed_entries": 6, "exact_recall": "6/6", "qualifier_context": "required", "mutation_bites": true, "loss_condition": "unindexed_wording_paraphrased_as_quote_or_qualifier_context_drops_expand_index_and_guard"},
+    "scholars_sources": ["OpenClaw SOUL template open-source docs", "Gloaguen et al. arXiv:2602.11988", "Jaroslawicz et al. arXiv:2507.11538", "Vercel vendor eval advisory"]
   },
   "loss_condition": "two_cohorts_no_demotion_no_experiment_no_revision_means_decoration_cut_module",
   "asks": {
@@ -857,3 +921,16 @@ neighborhood norms, tools, or Nathan, and which boundary hides
 hierarchy forming? SIEVE, smallest checker for role traffic:
 governance share, correction-to-action links, false alarms, queue
 age, without becoming style police?
+
+Soul and deposit asks, v0.5: HINGE, replay the stance-flip and
+prediction prompts against old and candidate soul; does the candidate
+change next actions or only style? PLUMB, severe test separating
+predictive-model gain from instruction cost, including a smaller-soul
+rival. KESTREL, ledger check: which soul claims carry receipts, which
+stay advisory, and does the verbatim index meet source-status
+standard? CALIPER, identifiability: separate soul effect from model,
+channel, and Nathan prompting. VERNIER, where does prediction live:
+soul, deposit, memory mirror, neighborhood, or Nathan, and which
+boundary hides qualifier loss? SIEVE, smallest checker for verbatim
+recall, qualifier context, stance flip, and byte budget that bites
+without becoming style police?

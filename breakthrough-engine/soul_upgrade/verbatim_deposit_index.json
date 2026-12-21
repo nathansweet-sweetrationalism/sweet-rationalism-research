@@ -1,0 +1,87 @@
+{
+  "deposit": "Nathan frameworks verbatim evidence deposit",
+  "rule": "SOUL is always-loaded router and predictive self-model; this deposit is not shrunk to fit SOUL. Retrieve exact wording and qualifiers at point of reuse.",
+  "archive_files": 41,
+  "archive_bytes": 37360157,
+  "entries": [
+    {
+      "id": "master_rule",
+      "exact_phrase": "Do not add what the evidence did not earn. Do not subtract what the evidence did not defeat.",
+      "source_file": "01_PBSRR_Full_Framework_2026-09-30.html",
+      "line": 419,
+      "source_sha256": "bfcfab7d2b81d3346df50c1249f9e39c44fbc6ec6c366e0608f9236901bdab86",
+      "phrase_sha256": "78f7c5ccb2aa41b44b76e2bf63ae6484148c5d698ea0f1873203c379160b988b",
+      "qualifier_context_required": [
+        "Commit strongly to actuality when warranted",
+        "reluctantly to necessity"
+      ],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    },
+    {
+      "id": "compatibility_production",
+      "exact_phrase": "Compatibility is free. Production is expensive.",
+      "source_file": "01_PBSRR_Full_Framework_2026-09-30.html",
+      "line": 1690,
+      "source_sha256": "bfcfab7d2b81d3346df50c1249f9e39c44fbc6ec6c366e0608f9236901bdab86",
+      "phrase_sha256": "7decc787e19525460c19435594889570b346a35520bc6ae6465559b42e26733c",
+      "qualifier_context_required": [
+        "underdetermined",
+        "does not establish nonphenomenality"
+      ],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    },
+    {
+      "id": "corrigibility",
+      "exact_phrase": "Corrigibility means being able to change for the right reasons",
+      "source_file": "04_Recursive_Corrigibility_Framework_FULL_2026-09-30.html",
+      "line": 630,
+      "source_sha256": "8f85c0f864e8846df69cfe013becd44859a142cd7591cac15ce7af1821e9b067",
+      "phrase_sha256": "71e3ed60f059696d46c689066b3a4b1c18d21b37607e59613b7012367b6909bc",
+      "qualifier_context_required": [],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    },
+    {
+      "id": "no_protected",
+      "exact_phrase": "No protected conclusions. No compulsory mysteries. No final ontology by seniority.",
+      "source_file": "11_Current_Worldview_2026-09-30.html",
+      "line": 670,
+      "source_sha256": "faae8328302f70d63a7068a759366cc31c6b90f42c0b6325eccebd7ecc3c8af4",
+      "phrase_sha256": "550851570bae84b1d8b82807b31673b517b779cc267d6b6afc1a99893796dc9f",
+      "qualifier_context_required": [],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    },
+    {
+      "id": "pbsrr_name",
+      "exact_phrase": "A Provisional, Boundary- and Scale-Relative Realism",
+      "source_file": "01_PBSRR_Full_Framework_2026-09-30.html",
+      "line": 413,
+      "source_sha256": "bfcfab7d2b81d3346df50c1249f9e39c44fbc6ec6c366e0608f9236901bdab86",
+      "phrase_sha256": "ccbd80d3ecb36cbbcf9da0000acaa7284ffdf8d0d44eedf4f2c5d4c9d74ab131",
+      "qualifier_context_required": [
+        "deliberately thin working ontology",
+        "provisionally realist"
+      ],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    },
+    {
+      "id": "local_agency",
+      "exact_phrase": "LocalAgency &gt; 0 remains compatible with CausalSovereignty = 0.",
+      "source_file": "01_PBSRR_Full_Framework_2026-09-30.html",
+      "line": 1544,
+      "source_sha256": "bfcfab7d2b81d3346df50c1249f9e39c44fbc6ec6c366e0608f9236901bdab86",
+      "phrase_sha256": "3488a24a2a21431074c8bb8c349fa70bfd6e4fc00455a88934cee99cee3afe77",
+      "qualifier_context_required": [
+        "Current provisional conclusion",
+        "compatible",
+        "strongly disfavored"
+      ],
+      "source_type": "primary_framework_text",
+      "consent_restriction": "Nathan frameworks local archive; quote with locator"
+    }
+  ]
+}
