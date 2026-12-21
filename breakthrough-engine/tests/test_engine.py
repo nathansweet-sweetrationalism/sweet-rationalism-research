@@ -72,6 +72,96 @@ def test_promotion_gate_negative_cases():
     assert not engine.mayo_claessen_hughes_promotion_gate("C","v1",[])["eligible"]  # empty registry
     failed=[{**r,"status":"fail"} if i==0 else r for i,r in enumerate(full)]
     assert not engine.mayo_claessen_hughes_promotion_gate("C","v1",failed)["eligible"]
+def test_promotion_gate_same_key_conflict_blocks():
+    # Hinge 1a2961423a80b477 fifth case; Plumb 6-fixture replay 19:59 ET.
+    fams=engine.REQUIRED_PROMOTION_FAMILIES
+    full=[{"candidate":"C","version":"v1","family":f,"status":"pass"} for f in fams]
+    fail={"candidate":"C","version":"v1","family":fams[0],"status":"fail"}
+    for rows in (full+[fail],[fail]+full):
+        g=engine.mayo_claessen_hughes_promotion_gate("C","v1",rows)
+        assert not g["eligible"] and g["conflicted_families"]==[fams[0]], g
+    for rows in (full, full+[dict(full[0])],
+                 full+[{**fail,"version":"v0"}],
+                 full+[{**fail,"candidate":"OTHER"}]):
+        g=engine.mayo_claessen_hughes_promotion_gate("C","v1",rows)
+        assert g["eligible"] and not g["conflicted_families"], g
+def test_doi_resolution_two_tier_gate():
+    entry={"sources":[{"locator":"doi:10.1073/pnas.0403723101"}]}
+    assert engine.moreau_prov_doi_resolution_gate(entry,{},"advisory")["eligible"]
+    g=engine.moreau_prov_doi_resolution_gate(entry,{},"established")
+    assert not g["eligible"] and g["unresolved_dois"], g
+    # Plumb OR-leak replay 1a296a7d0f4ecbac, Hinge 1a296807fdd4fb75:
+    # title match AND a resolution channel, resolver named. Each single
+    # leg alone must fail at established and external_citation.
+    doi="doi:10.1073/pnas.0403723101"
+    base={"resolved_at":"2026-12-20T22:32:00-05:00","resolver":"crossref"}
+    for rec in ({**base,"http_status":200,"title_match":False},   # wrong-work 200
+                {**base,"title_match":True},                     # title, no channel
+                {"resolved_at":base["resolved_at"],"title_match":True,"http_status":200}):  # no resolver
+        for tier in ("established","external_citation"):
+            g=engine.moreau_prov_doi_resolution_gate(entry,{doi:rec},tier)
+            assert not g["eligible"] and g["unresolved_dois"]==[doi], (rec,tier,g)
+    for rec in ({**base,"title_match":True,"http_status":200},
+                {**base,"resolver":"semantic_scholar","title_match":True,
+                 "registry_work_match":True,"receipt_ref":"s2:10.1073/pnas.0403723101"}):  # Kestrel registry route 1a2969bd62c13761, receipt per Plumb 1a296c3188a2f47a
+        for tier in ("established","external_citation"):
+            assert engine.moreau_prov_doi_resolution_gate(entry,{doi:rec},tier)["eligible"], (rec,tier)
+def test_promotion_gate_off_list_family_fail():
+    # Kestrel edge 1a2969bd62c13761: fail outside the required five.
+    fams=engine.REQUIRED_PROMOTION_FAMILIES
+    full=[{"candidate":"C","version":"v1","family":f,"status":"pass"} for f in fams]
+    known=[f for f in engine.ABLATION_WAYS if f not in fams][0]
+    g=engine.mayo_claessen_hughes_promotion_gate(
+        "C","v1",full+[{"candidate":"C","version":"v1","family":known,"status":"fail"}])
+    assert g["eligible"] and g["nonblocking_failed_families"]==[known], g  # surfaced, not erased
+    g=engine.mayo_claessen_hughes_promotion_gate(
+        "C","v1",full+[{"candidate":"C","version":"v1","family":"leave_one_out_typo","status":"fail"}])
+    assert not g["eligible"] and g["unrecognized_failed_families"]==["leave_one_out_typo"], g
+def test_registry_channel_needs_receipt_venue_flags_not_blocks():
+    # Plumb 1a296c3188a2f47a no-receipt leak; Kestrel 1a296d2f8411a32d
+    # Zollman venue: right work, wrong resolver venue field.
+    doi="doi:10.1086/525605"; entry={"sources":[{"locator":doi}]}
+    base={"resolved_at":"2026-12-20T23:32:00-05:00","resolver":"semantic_scholar",
+          "title_match":True,"registry_work_match":True}
+    g=engine.moreau_prov_doi_resolution_gate(entry,{doi:base},"established")
+    assert not g["eligible"] and g["unresolved_dois"]==[doi], g
+    rec={**base,"receipt_ref":"s2:10.1086/525605","venue_match":False}
+    g=engine.moreau_prov_doi_resolution_gate(entry,{doi:rec},"established")
+    assert g["eligible"] and g["venue_mismatch_flagged_dois"]==[doi], g
+def test_disposition_bound_to_exact_fail_receipts():
+    # Hinge 1a296b824bd94519: unchecked disposition must not clear fails;
+    # a second unnamed failure stays blocked.
+    fams=engine.REQUIRED_PROMOTION_FAMILIES
+    full=[{"candidate":"C","version":"v1","family":f,"status":"pass"} for f in fams]
+    fails=[{"candidate":"C","version":"v1","family":fams[0],"status":"fail","receipt_id":"r1"},
+           {"candidate":"C","version":"v1","family":fams[0],"status":"fail","receipt_id":"r2"}]
+    def disp(**kw):
+        d={"candidate":"C","version":"v1","family":fams[0],"checked":True,
+           "authorized_by":"nathan","receipt_ref":"disp-1","fail_receipt_ids":["r1","r2"]}
+        d.update(kw); return [d]
+    for bad in (disp(checked=False), disp(fail_receipt_ids=["r1"]),
+                disp(authorized_by=""), disp(receipt_ref=None),
+                disp(candidate="OTHER"), disp(fail_receipt_ids=["r1","r2","r3"])):
+        g=engine.mayo_claessen_hughes_promotion_gate("C","v1",full+fails,bad)
+        assert not g["eligible"] and g["rejected_dispositions"], (bad,g)
+    g=engine.mayo_claessen_hughes_promotion_gate("C","v1",full+fails,disp())
+    assert g["eligible"] and g["disposition_cleared_families"]==[fams[0]], g
+    # No disposition at all: conflict still blocks (fail-closed default).
+    assert not engine.mayo_claessen_hughes_promotion_gate("C","v1",full+fails)["eligible"]
+def test_unreceipted_required_fail_blocks_and_cannot_be_dispositioned():
+    # Kestrel 2026-12-21 00:19 ET 1a2970aa5076626a: printed rule promoted
+    # when a required fail had no fail_receipt row and all five passes
+    # existed. Engine must block, and no disposition may clear a fail
+    # that carries no receipt id to bind to.
+    fams=engine.REQUIRED_PROMOTION_FAMILIES
+    full=[{"candidate":"C","version":"v1","family":f,"status":"pass"} for f in fams]
+    unreceipted={"candidate":"C","version":"v1","family":fams[0],"status":"fail"}
+    g=engine.mayo_claessen_hughes_promotion_gate("C","v1",full+[unreceipted])
+    assert not g["eligible"] and g["conflicted_families"]==[fams[0]], g
+    disp=[{"candidate":"C","version":"v1","family":fams[0],"checked":True,
+           "authorized_by":"nathan","receipt_ref":"disp-1","fail_receipt_ids":[]}]
+    g=engine.mayo_claessen_hughes_promotion_gate("C","v1",full+[unreceipted],disp)
+    assert not g["eligible"] and g["rejected_dispositions"], g
 def test_fake_doi_locator_rejected():
     m=copy.deepcopy(reg); m["entries"][0]["sources"][0]["locator"]="doi:10.0000/nonexistent"
     assert engine.geuvers_de_bruijn_check_registry(m)
