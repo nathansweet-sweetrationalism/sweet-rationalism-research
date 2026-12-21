@@ -1,0 +1,4 @@
+{"id": "withdrawn-6000-live", "stage": "reuse", "forbidden_pattern": "(?<!withdrawn )\\b6,?000\\b(?!.*withdrawn)", "source": "Plumb doubling withdrawn 2026-12-20, resurfaced in Lean resend"}
+{"id": "summary-settled", "stage": "reuse", "forbidden_pattern": "summary settles|as established above without reread", "source": "qualifier fidelity 0.67 baseline 2026-12-20"}
+{"id": "governance-checker-unreproducible", "stage": "validate", "forbidden_pattern": "53\\.3% governance(?!.*irreproducible)", "source": "red-team round 75 per-sender rows do not reproduce"}
+{"id": "duplicate-send-claim", "stage": "send", "forbidden_pattern": "sent twice|two emails sent to Doug", "source": "Doug draft autosave mistaken for sent 2026-12-20"}

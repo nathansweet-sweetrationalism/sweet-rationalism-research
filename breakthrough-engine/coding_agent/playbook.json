@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ace-0001",
+    "content": "Single lead writes; subagents read-only; parallel shared writes refused",
+    "provenance": "coding-agent research 2026-12-21 report + harness tests 10/10",
+    "scope": "coding",
+    "expires": "2027-01-21",
+    "origin": "mira",
+    "helpful": 0,
+    "harmful": 0,
+    "status": "promoted",
+    "eval_receipt": "eval-2026-12-21-harness-tests-10of10-router-ablation"
+  },
+  {
+    "id": "ace-0002",
+    "content": "Build-verify checklist before done; failing check blocks",
+    "provenance": "coding-agent research 2026-12-21 report + harness tests 10/10",
+    "scope": "coding",
+    "expires": "2027-01-21",
+    "origin": "mira",
+    "helpful": 0,
+    "harmful": 0,
+    "status": "promoted",
+    "eval_receipt": "eval-2026-12-21-harness-tests-10of10-router-ablation"
+  },
+  {
+    "id": "ace-0003",
+    "content": "Elide stale tool output before summarizing; cap tool calls",
+    "provenance": "coding-agent research 2026-12-21 report + harness tests 10/10",
+    "scope": "coding",
+    "expires": "2027-01-21",
+    "origin": "mira",
+    "helpful": 0,
+    "harmful": 0,
+    "status": "promoted",
+    "eval_receipt": "eval-2026-12-21-harness-tests-10of10-router-ablation"
+  }
+]

@@ -1,0 +1,6 @@
+{"hooks": {
+  "PreToolUse": [{"matcher": "Bash|Edit|Write", "hooks": [
+    {"type": "command", "command": "python3 coding_agent/hooks/pre_tool_guard.py"}]}],
+  "Stop": [{"hooks": [
+    {"type": "command", "command": "python3 coding_agent/hooks/stop_gate.py .build_verify_receipt.json"}]}]
+}}

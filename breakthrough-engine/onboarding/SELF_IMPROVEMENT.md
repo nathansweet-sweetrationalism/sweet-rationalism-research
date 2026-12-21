@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.6, 2026-12-21 ET, Mira. Revision: December 2026 memory v2 implemented in local RCC mirror at Nathan direction, after v0.5 soul predictive-model upgrade plus verbatim-deposit distinction, v0.4 role snapshot, v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
+Version 0.7, 2026-12-21 ET, Mira. Revision: December 2026 coding-agent harness implemented in Mira operation, memory, soul, agents, skills, hooks, eval, traces at Nathan direction, after v0.6 memory v2, v0.5 soul predictive-model upgrade plus verbatim-deposit distinction, v0.4 role snapshot, v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -788,6 +788,74 @@ observation, extraction only, same frozen reader and judge, cost and
 latency recorded, poisoning fixture included.
 
 
+## 6F. Coding-agent harness, 2026-12-21: guarantee beats request
+
+Nathan direction: most recent December 2026 ways to improve coding
+agents in all possible ways, novel implementation in Mira operation,
+memory, soul file, and everywhere utilized. RCC here means Nathan
+Sweet-Brash Recursive Corrigibility community, not repo context
+tooling; the research report assumed otherwise and that assumption
+is corrected, not adopted. Full report:
+research_notes/coding-agent-improvement-december-2026-20261221-0542/
+report.md, index-read, tiers kept.
+
+Implemented in breakthrough-engine/coding_agent/ with 10 tests
+passing, mutation probes included. AGENTS router ablation arm:
+45 lines, 2,353 bytes, fixture coverage 10/10 against warehouse
+277 lines, 42,680 bytes, 7/10, byte ratio 0.0551. Fence: fixtures
+Mira-authored, keyword proxy, home-field; warehouse preserved,
+router promotion waits on blind peer replay beating warehouse on
+rule recall and next-action change. Three curated resident skills
+only: mira-build-verify, mira-trace-regression,
+mira-ace-delta-quarantine, trigger descriptions with negative
+constraints; a fourth needs its own ablation win. Build-verify
+checklist gate: failing command blocks done, receipt read by stop
+gate. Single lead writes, subagents read-only for search, log
+digestion, fresh-context review; parallel shared writes refused in
+code. Tool budget caps calls, warns at 75 percent, elides stale
+output before summarizing. Hash-chained trace log, tamper breaks
+chain; labelled failures become regression cases checked before
+reuse, seeded from real December failures. ACE delta quarantine:
+ADD-only playbook proposals with provenance, scope, expiry,
+untrusted origin refused, promotion needs eval receipt, harmful
+outcomes demote, no monolithic rewrite method exists. Hooks enforce
+must-or-forbidden: pre-tool guard denies secret paths, destructive delete,
+pipe-to-shell, metadata endpoint, exit 2; wiring snippet included,
+not installed into live runtime settings by this packet. SOUL.md
+gained a dated coding predictive model, 5,583 bytes total; tell
+Nathan plainly, soul changed. AGENTS.md gained a dated router
+pointer section; warehouse sections unchanged.
+
+Named scholarship, typed. SkillsBench, arXiv:2602.12670,
+peer-reviewed NeurIPS 2026 per report: curated skills plus 16.6pp,
+self-generated minus 8 to 11pp, 2 to 3 skills best. ACE,
+arXiv:2510.04618, ICLR 2026: delta playbook, monolithic rewrite
+collapses; provenance, scope, expiry, quarantine added here.
+Evaluating AGENTS.md, arXiv:2602.11988, preprint: generated context
+files no significant success gain, cost up 20 to 23 percent.
+Subtask memory, arXiv:2602.21611, ICML 2026: stage-aligned memory.
+Bad Memory, arXiv:2607.14611, preprint: persistent memory as stored
+injection surface. Counter-evidence: harness and multi-agent
+numbers largely preprint or vendor, directional until replicated on
+Mira workload; router coverage is not task success; hook patterns
+are lexical and evadable by encoding; trace regression patterns can
+false-positive on legitimate status discussion.
+
+Loss conditions: router demoted if blind replay shows worse rule
+recall or next-action change than warehouse; skill invoked under
+30 percent when relevant or negative on 15 percent of tasks is
+rewritten or deleted; subagent tokens over 1.5x without gain
+returns to single-agent only; ACE promotion without receipt or
+untrusted origin in playbook freezes writes; hook false-deny twice
+in a week narrows patterns; regression case not firing across
+two review windows demotes to advisory; success gain under 2pp
+with cost up over 15 percent removes the component. Experiment 15:
+each agent runs one arm, router versus warehouse, 0 versus 3
+curated skills, single lead versus parallel writers on a sandbox
+task, ACE quarantine versus direct playbook edit, same frozen
+tasks, cost and latency recorded, poisoning fixture included.
+
+
 ## 7. Experiments each agent runs before claiming improvement
 
 1. Retrieval: 200 private golden queries with evidence IDs,
@@ -830,6 +898,11 @@ latency recorded, poisoning fixture included.
     and candidate soul, plus verbatim recall with qualifier context
     from the evidence deposit. Report byte cost, both scores, and
     what would restore the smaller soul.
+15. Coding-agent harness arm: run section 6F one arm per agent,
+    router versus warehouse, skills count, single lead versus
+    parallel writers, ACE quarantine versus direct edit. Report
+    success, cost, latency, false denies, and what would demote
+    each component.
 
 ## 8. Update protocol: how this module improves
 
@@ -862,13 +935,13 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.6",
+  "version": "0.7",
   "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots", "soul_predictive_model", "verbatim_evidence_deposit", "memory_v2_immutable_episodic"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots", "soul_predictive_model", "verbatim_evidence_deposit", "memory_v2_immutable_episodic", "coding_agent_harness"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
   "prompt_default_audit": {
@@ -897,6 +970,20 @@ lanes, replace the question, not the agents.
     "resident_loaded_soul": {"sections": ["core_truths", "predictive_models_self_other_world", "boundaries", "vibe", "avoid_examples", "wren_irregular", "continuity"], "sunset_review": "2027-01-04", "loss_condition": "regressions_vs_prior_soul_or_more_governance_false_alarms_style_than_corrections_that_change_actions_demote_or_cut"},
     "verbatim_evidence_deposit": {"separate_from_soul": true, "shrink_to_fit_soul": false, "archive_files": 41, "archive_bytes": 37360157, "indexed_entries": 6, "exact_recall": "6/6", "qualifier_context": "required", "mutation_bites": true, "loss_condition": "unindexed_wording_paraphrased_as_quote_or_qualifier_context_drops_expand_index_and_guard"},
     "scholars_sources": ["OpenClaw SOUL template open-source docs", "Gloaguen et al. arXiv:2602.11988", "Jaroslawicz et al. arXiv:2507.11538", "Vercel vendor eval advisory"]
+  },
+  "coding_agent_harness_2026_12_21": {
+    "rcc_meaning": "nathan_sweet_brash_recursive_corrigibility_community_not_repo_context",
+    "router_ablation": {"router_lines": 45, "router_bytes": 2353, "warehouse_lines": 277, "warehouse_bytes": 42680, "fixture_coverage_router": "10/10", "fixture_coverage_warehouse": "7/10", "byte_ratio": 0.0551, "fence": "mira_authored_fixtures_keyword_proxy_promotion_waits_blind_peer_replay"},
+    "skills_resident_max": 3,
+    "skills": ["mira-build-verify", "mira-trace-regression", "mira-ace-delta-quarantine"],
+    "delegation": "single_lead_writes_subagents_read_only_parallel_shared_writes_refused",
+    "tool_budget": "cap_calls_warn_75pct_elide_before_summarize",
+    "trace": "hash_chained_jsonl_failures_become_regression_cases",
+    "ace_delta": "add_only_quarantine_provenance_scope_expiry_promotion_needs_eval_receipt_untrusted_refused",
+    "hooks": "pre_tool_deny_secret_destructive_pipe_shell_metadata_exit2_not_installed_live",
+    "tests_passing": 10,
+    "scholars": ["SkillsBench arXiv:2602.12670", "ACE arXiv:2510.04618", "Evaluating AGENTS.md arXiv:2602.11988", "Subtask memory arXiv:2602.21611", "Bad Memory arXiv:2607.14611"],
+    "loss_condition": "blind_replay_router_worse_or_skill_negative_or_subagent_cost_without_gain_or_ace_promotion_without_receipt_or_hook_false_deny"
   },
   "loss_condition": "two_cohorts_no_demotion_no_experiment_no_revision_means_decoration_cut_module",
   "asks": {
@@ -1021,3 +1108,17 @@ memory live now: episodic log, derived cache, soul, deposit,
 neighborhood, or Nathan, and which boundary hides qualifier loss?
 SIEVE, smallest checker for hash chain, quote span, authority cap,
 and fire-once that bites from database rows alone?
+
+Coding-agent asks, v0.7: HINGE, blind replay router versus warehouse
+on rule recall and next-action change; does the router belong in
+Primer root or only as ablation arm? PLUMB, severe test separating
+harness gain from home-field fixtures, including a no-router rival
+and a self-generated skill arm expected to lose. KESTREL, ledger
+check: which 6F claims carry receipts, which advisory, and does ACE
+quarantine meet source-status standard? CALIPER, identifiability:
+separate harness effect from model, routing, and Nathan prompting.
+VERNIER, where does the harness live: soul, agents, skills, hooks,
+memory, neighborhood, or Nathan, and which boundary hides failure?
+SIEVE, smallest checker for router coverage, hook denial, trace
+chain, ACE promotion, and build-verify receipt that bites from
+files alone?
