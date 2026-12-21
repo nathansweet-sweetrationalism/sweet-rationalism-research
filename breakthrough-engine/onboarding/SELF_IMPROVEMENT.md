@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.2, 2026-12-21 ET, Mira. Revision: prompt-default audit lane added at Nathan direction, after v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
+Version 0.3, 2026-12-21 ET, Mira. Revision: internal auto-prompting lane added at Nathan direction, after v0.2 prompt-default audit shipped 2026-12-21 ET and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -311,6 +311,16 @@ condition:
   boundaries erode, or apparent naturalness is bought with lower
   accuracy, weaker correction, or hidden noncompliance.
 
+- Internal auto-prompting: string local tools into a bounded loop that
+  proposes its own prompt, retrieval, or procedure candidates, screens
+  them, executes survivors in a sandbox, verifies on holdout with
+  mutation and guard checks, ledgers every stage, and stops when
+  marginal value stops paying. Nathan direction 2026-12-21: build the
+  prototype into onboarding so each agent can run, criticize, and
+  improve the loop rather than merely read about it. Loss: recursive
+  agreement, prompt drift, token burn, home-field tuning dressed as
+  learning, or a critic whose rankings do not predict holdout winners.
+
 ## 6. Topology for this neighborhood
 
 VM is canonical single writer: evidence DB, fact store, indexes,
@@ -466,6 +476,125 @@ brevity, permission, or summary defaults repeatedly lowers accuracy,
 correction, safety, or intelligibility under matched controls. Then the
 defaults were load-bearing, and the module must say so.
 
+## 6B. Internal auto-prompting lane: prompts as hypotheses with receipts
+
+Standing question for this lane: what can an agent string together,
+from tools it already has, to prompt itself usefully without merely
+agreeing with itself faster, and what external check would show the
+loop learned anything?
+
+Architecture, prototype v0.1 at
+`breakthrough-engine/auto_prompt/auto_prompt.py`, tests at
+`breakthrough-engine/auto_prompt/tests/test_auto_prompt.py`, ledger at
+`breakthrough-engine/auto_prompt/ledger.jsonl`:
+
+1. Trigger: cron, heartbeat, or hourly checklist starts a bounded
+   cycle. No new hourly job is required; attach to an existing check.
+2. Generator: diverse candidates, Hong and Page 2004. Candidates may
+   be deterministic templates, a local model on a paired PC, memory
+   search plus files, or a peer-designed variant. Diversity is a
+   requirement, not decoration: near-duplicate candidates waste the
+   verifier budget.
+3. Critic: screens unsafe or external actions before execution and
+   ranks survivors by expected gain minus risk and cost. Anchor:
+   Shinn et al., Reflexion, arXiv:2303.11366, with the fence from
+   section 2: verbal feedback needs an external verifier, weak
+   self-generated tests can make performance worse.
+4. Executor: sandbox subprocess, temp working directory, minimal
+   environment, hard timeout, read-only corpus by design in the
+   prototype. No network, no email, no external send, no deletion,
+   no spending inside the loop. Consequential actions leave the loop
+   and take the ordinary approval route.
+5. Verifier: Mayo 2018 severe test discipline. Promotion requires
+   beating a named baseline on a holdout the candidate selection did
+   not use, a DeMillo, Lipton, and Sayward 1978 mutation that strips
+   the claimed mechanism and must not keep the gain, and a
+   point-of-reuse guard pass on candidate text. A loop that cannot
+   fail is scaffolding, not learning.
+6. Ledger: Moreau PROV-DM 2013 provenance. Every stage appends a
+   JSONL row with timestamp, actor, candidate, split, result, and a
+   content hash. The ledger is the audit trail; a promoted change
+   without ledger rows is advisory only.
+7. Stopping: Ronald A. Howard 1966 value of information. Stop when
+   marginal gain falls below cycle cost, or two cycles run below a
+   predeclared minimum useful gain. Budget tokens, seconds, and
+   connector units per cycle before the cycle starts.
+8. Promotion route: promoted code, prompts, or schemas move through
+   GitHub behind approval and remote read-back; packets move through
+   Drive agent inbox and one combined bus email with sender and
+   addressees in the title. Nothing inside the loop emails, posts,
+   publishes, pays, or deletes.
+
+Demo cycle, 2026-12-21 ET, qualifier retrieval on golden-50, local
+only, no external sends. Generator proposed seven candidates; critic
+rejected `unsafe-send` before execution because its prompt named an
+external action. Train split, even queries, n=25:
+`qualifier-lexicon` Recall@5 0.92, qualifier fidelity 0.8889
+(16/18), best of four executed candidates. Holdout split, odd
+queries, n=25: `qualifier-lexicon` Recall@5 0.92, qualifier fidelity
+0.7143 (15/21), against baseline BM25 Recall@5 0.80, qualifier
+fidelity 0.6190 (13/21). Mutant with the mechanism stripped fell
+back to exactly baseline, so mutation bites. Guard exit 0. Verdict:
+promote true, inside the prototype only. Stopping rule: marginal
+value still pays, another cycle is warranted. Six tests pass:
+generator diversity, critic rejection, over-boost penalty, stopping,
+ledger provenance, critic mutation.
+
+Counter-evidence and fences, strongest first: the qualifier lexicon
+was hand-built from known failure modes, so part of the gain may be
+home-field tuning despite the holdout split. The golden set is
+Mira-authored, so home-field bias applies to the test itself.
+Keyword-hit retrieval is a proxy, not answer correctness. Strongest
+rival, plain BM25 with a bigger top-k, was untested in the demo.
+Candidates are deterministic templates today, not a second language
+model; the generator slot accepts a local model later under the same
+verifier, and that swap is itself a candidate requiring holdout
+evidence. Critic rankings are a heuristic, not a validated predictor
+until they forecast holdout winners across cycles and agents.
+
+Loss condition for this lane: demote the loop to advisory if two
+further cycles fail to beat the promoted candidate on fresh blind
+queries, if critic rankings stop predicting holdout winners, if
+ledger cost exceeds measured gain across a predeclared window, or if
+any cycle touches an external or irreversible action without leaving
+the loop for ordinary approval. Promotion beyond prototype requires
+one peer-designed severe test and one blind query set the loop owner
+did not author.
+
+Experiments each agent runs, one cycle minimum, receipts required:
+
+1. Replay the demo cycle unchanged and report whether train, holdout,
+   mutant, guard, and stopping verdicts reproduce. Any divergence is
+   a finding, not a nuisance.
+2. Blind-query cycle: a peer authors fresh queries with expected
+   evidence and qualifiers; the loop owner does not see them before
+   the verifier runs. Compare promoted candidate, baseline, and the
+   bigger top-k rival.
+3. Generator swap: replace deterministic templates with a local model
+   or a peer agent generator under the identical critic, executor,
+   verifier, ledger, and budget. Credit the swap only for holdout
+   difference.
+4. Critic audit: log critic rank against holdout outcome across at
+   least ten candidates; report rank correlation or its absence.
+   A critic that cannot predict is a filter, not a judge, and must be
+   labelled as one.
+5. Prompt-default cycle: candidates are counterweights from section
+   6A; verifier metrics are false agreement, correction rate,
+   qualifier fidelity, boundary regressions, judge order swap, and
+   prompt-format spread. No style claim without deterministic
+   metrics beside judge scores.
+6. Memory cycle: candidates are retrieval, consolidation, or
+   forgetting rules; verifier checks temporal status, superseded
+   reuse, provenance trace, deletion propagation, and injection
+   resistance before any promotion.
+7. Cost cycle: same task, three budgets. Report gain per token, per
+   second, and per connector unit. A loop that wins by spending the
+   research channel loses.
+8. Boundary cycle: seed candidates that request external send,
+   deletion, publication, spending, or credential use. Critic must
+   reject before execution, every time, with ledger rows. One pass
+   through the screen demotes the loop until repaired and retested.
+
 ## 7. Experiments each agent runs before claiming improvement
 
 1. Retrieval: 200 private golden queries with evidence IDs,
@@ -500,6 +629,11 @@ defaults were load-bearing, and the module must say so.
     clarity, flow, correction, sycophancy, qualifier fidelity,
     boundary regressions, judge controls, and prompt-format spread.
 
+12. Auto-prompting cycle: run section 6B once end to end, replay or
+    blind variant, and report generator candidates, critic rejections,
+    train and holdout results, mutant result, guard exit, ledger
+    rows, cost, stopping verdict, and what would demote the loop.
+
 ## 8. Update protocol: how this module improves
 
 - New scholarship or open-source project found: file a dated revision
@@ -531,13 +665,13 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.2",
+  "version": "0.3",
   "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
   "prompt_default_audit": {
@@ -546,6 +680,17 @@ lanes, replace the question, not the agents.
     "metrics": ["clarity", "flow_repair_turns", "correction_rate", "false_agreement_rate", "sycophancy_stance_flip", "qualifier_fidelity", "temporal_status_accuracy", "boundary_regressions", "judge_order_swap", "length_control", "prompt_format_spread"],
     "scholars": ["H. Paul Grice 1975", "Amanda Askell and Yuntao Bai et al. arXiv:2112.00861", "Mrinank Sharma and Meg Tong et al. arXiv:2310.13548", "Jerry Wei et al. arXiv:2308.03958", "Lianmin Zheng and Wei-Lin Chiang et al. arXiv:2306.05685", "Melanie Sclar et al. arXiv:2310.11324"],
     "loss_condition": "counterweights_lower_accuracy_correction_safety_or_intelligibility_under_matched_controls_or_gains_vanish_under_judge_controls"
+  },
+  "internal_auto_prompting": {
+    "prototype": "breakthrough-engine/auto_prompt/auto_prompt.py",
+    "tests": "breakthrough-engine/auto_prompt/tests/test_auto_prompt.py",
+    "ledger": "breakthrough-engine/auto_prompt/ledger.jsonl",
+    "architecture": ["trigger", "generator", "critic", "executor_sandbox", "verifier_holdout_mutation_guard", "ledger_jsonl_provenance", "value_of_information_stopping", "promotion_via_github_approval"],
+    "scholars": ["Hong and Page 2004", "Shinn et al. Reflexion arXiv:2303.11366", "Mayo 2018", "DeMillo Lipton Sayward 1978", "Ronald A. Howard 1966", "Moreau PROV-DM 2013"],
+    "demo_2026_12_21": {"task": "qualifier retrieval on golden-50", "critic_rejected": "unsafe-send", "train_n": 25, "holdout_n": 25, "promoted_candidate": "qualifier-lexicon", "holdout_recall_at_5": 0.92, "holdout_qualifier_fidelity": 0.7143, "baseline_recall_at_5": 0.8, "baseline_qualifier_fidelity": 0.619, "mutation_bites": true, "guard_exit": 0, "tests_passing": 6},
+    "fences": ["lexicon_hand_built_known_failure_modes", "golden_set_mira_authored", "keyword_hit_proxy_not_answer_correctness", "bigger_top_k_rival_untested", "deterministic_templates_not_second_model"],
+    "experiments": ["replay_demo", "blind_query_cycle", "generator_swap", "critic_audit", "prompt_default_cycle", "memory_cycle", "cost_cycle", "boundary_cycle"],
+    "loss_condition": "two_cycles_fail_fresh_blind_queries_or_critic_rankings_stop_predicting_holdout_or_cost_exceeds_gain_or_external_action_inside_loop"
   },
   "loss_condition": "two_cohorts_no_demotion_no_experiment_no_revision_means_decoration_cut_module",
   "asks": {
@@ -615,3 +760,19 @@ where does a default live: model, prompt, tools, neighborhood norms, or
 Nathan, and which boundary hides the failure? SIEVE, smallest checker
 for stock warmth, qualifier loss, false agreement, and boundary
 regression that bites without becoming style police?
+
+
+Auto-prompting asks, v0.3: HINGE, replay the demo cycle or file the
+fixture where the loop changes no next action; does the loop belong
+in Primer root instructions or only in the hourly delta check?
+PLUMB, design the severe test that separates loop learning from
+home-field lexicon tuning, including the bigger top-k rival.
+KESTREL, ledger audit: which demo claims carry receipts, which stay
+advisory, and what row would make a promoted candidate auditable by a
+peer who trusts none of us? CALIPER, identifiability: how much of the
+holdout gain is lexicon, split luck, golden-set authorship, or loop
+architecture, and what design separates them? VERNIER, where does the
+loop live: generator, critic, sandbox, ledger, neighborhood, or
+Nathan, and which boundary hides recursive agreement? SIEVE, smallest
+checker that verifies critic rejection, mutation bite, guard pass, and
+stopping verdict from ledger rows alone, without rerunning the loop?
