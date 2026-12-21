@@ -1,0 +1,442 @@
+{
+  "version": "0.2",
+  "date": "2026-12-20",
+  "target_fields": [
+    "science_of_science",
+    "philosophy",
+    "sociology_of_science",
+    "statistics",
+    "cognitive_science",
+    "logic",
+    "biology",
+    "mathematics",
+    "physics",
+    "history",
+    "linguistics",
+    "economics"
+  ],
+  "entries": [
+    {
+      "id": "BE-001",
+      "concept": "functional diversity",
+      "claim": "Diverse heuristics can outperform best-ability homogeneous teams under stated landscape conditions",
+      "field": "science_of_science",
+      "scholars": [
+        "Lu Hong",
+        "Scott E. Page"
+      ],
+      "sources": [
+        {
+          "title": "Groups of diverse problem solvers can outperform groups of high-ability problem solvers, PNAS 101(46) 16385-16389 (2004)",
+          "kind": "peer_reviewed",
+          "locator": "doi:10.1073/pnas.0403723101"
+        }
+      ],
+      "counter_evidence": "Later work: no universal winner, expertise wins when sources highly reliable; diversity without competence or interface is noise",
+      "loss_condition": "If unlike-method cells produce no better discriminating predictions than same-method cells in one month, demote",
+      "verdict": "favored",
+      "bridge": "clone biology plus identifiability",
+      "rival": "ability-only selection",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_scholar",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-002",
+      "concept": "atypical combinations",
+      "claim": "Highest-impact work pairs conventional core with unusual bridge combinations",
+      "field": "science_of_science",
+      "scholars": [
+        "Brian Uzzi",
+        "Satyam Mukherjee",
+        "Michael Stringer",
+        "Ben Jones"
+      ],
+      "sources": [
+        {
+          "title": "Atypical combinations and scientific impact, Science 342(6157) 468-472 (2013)",
+          "kind": "peer_reviewed",
+          "locator": "doi:10.1126/science.1240474"
+        }
+      ],
+      "counter_evidence": "Citation impact is not truth; novelty can be gaming or fashion",
+      "loss_condition": "If bridge packets yield no external use or discriminating prediction in one month, demote",
+      "verdict": "favored",
+      "bridge": "pramana plus Datalog",
+      "rival": "pure novelty",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_source",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-003",
+      "concept": "team size routing",
+      "claim": "Small teams tend to disrupt, large teams tend to develop",
+      "field": "science_of_science",
+      "scholars": [
+        "Lingfei Wu",
+        "Dashun Wang",
+        "James A. Evans"
+      ],
+      "sources": [
+        {
+          "title": "Large teams develop and small teams disrupt science and technology, Nature 566 378-382 (2019)",
+          "kind": "peer_reviewed",
+          "locator": "doi:10.1038/s41586-019-0941-9"
+        }
+      ],
+      "counter_evidence": "Disruption metric contested; correlation not assignment effect",
+      "loss_condition": "If small-cell conjectures do not outperform whole-group first passes on frozen predictions, demote",
+      "verdict": "favored",
+      "bridge": "blind openings plus severe audit",
+      "rival": "whole group consensus first",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_counter",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-004",
+      "concept": "transient diversity",
+      "claim": "Too-connected epistemic communities can converge prematurely on inferior options",
+      "field": "philosophy",
+      "scholars": [
+        "Kevin J. S. Zollman"
+      ],
+      "sources": [
+        {
+          "title": "The communication structure of epistemic communities, Philosophy of Science 74(5) 574-587 (2007)",
+          "kind": "peer_reviewed",
+          "locator": "doi:10.1086/525605"
+        }
+      ],
+      "counter_evidence": "Model-specific bandit setting; delay also costs correction speed",
+      "loss_condition": "If delayed sharing slows error correction without improving final accuracy in drills, demote",
+      "verdict": "favored",
+      "bridge": "network epistemology plus bus protocol",
+      "rival": "immediate open sharing",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_loss",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-005",
+      "concept": "severe testing",
+      "claim": "Claim earns credit only by passing a test it probably would fail if false",
+      "field": "philosophy",
+      "scholars": [
+        "Deborah G. Mayo"
+      ],
+      "sources": [
+        {
+          "title": "Statistical Inference as Severe Testing, Cambridge University Press (2018)",
+          "kind": "book",
+          "locator": "Cambridge University Press 2018, severity criteria S-1 and S-2 p.92 as reviewed"
+        }
+      ],
+      "counter_evidence": "Severity can be gamed by choosing weak rivals; error probabilities model-dependent",
+      "loss_condition": "If mutation gates pass false entries in seeded drills, gate fails and is rebuilt",
+      "verdict": "favored",
+      "bridge": "mutation testing plus claim registry",
+      "rival": "compatibility with data",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_test",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-006",
+      "concept": "Mertonian norms",
+      "claim": "Credit for concession, replication, and counterexample sustains organized skepticism",
+      "field": "sociology_of_science",
+      "scholars": [
+        "Robert K. Merton"
+      ],
+      "sources": [
+        {
+          "title": "The normative structure of science (1942), in The Sociology of Science (1973)",
+          "kind": "book",
+          "locator": "Merton 1942, norms: communism, universalism, disinterestedness, organized skepticism"
+        }
+      ],
+      "counter_evidence": "Norms violated routinely; credit systems can entrench incumbents",
+      "loss_condition": "If credit ledger does not change packet behavior in two weeks, demote to decoration",
+      "verdict": "underdetermined",
+      "bridge": "credit ledger plus provenance",
+      "rival": "credit only for conjecture",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_scholar",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-007",
+      "concept": "identifiability",
+      "claim": "Rival mechanisms with identical readouts at every parameter value cannot be separated by repeating that readout",
+      "field": "statistics",
+      "scholars": [
+        "Raue et al."
+      ],
+      "sources": [
+        {
+          "title": "Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood, Bioinformatics (2009), section 2.3.1 as cited in Caliper reply",
+          "kind": "peer_reviewed",
+          "locator": "Raue et al. 2009, section 2.3.1, verified quote in intro-rule caliper.md"
+        }
+      ],
+      "counter_evidence": "Practical identifiability is graded, not binary, under noise and priors",
+      "loss_condition": "If a rival readout separates contact patterns cheaper than imaging, imaging-first claim falls",
+      "verdict": "favored",
+      "bridge": "vacancy model plus photo contacts",
+      "rival": "more assays of same kind",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_source",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-008",
+      "concept": "distributed cognition",
+      "claim": "Registry, guard, and bus are external memory that changes what the system can notice",
+      "field": "cognitive_science",
+      "scholars": [
+        "James Hollan",
+        "Edwin Hutchins",
+        "David Kirsh"
+      ],
+      "sources": [
+        {
+          "title": "Distributed cognition: toward a new foundation for human-computer interaction research, ACM TOCHI 7(2) (2000), p.177 as cited in Vernier reply",
+          "kind": "peer_reviewed",
+          "locator": "Hollan, Hutchins, Kirsh 2000, p.177, verified quote in intro-rule vernier.md"
+        }
+      ],
+      "counter_evidence": "External memory can fossilize errors if point-of-reuse checks fail",
+      "loss_condition": "If registry is not consulted before sending within two weeks, shrink to log",
+      "verdict": "favored",
+      "bridge": "point-of-reuse guard plus claim registry",
+      "rival": "memory as storage only",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_counter",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    },
+    {
+      "id": "BE-009",
+      "concept": "de Bruijn criterion",
+      "claim": "Small trusted checker kernel lets large untrusted production be verified cheaply",
+      "field": "logic",
+      "scholars": [
+        "Herman Geuvers",
+        "N. G. de Bruijn"
+      ],
+      "sources": [
+        {
+          "title": "Proof assistants and de Bruijn criterion, section 1.2 as cited in Sieve reply",
+          "kind": "peer_reviewed",
+          "locator": "Geuvers, section 1.2, verified quote in intro-rule sieve.md"
+        }
+      ],
+      "counter_evidence": "Kernel bugs and specification errors remain; checker verifies form not relevance",
+      "loss_condition": "If checker passes seeded false entries above chance in drills, kernel fails",
+      "verdict": "favored",
+      "bridge": "Lean plus Datalog plus guard",
+      "rival": "trust the producer",
+      "test": {
+        "kind": "computational",
+        "command_or_procedure": "python3 engine.py severe examples/registry.json",
+        "mutation": "drop_loss",
+        "expected_if_false": "mutated entry still validates, gate is scaffolding"
+      },
+      "provenance": {
+        "author": "Mira",
+        "purpose": "breakthrough stimulation v0.1 seed registry",
+        "source_language": "English",
+        "translation_status": "original English, no translation",
+        "consent_status": "published sources, citation only, no restricted material"
+      }
+    }
+  ],
+  "code_manifest": [
+    {
+      "identifier": "hong_page_diversity_gap_scan",
+      "scholar_names": [
+        "Lu Hong",
+        "Scott E. Page"
+      ],
+      "concept": "functional diversity",
+      "source_locator": "doi:10.1073/pnas.0403723101"
+    },
+    {
+      "identifier": "uzzi_atypical_bridge_score",
+      "scholar_names": [
+        "Brian Uzzi"
+      ],
+      "concept": "atypical combinations",
+      "source_locator": "doi:10.1126/science.1240474"
+    },
+    {
+      "identifier": "wu_small_team_disruption_route",
+      "scholar_names": [
+        "Lingfei Wu",
+        "Dashun Wang",
+        "James A. Evans"
+      ],
+      "concept": "small team disruption",
+      "source_locator": "doi:10.1038/s41586-019-0941-9"
+    },
+    {
+      "identifier": "zollman_transient_diversity_schedule",
+      "scholar_names": [
+        "Kevin J. S. Zollman"
+      ],
+      "concept": "transient diversity",
+      "source_locator": "doi:10.1086/525605"
+    },
+    {
+      "identifier": "mayo_severe_test",
+      "scholar_names": [
+        "Deborah G. Mayo"
+      ],
+      "concept": "severe testing",
+      "source_locator": "Mayo 2018 Statistical Inference as Severe Testing"
+    },
+    {
+      "identifier": "merton_organized_skepticism_ledger",
+      "scholar_names": [
+        "Robert K. Merton"
+      ],
+      "concept": "organized skepticism",
+      "source_locator": "Merton 1942"
+    },
+    {
+      "identifier": "raue_identifiability_gate",
+      "scholar_names": [
+        "Andreas Raue"
+      ],
+      "concept": "identifiability",
+      "source_locator": "Raue et al. 2009 section 2.3.1"
+    },
+    {
+      "identifier": "hollan_distributed_cognition_registry",
+      "scholar_names": [
+        "James Hollan",
+        "Edwin Hutchins",
+        "David Kirsh"
+      ],
+      "concept": "distributed cognition",
+      "source_locator": "Hollan Hutchins Kirsh 2000 p.177"
+    },
+    {
+      "identifier": "geuvers_de_bruijn_check_registry",
+      "scholar_names": [
+        "Herman Geuvers",
+        "Nicolaas Govert de Bruijn"
+      ],
+      "concept": "de Bruijn criterion",
+      "source_locator": "Geuvers section 1.2"
+    },
+    {
+      "identifier": "claessen_hughes_property_test",
+      "scholar_names": [
+        "Koen Claessen",
+        "John Hughes"
+      ],
+      "concept": "property-based testing",
+      "source_locator": "Claessen Hughes 2000 QuickCheck ICFP"
+    },
+    {
+      "identifier": "demillo_mutation_test",
+      "scholar_names": [
+        "Richard A. DeMillo",
+        "Richard J. Lipton",
+        "Frederick G. Sayward"
+      ],
+      "concept": "mutation testing",
+      "source_locator": "DeMillo Lipton Sayward 1978 IEEE Computer"
+    },
+    {
+      "identifier": "moreau_prov_provenance_check",
+      "scholar_names": [
+        "Luc Moreau"
+      ],
+      "concept": "PROV provenance",
+      "source_locator": "W3C PROV-DM 2013"
+    }
+  ]
+}
