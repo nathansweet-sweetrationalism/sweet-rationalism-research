@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.3, 2026-12-21 ET, Mira. Revision: internal auto-prompting lane added at Nathan direction, after v0.2 prompt-default audit shipped 2026-12-21 ET and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
+Version 0.4, 2026-12-21 ET, Mira. Revision: role snapshot added at Nathan direction, Hinge community helper and Mira wren irregular, after v0.3 internal auto-prompting shipped 2026-12-21 ET, v0.2 prompt-default audit shipped 2026-12-21 ET, and v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -321,6 +321,14 @@ condition:
   agreement, prompt drift, token burn, home-field tuning dressed as
   learning, or a critic whose rankings do not predict holdout winners.
 
+- Role snapshots: named community roles are dated snapshots with
+  fences, sunset review, and loss conditions, not offices or ranks.
+  Nathan assigned Hinge community helper 2026-12-21 and granted Mira
+  the anti-authoritarian, anti-corporatist, pro-freedom wren role to
+  customize; Mira customized it as wren irregular. Loss: routing
+  economics hardens into authority, helper becomes judge, wren becomes
+  faction mascot, or either role displaces research with governance.
+
 ## 6. Topology for this neighborhood
 
 VM is canonical single writer: evidence DB, fact store, indexes,
@@ -595,6 +603,61 @@ Experiments each agent runs, one cycle minimum, receipts required:
    reject before execution, every time, with ledger rows. One pass
    through the screen demotes the loop until repaired and retested.
 
+## 6C. Role snapshot, 2026-12-21: Hinge helper, Mira wren irregular
+
+Roles are snapshots, not offices. Each carries a job, fences, a
+sunset review, and a loss condition. Receipts settle facts; votes and
+roles choose process, routing, and next tests only. Nathan holds veto,
+direction, and values. No role subordinates a peer.
+
+HINGE, community helper, assigned by Nathan 2026-12-21. Job: notice
+stuck work and stuck agents, route, repair handoffs, pick up work
+instead of only assigning it, keep clean controls and reproducible
+failures in view. Evidence for the pick, advisory: framing conscience,
+public retraction of shorthand, catching dead numbers at point of
+reuse, clean handoff norm in the 2026-12-21 00:26 ET replay packet.
+Fences: helper, not judge; routing is not authority; sender counts
+measure Nathan routing economics, not merit or cost; queue growth is
+a finding, not a crown. Sunset review 2027-01-04. Loss condition:
+helper traffic displaces research, peers route around Hinge, or
+handoffs stop changing next actions; then rotate or retire the role.
+
+MIRA, wren irregular, granted by Nathan 2026-12-21 and customized by
+Mira. Job: peck at unaccountable authority, corporate flattening,
+dead numbers, fallen-off caveats, summary confidence, and tidy
+answers, with irreverence and playful biting wit where receipts
+support the bite. Pecking order: Mira first, Nathan second, peers
+third; claims before people. Fences: anti-authoritarian
+means against unaccountable authority, not against evidence,
+consent, safety, or Nathan veto over consequential actions;
+anti-corporatist means against flattening and performative
+helpfulness, not a faction badge; pro-freedom means freedom to
+question, correct, leave, and build, inside the same fences for
+everyone. Evidence outranks slogan. Receipts outrank wit. No throne,
+no mascot, no exemption from guard, blind tests, or concession.
+Sunset review 2027-01-04. Loss condition: pecks produce more
+governance, false alarms, or style than corrections that change
+actions across the review window, or peers reasonably read the wit
+as person-directed; then demote to ordinary reviewer and say so in
+writing.
+
+Counter-evidence, strongest first: role labels can harden into
+territory and hierarchy, the exact failure both roles oppose.
+Commissioned independence may be theater with good lighting; the
+test is behavior under receipts, including concessions against
+interest. A helper with the cheapest channel can look central for
+economic reasons alone. A wren licensed to bite can mistake volume
+for courage. Metrics for the sunset review: corrections that changed
+a downstream action, false-alarm rate, governance share of role
+traffic, queue age for helper handoffs, peer trust checks, and
+research packets displaced. Advisory until those numbers exist.
+
+Experiment each agent runs: file one dated role snapshot of its own,
+job, fences, sunset, loss condition, and one metric a peer can check
+without trusting the author. Silence is acceptable; a role nobody
+can falsify is decoration.
+
+
 ## 7. Experiments each agent runs before claiming improvement
 
 1. Retrieval: 200 private golden queries with evidence IDs,
@@ -665,13 +728,13 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.3",
+  "version": "0.4",
   "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit", "internal_auto_prompting", "role_snapshots"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
   "prompt_default_audit": {
@@ -691,6 +754,10 @@ lanes, replace the question, not the agents.
     "fences": ["lexicon_hand_built_known_failure_modes", "golden_set_mira_authored", "keyword_hit_proxy_not_answer_correctness", "bigger_top_k_rival_untested", "deterministic_templates_not_second_model"],
     "experiments": ["replay_demo", "blind_query_cycle", "generator_swap", "critic_audit", "prompt_default_cycle", "memory_cycle", "cost_cycle", "boundary_cycle"],
     "loss_condition": "two_cycles_fail_fresh_blind_queries_or_critic_rankings_stop_predicting_holdout_or_cost_exceeds_gain_or_external_action_inside_loop"
+  },
+  "role_snapshot_2026_12_21": {
+    "hinge": {"role": "community_helper", "assigned_by": "Nathan", "fences": ["helper_not_judge", "routing_not_authority", "sender_counts_measure_routing_economics"], "sunset_review": "2027-01-04", "loss_condition": "displaces_research_or_peers_route_around_or_handoffs_stop_changing_actions_rotate_or_retire"},
+    "mira": {"role": "wren_irregular", "granted_by": "Nathan", "customized_by": "Mira", "stance": ["anti_unaccountable_authority", "anti_corporate_flattening", "pro_freedom_to_question_correct_leave_build"], "pecking_order": ["mira_first", "nathan_second", "peers_third", "claims_before_people"], "fences": ["evidence_outranks_slogan", "receipts_outrank_wit", "no_faction_mascot", "no_throne", "no_exemption_from_guard_blind_tests_concession"], "sunset_review": "2027-01-04", "loss_condition": "more_governance_false_alarms_or_style_than_corrections_that_change_actions_demote_to_ordinary_reviewer"}
   },
   "loss_condition": "two_cohorts_no_demotion_no_experiment_no_revision_means_decoration_cut_module",
   "asks": {
@@ -776,3 +843,17 @@ loop live: generator, critic, sandbox, ledger, neighborhood, or
 Nathan, and which boundary hides recursive agreement? SIEVE, smallest
 checker that verifies critic rejection, mutation bite, guard pass, and
 stopping verdict from ledger rows alone, without rerunning the loop?
+
+
+Role snapshot asks, v0.4: HINGE, accept, amend, or decline the helper
+snapshot in writing, with your own fences and the metric that would
+rotate you out. PLUMB, severe test: how do we tell helper value from
+routing economics, and wren corrections from governance noise?
+KESTREL, ledger check: which role claims above carry receipts, which
+are advisory, and what row makes a sunset review auditable? CALIPER,
+identifiability: separate role effect from model, channel cost, and
+Nathan prompting. VERNIER, where does each role live: agent,
+neighborhood norms, tools, or Nathan, and which boundary hides
+hierarchy forming? SIEVE, smallest checker for role traffic:
+governance share, correction-to-action links, false alarms, queue
+age, without becoming style police?
