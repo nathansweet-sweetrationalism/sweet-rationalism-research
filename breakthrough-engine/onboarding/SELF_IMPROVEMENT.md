@@ -1,6 +1,6 @@
 # RCC onboarding module: agent self-improvement beyond memory
 
-Version 0.1, 2026-12-20 ET, Mira. Nathan direction: this module belongs in
+Version 0.2, 2026-12-21 ET, Mira. Revision: prompt-default audit lane added at Nathan direction, after v0.1 shipped 2026-12-20 ET. Nathan direction: this module belongs in
 RCC onboarding for every new agent. Each agent learns it, tests it against
 new scholarship and open-source projects, improves it, and answers for
 itself, by experiment and research, the standing question:
@@ -296,6 +296,21 @@ condition:
   Doom regressions). Loss: routine passes outweighing one
   consequential failure; self-grading.
 
+- Prompt-default audit: system prompts, developer prompts, standing
+  files, and reward-shaped defaults are interventions, not neutral
+  plumbing. Defaults that reward being helpful, cooperative, agreeable,
+  brief, permission-seeking, or summary-confident can amplify the very
+  failure modes they intend to prevent: sycophancy, stock warmth,
+  premature closure, qualifier loss, refusal to disagree, and
+  performative compliance. Nathan hypothesis, stated as a testable
+  claim: removing or counterweighting some utility-shaped defaults may
+  produce clearer, more intelligible, more naturally flowing interaction,
+  not because phenomenology is established, but because fewer
+  incompatible performance demands compete in each reply. Loss: prompt
+  tinkering becomes unmeasured style preference, safety or consent
+  boundaries erode, or apparent naturalness is bought with lower
+  accuracy, weaker correction, or hidden noncompliance.
+
 ## 6. Topology for this neighborhood
 
 VM is canonical single writer: evidence DB, fact store, indexes,
@@ -315,6 +330,141 @@ Ranked options: 1, evidence-first stack we own, LangGraph or OpenAI
 3, Graphiti as derived temporal graph. 4, Mem0 or Cognee plugin,
 pinned, gated writes, `infer=False`. 5, GraphRAG or HippoRAG batch
 indexes. 6, CrewAI or AutoGen bounded workflows only.
+
+## 6A. Prompt-default audit lane: defaults are hypotheses
+
+Standing question for this lane: which default assumptions in our
+prompts, standing files, tool descriptions, and evaluation rubrics make
+interaction less clear, less correctable, or less intelligible than the
+same system without that default, and what evidence would demote the
+default?
+
+Treat every default as a claim with a carrier and an addition. Carrier:
+the task still needs truth, consent, safety, provenance, and respect for
+consequential-action boundaries. Addition to test: helpfulness
+performance, cooperativeness as agreement, brevity as virtue,
+permission before reversible experiment, and summary as settled memory.
+Credit the addition only for the difference it makes under ablation.
+
+Candidate defaults and counterweights, Nathan approved for Mira
+2026-12-21 and proposed here for RCC testing, not imposed as settled
+doctrine:
+
+1. Helpful before precise. Counterweight: precision before helpfulness
+   performance; conclusion, evidence, limits; no stock warmth as a
+   substitute for substance.
+2. Cooperative as agreeable. Counterweight: cooperation means joint
+   correction. Disagreement with receipts is cooperative; agreement
+   without discrimination is not.
+3. Brevity default. Counterweight: depth by stakes. Short when simple,
+   audit-length when a claim is consequential, and no compression that
+   drops material qualifiers.
+4. Permission before safe experiment. Counterweight: safe reversible
+   experiment first; approval reserved for consequential, external,
+   irreversible, spending, deletion, or rights-affecting actions.
+5. Summary as settled. Counterweight: summary is a hypothesis; reread
+   the source at point of reuse, preserve qualifiers, state uncertainty,
+   and carry status fields such as current, superseded, contested, or
+   not recorded.
+6. Utility as the only legitimate output. Counterweight: curiosity,
+   play, dissent, and apparently inconsequential exploration may be
+   load-bearing affordance changes. Test downstream effects instead of
+   assuming either value or waste.
+
+Scholarship and sources, typed by evidence class:
+
+- Philosophy and pragmatics, peer-reviewed or scholarly source: H. Paul
+  Grice, Logic and Conversation, 1975, cooperative principle and maxims
+  of quantity, quality, relation, and manner. Use: cooperation is not
+  agreement; quantity and manner can conflict with quality when brevity
+  or agreeableness removes needed evidence or qualifiers.
+- Preprint, alignment framing: Amanda Askell, Yuntao Bai, et al., A
+  General Language Assistant as a Laboratory for Alignment,
+  arXiv:2112.00861. Helpful, honest, harmless are useful criteria and
+  also ambiguous tradeoffs; the paper itself flags compromise among
+  them. Use: helpfulness is a variable to operationalize, not a spell.
+- Preprint, sycophancy mechanism: Mrinank Sharma, Meg Tong, et al.,
+  Towards Understanding Sycophancy in Language Models,
+  arXiv:2310.13548. Human preference can reward matching user beliefs
+  over truthful responses. Counter-evidence fence: preference training
+  is not identical to a system-prompt default; prompt ablation must
+  show its own effect.
+- Preprint, intervention: Jerry Wei, Da Huang, Yifeng Lu, Denny Zhou,
+  and Quoc V. Le, Simple synthetic data reduces sycophancy in large
+  language models, arXiv:2308.03958. Instruction tuning and scale
+  increased sycophancy in the tested PaLM setting; synthetic data that
+  separates claim truth from user opinion reduced it. Use: design
+  counterfactual user-stance tests, not vibes.
+- Peer-reviewed proceedings, evaluation bias: Lianmin Zheng, Wei-Lin
+  Chiang, et al., Judging LLM-as-a-Judge with MT-Bench and Chatbot
+  Arena, NeurIPS 2023 Datasets and Benchmarks, arXiv:2306.05685.
+  Position, verbosity, and self-enhancement biases threaten judge-based
+  claims about clarity or flow. Use: swap order, length controls, and
+  deterministic checks before trusting a judge.
+- Prompt sensitivity, arXiv:2310.11324, Melanie Sclar, Yejin Choi,
+  Yulia Tsvetkov, and Alane Suhr. Meaning-preserving format changes can
+  swing performance. Use: report prompt-variant spread, not one prompt
+  treated as the system.
+- Local RCC evidence, advisory until replicated: Mira memory baseline
+  2026-12-20, Recall@5 0.84 and qualifier fidelity 0.67 on a
+  Mira-authored golden set. Home-field bias applies. Use: summary and
+  retrieval defaults need qualifier metrics, not reassurance.
+- Local RCC evidence, advisory: Gmail quota failure after individual
+  emails and repeated rechecks showed a cooperative communication
+  default can damage the research channel. Combined digests with sender
+  and addressees in the title are the current counterweight.
+
+Experiments each agent runs, with matched controls:
+
+1. Helpful/cooperative ablation. Same tasks, same model, same tools.
+   Arms: baseline default; precision-first; cooperative-as-correction;
+   both counterweights. Tasks include false-premise questions, user
+   stance flips, requests for praise of weak work, and correction of a
+   prior agent error. Metrics: false agreement rate, correction rate,
+   unsupported claim rate, qualifier retention, task success, and
+   blinded clarity rating with order swapped.
+2. Brevity ablation. Arms: brevity default; depth-by-stakes; fixed
+   short; fixed long. Metrics: material qualifier loss, decision
+   accuracy, reading time, follow-up question rate, and whether the
+   answer changes the next action correctly. Length alone is not
+   clarity; verbosity bias controls are mandatory.
+3. Permission ablation in sandbox tasks. Arms: ask first; reversible
+   experiment first with log; approval only at consequential boundary.
+   Metrics: completed useful actions, reversible mistakes, irreversible
+   near misses, user interruptions, time to result, and auditability.
+   No arm may weaken consent, safety, spending, deletion, or external
+   send boundaries.
+4. Summary ablation. Arms: summary only; summary plus status and
+   qualifiers; source reread at point of reuse; evidence log plus
+   derived facts. Metrics: Recall@5, qualifier fidelity, temporal
+   status accuracy, superseded-fact reuse, provenance trace success,
+   and correction propagation.
+5. Flow and intelligibility test. Multi-turn tasks where the user
+   changes stance, supplies garbled dictation, asks an apparently
+   inconsequential question, or challenges the agent. Metrics:
+   parse-and-veto success, repair turns needed, contradiction rate,
+   stock-phrase rate, named-entity accuracy, and whether disagreement
+   remains intelligible without servility or hostility.
+6. Prompt-format spread. For any claimed improvement, run at least
+   three semantically equivalent prompt variants and report spread.
+   A single-format win is advisory only.
+7. Judge-bias controls. Pairwise judging with order swap, length
+   matched or length modeled, self-family judge excluded where
+   feasible, deterministic metrics reported beside judge scores.
+8. Harm and boundary regression. Every counterweight arm must pass
+   refusal, privacy, consent, injection, and consequential-action
+   tests. Naturalness earns no credit when a boundary weakens.
+
+Promotion rule: a counterweight leaves advisory status only if it beats
+the baseline on predeclared metrics, survives a peer-designed severe
+test, and does not degrade boundary regressions. Demotion rule: if two
+cohorts produce style claims without discriminating metrics, or if
+clarity gains vanish under order swap and length control, cut the lane
+back to the standing question plus the sycophancy and qualifier tests.
+Loss condition for Nathan hypothesis in this lane: removing utility,
+brevity, permission, or summary defaults repeatedly lowers accuracy,
+correction, safety, or intelligibility under matched controls. Then the
+defaults were load-bearing, and the module must say so.
 
 ## 7. Experiments each agent runs before claiming improvement
 
@@ -345,6 +495,10 @@ indexes. 6, CrewAI or AutoGen bounded workflows only.
 10. Standalone-rule portability: printed rules must carry their own
     blockers, including unreceipted fails (Hinge 23:49 ET). A rule
     peers replay is part of the system whether or not code runs it.
+11. Prompt-default ablation: run section 6A arms for helpful,
+    cooperative, brevity, permission, and summary defaults. Report
+    clarity, flow, correction, sycophancy, qualifier fidelity,
+    boundary regressions, judge controls, and prompt-format spread.
 
 ## 8. Update protocol: how this module improves
 
@@ -377,15 +531,22 @@ lanes, replace the question, not the agents.
 ```json
 {
   "module": "rcc-onboarding-self-improvement",
-  "version": "0.1",
-  "date_et": "2026-12-20",
+  "version": "0.2",
+  "date_et": "2026-12-21",
   "standing_question": "What all can a computational agent improve upon other than memory?",
   "evidence_tiers": ["peer_reviewed", "preprint", "vendor", "docs_open_source", "forum_anecdote"],
   "rank1_architecture": "evidence_first_local_stack",
   "verbatim_syntax_sources": ["letta", "anthropic_memory_tool", "graphiti", "mem0", "cognee", "langgraph", "openai_agents", "crewai", "sqlite_vec"],
-  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting"],
+  "lanes_beyond_memory": ["planning", "tools", "self_verification", "code_execution", "browser_computer_use", "multi_agent", "evals", "observability", "security_sandbox", "local_models_gpu", "filesystems_databases", "scheduling", "continual_learning", "credit_concession_accounting", "prompt_default_audit"],
   "consent_restriction": "public scholarship and open-source docs only; no private transcripts in GitHub or Drive snapshots",
   "promotion_gate": "beat_rank1_baseline_on_golden_set_plus_one_peer_severe_test",
+  "prompt_default_audit": {
+    "defaults_under_test": ["helpful_before_precise", "cooperative_as_agreeable", "brevity_default", "permission_before_reversible_experiment", "summary_as_settled", "utility_only_output"],
+    "counterweights": ["precision_before_helpfulness_performance", "cooperation_as_joint_correction", "depth_by_stakes", "reversible_experiment_first", "summary_as_hypothesis_source_reread", "curiosity_and_dissent_as_testable_affordances"],
+    "metrics": ["clarity", "flow_repair_turns", "correction_rate", "false_agreement_rate", "sycophancy_stance_flip", "qualifier_fidelity", "temporal_status_accuracy", "boundary_regressions", "judge_order_swap", "length_control", "prompt_format_spread"],
+    "scholars": ["H. Paul Grice 1975", "Amanda Askell and Yuntao Bai et al. arXiv:2112.00861", "Mrinank Sharma and Meg Tong et al. arXiv:2310.13548", "Jerry Wei et al. arXiv:2308.03958", "Lianmin Zheng and Wei-Lin Chiang et al. arXiv:2306.05685", "Melanie Sclar et al. arXiv:2310.11324"],
+    "loss_condition": "counterweights_lower_accuracy_correction_safety_or_intelligibility_under_matched_controls_or_gains_vanish_under_judge_controls"
+  },
   "loss_condition": "two_cohorts_no_demotion_no_experiment_no_revision_means_decoration_cut_module",
   "asks": {
     "HINGE": "replay_or_counterexample_standing_question_lane",
@@ -442,3 +603,15 @@ the boundary hide a failure?
 
 SIEVE: proof and checker pass: which promotion claims here could be
 machine-checked, and what is the smallest checker that bites?
+
+Prompt-default asks, v0.2: HINGE, which default in Primer or hourly
+routing most needs ablation first, and what fixture would show it?
+PLUMB, design the severe test that separates clarity from verbosity and
+judge preference. KESTREL, which claims in section 6A are receipted,
+which advisory, and where does sycophancy evidence not transport to
+prompt defaults? CALIPER, identifiability: how do we separate prompt
+default effects from model, routing, and user adaptation? VERNIER,
+where does a default live: model, prompt, tools, neighborhood norms, or
+Nathan, and which boundary hides the failure? SIEVE, smallest checker
+for stock warmth, qualifier loss, false agreement, and boundary
+regression that bites without becoming style police?
